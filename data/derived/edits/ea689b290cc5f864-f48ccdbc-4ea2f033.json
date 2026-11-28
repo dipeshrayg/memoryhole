@@ -1,0 +1,118 @@
+{
+ "id": "ea689b290cc5f864-f48ccdbc-4ea2f033",
+ "url": "https://www.bbc.co.uk/news/articles/c8wy5vnpggnpo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-11-28T15:18:36Z",
+ "date": "2026-11-28",
+ "old_title": "Police look for more than 100 gig-goers to help Co-op Live investigation",
+ "new_title": "Police look for more than 100 gig-goers to help Co-op Live investigation",
+ "old_text": "- Published\nPolice have said they are trying to contact more than 100 gig-goers to help their investigation after an unknown substance was released at a concert at Manchester's Co-op Live arena.\nDetectives believe a \"small group of organised criminals targeted people in the crowd to commit a series of robberies on the night\".\nMore than 12,000 people were evacuated from the arena during a performance by US rapper Don Toliver on Sunday.\nOne woman was taken to hospital and 88 others were treated at the scene after concertgoers reported a \"horrible smell\" and some people \"coughing up blood\".\nNo arrests have been made and the substance has not yet been identified.\nActing Chief Constable Tom Harding said: \"We're working to identify those [robberies] suspects and the substance that we believe was released in the crowd as part of these incidents.\n\"All of this work is ongoing at pace.\nHe said there had been \"similar incidents at two Don Toliver gigs in Europe that are also relevant to our enquiries\".\nFans reported that a spray or gas was released into the crowd in Zurich and Paris.\n'Working through footage'\nJess Kinyata, 20, from West London, who was one of 12,000 people evacuated from the arena, said before the \"gas began\" his 18 carat gold chain, worth about Â£1,500, was stolen from him during a set by the concert's opening artist, Victony.\nGMP previously said there had been nine reports of jewellery being stolen during the concert.\nHarding said officers had been \"working through footage captured on mobile phones and CCTV\".\nHe added: \"There are over a hundred people at the gig that we are working to try and contact to potentially assist with our enquiries.\n\"We thank all those that have assisted us so far.\n\"We also know many more people were impacted on the night and afterwards, physically and psychologically.\"\nNorth West Ambulance Service said it had deployed crews, including its Hazardous Area Response Team, who carried out decontamination \"as a precaution\".\nThose who suffered symptoms had been taken to the Etihad stadium.\nSome fans complained the process, which involved them changing into paper white suits, was \"invasive\" and \"traumatic\".\nMany stayed for several hours before being able to leave in the early hours of Monday.",
+ "new_text": "- Published\nPolice have said they are trying to contact more than 100 gig-goers to help their investigation after an unknown substance was released at a concert at Manchester's Co-op Live arena.\nDetectives believe a \"small group of organised criminals targeted people in the crowd to commit a series of robberies on the night\".\nMore than 12,000 people were evacuated from the arena during a performance by US rapper Don Toliver on Sunday.\nOne woman was taken to hospital and 88 others were treated at the scene after concertgoers reported a \"horrible smell\" and some people \"coughing up blood\".\nNo arrests have been made and the substance has not yet been identified.\nAssistant Chief Constable Tom Harding said: \"We're working to identify those [robbery] suspects and the substance that we believe was released in the crowd as part of these incidents.\n\"All of this work is ongoing at pace.\nHe said there had been \"similar incidents at two Don Toliver gigs in Europe that are also relevant to our enquiries\".\nFans reported that a spray or gas was released into the crowd in Zurich and Paris.\nJess Kinyata, 20, from West London, who was one of 12,000 people evacuated from the arena, said before the \"gas began\" his 18 carat gold chain, worth about Â£1,500, was stolen from him during a set by the concert's opening artist, Victony.\nGMP previously said there had been nine reports of jewellery being stolen during the concert.\nHarding said officers had been \"working through footage captured on mobile phones and CCTV\".\nHe added: \"There are over a hundred people at the gig that we are working to try and contact to potentially assist with our enquiries.\n\"We thank all those that have assisted us so far.\n\"We also know many more people were impacted on the night and afterwards, physically and psychologically.\"\nNorth West Ambulance Service said it had deployed crews, including its Hazardous Area Response Team, who carried out decontamination \"as a precaution\".\nThose who suffered symptoms had been taken to the Etihad stadium.\nSome fans complained the process, which involved them changing into paper white suits and putting their clothes in a plastic bag, was \"invasive\" and \"traumatic\".\nMany stayed quarantined for several hours before being able to leave in the early hours of Monday.\nGMP said: \"People's safety, and the safety of the wider community, was at the forefront of officers' minds throughout.\"\nThe substance was released at about 22:00 GMT, near the end of Toliver's show as part of his Nitrous â Octane world tour.\nConcertgoers have described feeling \"unsafe\" and seeing \"distressing\" scenes and people \"coughing up blood\".\nPosting on Instagram, Toliver said: \"My heart and prayers are with everyone that was injured.\n\"The only thing I love more than creating music is performing for my fans.\"\nCo-op Live, which reopened its doors on Thursday night for a gig by American singer Phoebe Bridgers, previously said its priority remained \"the safety and security of all visitors\" to the venue.\nListen to the best of BBC Radio Manchester on Sounds, watch BBC North West Tonight on BBC iPlayer and follow BBC Manchester on Facebook, external, X, external, and Instagram, external. You can also send story ideas via Whatsapp to 0808 100 2230.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "arrests have been made and the substance has not yet been identified."
+    ],
+    [
+     "del",
+     "Acting"
+    ],
+    [
+     "ins",
+     "Assistant"
+    ],
+    [
+     "eq",
+     "Chief Constable Tom Harding said: \"We're working to identify those"
+    ],
+    [
+     "del",
+     "[robberies]"
+    ],
+    [
+     "ins",
+     "[robbery]"
+    ],
+    [
+     "eq",
+     "suspects and the substance that we believe was released in the crowd"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "spray or gas was released into the crowd in Zurich and Paris."
+    ],
+    [
+     "del",
+     "'Working through footage'"
+    ],
+    [
+     "eq",
+     "Jess Kinyata, 20, from West London, who was one of 12,000 people"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Some fans complained the process, which involved them changing into paper white"
+    ],
+    [
+     "del",
+     "suits,"
+    ],
+    [
+     "ins",
+     "suits and putting their clothes in a plastic bag,"
+    ],
+    [
+     "eq",
+     "was \"invasive\" and \"traumatic\". Many stayed"
+    ],
+    [
+     "ins",
+     "quarantined"
+    ],
+    [
+     "eq",
+     "for several hours before being able to leave in the early hours of Monday."
+    ],
+    [
+     "ins",
+     "GMP said: \"People's safety, and the safety of the wider community, was at the forefront of officers' minds throughout.\" The substance was released at about 22:00 GMT, near the end of Toliver's show as part of his Nitrous â Octane world tour. Concertgoers have described feeling \"unsafe\" and seeing \"distressing\" scenes and people \"coughing up blood\". Posting on Instagram, Toliver said: \"My heart and prayers are with everyone that was injured. \"The only thing I love more than creating music is performing for my fans.\" Co-op Live, which reopened its doors on Thursday night for a gig by American singer Phoebe Bridgers, previously said its priority remained \"the safety and security of all visitors\" to the venue. Listen to the best of BBC Radio Manchester on Sounds, watch BBC North West Tonight on BBC iPlayer and follow BBC Manchester on Facebook, external, X, external, and Instagram, external. You can also send story ideas via Whatsapp to 0808 100 2230."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.4695,
+  "numbers_changed": [
+   "00",
+   "0808",
+   "100",
+   "22",
+   "2230"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.986,
+ "adjudicated_by": "rules"
+}

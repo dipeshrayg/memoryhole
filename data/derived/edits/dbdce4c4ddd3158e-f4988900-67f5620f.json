@@ -1,0 +1,138 @@
+{
+ "id": "dbdce4c4ddd3158e-f4988900-67f5620f",
+ "url": "https://www.france24.com/en/across-africa-the-scars-of-south-africa-s-soweto-uprising-1",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-11-28T15:22:38Z",
+ "date": "2026-11-28",
+ "old_title": "Across Africa: The Scars of South Africa's Soweto Uprising",
+ "new_title": "Across Africa: The scars of South Africa's Soweto uprising",
+ "old_text": "Across Africa: The Scars of South Africa's Soweto Uprising\nIssued on:\n50 years ago, thousands of young South Africans from Soweto protested against apartheid's stranglehold on their education and the imposition of Afrikaans as a language of instruction. What began as a peaceful protest ended in bloodshed. And men in Northern Benin confront uncomfortable realities about the lives of the women who live and love them. [Archive edition, June 2026]",
+ "new_text": "Across Africa: The scars of South Africa's Soweto uprising\nIssued on:\nFifty years ago, thousands of young South Africans from Soweto protested against apartheid's stranglehold on their education and the imposition of Afrikaans as a language of instruction. What began as a peaceful protest ended in bloodshed. Also, men in northern Benin confront uncomfortable realities about the lives of the women who live with and love them. [Archive episode from June 2026].",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Across Africa: The"
+    ],
+    [
+     "del",
+     "Scars"
+    ],
+    [
+     "ins",
+     "scars"
+    ],
+    [
+     "eq",
+     "of South Africa's Soweto"
+    ],
+    [
+     "del",
+     "Uprising"
+    ],
+    [
+     "ins",
+     "uprising"
+    ],
+    [
+     "eq",
+     "Issued on:"
+    ],
+    [
+     "del",
+     "50"
+    ],
+    [
+     "ins",
+     "Fifty"
+    ],
+    [
+     "eq",
+     "years ago, thousands of young South Africans from Soweto protested against apartheid's"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "language of instruction. What began as a peaceful protest ended in bloodshed."
+    ],
+    [
+     "del",
+     "And"
+    ],
+    [
+     "ins",
+     "Also,"
+    ],
+    [
+     "eq",
+     "men in"
+    ],
+    [
+     "del",
+     "Northern"
+    ],
+    [
+     "ins",
+     "northern"
+    ],
+    [
+     "eq",
+     "Benin confront uncomfortable realities about the lives of the women who live"
+    ],
+    [
+     "ins",
+     "with"
+    ],
+    [
+     "eq",
+     "and love them. [Archive"
+    ],
+    [
+     "del",
+     "edition,"
+    ],
+    [
+     "ins",
+     "episode from"
+    ],
+    [
+     "eq",
+     "June"
+    ],
+    [
+     "del",
+     "2026]"
+    ],
+    [
+     "ins",
+     "2026]."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2286,
+  "numbers_changed": [
+   "50"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 1.1,
+ "similarity": 0.994,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "a6791afb5bd1158b-2d976bf8-40e286b2",
+ "url": "https://www.dw.com/en/dutch-authorities-seize-26-critically-endangered-turtles-from-luggage-of-passenger-bound-for-hong-kong/a-80077824?maca=en-rss-en-all-1573-rdf",
+ "domain": "www.dw.com",
+ "source": "Deutsche Welle",
+ "country": "Germany",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-11-28T15:21:46Z",
+ "date": "2026-11-28",
+ "old_title": "Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong",
+ "new_title": "Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong",
+ "old_text": "The Netherlands Food and Consumer Product Safety Authority (NVWA) said on Friday that it had seized more than two dozen critically endangered turtles that customs officers found in a passenger's luggage at Amsterdam's Schiphol Airport.\nThe Vallarta mud turtles discovered in the luggage of a man flying to Hong Kong via Schiphol are endemic to Mexico. They were only formally discovered and catalogued in 2018 and are one of the smallest of all known species of turtle.\n\"These highly rare and protected turtles were presumably taken from the wild in Mexico, where an estimated population of only about 300 of these animals remain,\" the NVWA said in a press release.\nHow were the turtles discovered and smuggled?\nDutch customs agents discovered the animals on November 21 during a regular inspection and then alerted the NVWA, as the responsible agency for such cases, on realizing that they had uncovered live fauna.\nPolice then arrested the man at the NVWA's request, and the NVWA said in Friday's statement that he was still in custody, with federal prosecutors continuing their investigations.\n\"Most of the turtles were packed in a box alongside a toy car, while others were placed inside a sealed sock within a suitcase,\" the NVWA wrote. \"The animals had been wrapped in duct tape, which prevented them from moving. All of the turtles survived the journey.\"\nAuthorities said the turtles were being housed at a specialized rescue facility, \"where the duct tape was carefully removed,\" and where they were \"receiving the care they require.\"\nWhat are Vallarta mud turtles?\nVallarta mud turtles are exceptionally small freshwater turtles that only entered the taxonomical record in 2018, endemic to a very small area in western Mexico.\nRelatively little is known about the creature owing both to its recent discovery and the damage to its habitat caused by urbanization and a growing tourist trade in the Mexican state of Jalisco.\nThe Turtle Island organization in Graz, Austria - which recently started breeding the turtles in Austria as a \"genetic reservoir for eventual rewilding\" and is working to help preserve them in Mexico - considers it \"the world's smallest turtle species,\" and estimates that \"over 99%\" of its natural habitat has been lost to urbanization.\nRoads and traffic are a particular risk for the slow-moving creatures.\n\"Despite strict protections, their small size and striking appearance make them prime targets for illegal collectors,\" Turtle Island says when detailing other risks to the tiny animals, that are not known to grow larger than 10 centimeters (less than 4 inches) in length.\nThe IUCN Red List classifies it as \"Critically Endangered\" and it is subject to the highest level of protection under the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES).\n\"The suspected poaching of 26 of these turtles from the wild may have reduced the population by nearly 10%,\" the NVWA wrote, basing its figure on the estimated population of around 300 of the turtles in the wild.\nThe agency urged people to report any suspected instances of illegal trade of protected animal or plant species, whether \"via online forums, marketplaces, bird fairs, or antique and curiosity markets.\"",
+ "new_text": "The Netherlands Food and Consumer Product Safety Authority (NVWA) said on Friday that it had seized more than two dozen critically endangered turtles that customs officers found in a passenger's luggage at Amsterdam's Schiphol Airport.\nThe Vallarta mud turtles discovered in the luggage of a man flying to Hong Kong via Schiphol are endemic to Mexico. They were only formally discovered and catalogued in 2018 and are one of the smallest of all known species of turtle.\n\"These highly rare and protected turtles were presumably taken from the wild in Mexico, where an estimated population of only about 300 of these animals remain,\" the NVWA said in a press release.\nHow were the turtles discovered and smuggled?\nDutch customs agents discovered the animals on November 21 during a regular inspection and then alerted the NVWA, as the responsible agency for such cases, on realizing that they had uncovered live fauna.\nPolice then arrested the man at the NVWA's request, and the NVWA said in Friday's statement that he was still in custody, with federal prosecutors continuing their investigations.\n\"Most of the turtles were packed in a box alongside a toy car, while others were placed inside a sealed sock within a suitcase,\" the NVWA wrote. \"The animals had been wrapped in duct tape, which prevented them from moving. All of the turtles survived the journey.\"\nAuthorities said the turtles were being housed at a specialized rescue facility, \"where the duct tape was carefully removed,\" and where they were \"receiving the care they require.\"\nWhat are Vallarta mud turtles?\nVallarta mud turtles are exceptionally small freshwater turtles that only entered the taxonomical record in 2018, endemic to an area in western Mexico.\nRelatively little is known about the creature owing both to its recent discovery and the damage to its habitat caused by urbanization and a growing tourist trade in the Mexican state of Jalisco.\nThe Turtle Island organization in Graz, Austria - which recently started breeding the turtles in Austria as a \"genetic reservoir for eventual rewilding\" and is working to help preserve them in Mexico - considers it \"the world's smallest turtle species,\" and estimates that \"over 99%\" of its natural habitat has been lost to urbanization.\nRoads and traffic are a particular risk for the slow-moving creatures.\n\"Despite strict protections, their small size and striking appearance make them prime targets for illegal collectors,\" Turtle Island says when detailing other risks to the tiny animals, that are not known to grow larger than 10 centimeters (less than 4 inches) in length.\nThe IUCN Red List classifies it as \"Critically Endangered\" and it is subject to the highest level of protection under the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES).\n\"The suspected poaching of 26 of these turtles from the wild may have reduced the population by nearly 10%,\" the NVWA wrote, basing its figure on the estimated population of around 300 of the turtles in the wild.\nThe agency urged people to report any suspected instances of illegal trade of protected animal or plant species, whether \"via online forums, marketplaces, bird fairs, or antique and curiosity markets.\"",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "freshwater turtles that only entered the taxonomical record in 2018, endemic to"
+    ],
+    [
+     "del",
+     "a very small"
+    ],
+    [
+     "ins",
+     "an"
+    ],
+    [
+     "eq",
+     "area in western Mexico. Relatively little is known about the creature owing"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0076,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}
