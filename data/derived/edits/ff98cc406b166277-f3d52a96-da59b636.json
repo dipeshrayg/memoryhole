@@ -1,0 +1,64 @@
+{
+ "id": "ff98cc406b166277-f3d52a96-da59b636",
+ "url": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-11-29T15:24:37Z",
+ "date": "2026-11-29",
+ "old_title": "France holds nationwide protests against violence towards women",
+ "new_title": "France holds nationwide protests against violence towards women",
+ "old_text": "Video content Video\nFrance holds nationwide protests against violence towards women\nIssued on: Modified:\nShare\nDemonstrations condemning violence against women are set to draw thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists expected to take part. The marches come amid a broader wave of social unrest, with cost-of-living protests entering their seventh consecutive week.",
+ "new_text": "Video content Video\nFrance holds nationwide protests against violence towards women\nIssued on: Modified:\nShare\nDemonstrations condemning violence against women drew thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists joining in. The marches come amid a broader wave of social unrest, with cost-of-living protests entering their seventh consecutive week.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "violence towards women Issued on: Modified: Share Demonstrations condemning violence against women"
+    ],
+    [
+     "del",
+     "are set to draw"
+    ],
+    [
+     "ins",
+     "drew"
+    ],
+    [
+     "eq",
+     "thousands across France on Saturday, with feminist organisations, labour unions, students and Yellow Vest activists"
+    ],
+    [
+     "del",
+     "expected to take part."
+    ],
+    [
+     "ins",
+     "joining in."
+    ],
+    [
+     "eq",
+     "The marches come amid a broader wave of social unrest, with cost-of-living protests entering their seventh consecutive week."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1803,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9911,
+ "adjudicated_by": "rules"
+}

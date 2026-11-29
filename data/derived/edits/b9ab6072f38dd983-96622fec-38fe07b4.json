@@ -1,0 +1,88 @@
+{
+ "id": "b9ab6072f38dd983-96622fec-38fe07b4",
+ "url": "https://www.theguardian.com/sport/2026/nov/28/gb-davis-cup-carlos-alcaraz-arthur-fery-tennis-spain",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-11-29T15:35:31Z",
+ "date": "2026-11-29",
+ "old_title": "Great Britain crash out of Davis Cup after Carlos Alcaraz dominates Arthur Fery",
+ "new_title": "Great Britain crash out of Davis Cup after Carlos Alcaraz dominates Arthur Fery",
+ "old_text": "Carlos Alcaraz made a triumphant return to Davis Cup action on Saturday by thrashing Britain's Arthur Fery to send Spain into the final against Italy, the holders. The world No 3 was in total control in the BolognaFiere Arena to outclass Fery 6-2, 6-1 and give his side an unassailable 2-0 ‌lead.\nEarlier, Spain's ‌new rising force Rafael Jodar beat Cameron Norrie 6-2, 7-5. Spain will now seek to avenge last year's final loss to Italy in Sunday's showpiece.\nAlcaraz had tape on his right knee and a strapping ‌on his left thigh, but was never really extended by an overpowered Fery who rose to become British No 1 after a stunning run to the Wimbledon semi-finals in July.\nThe seven-time grand slam champion will now set his sights on ticking off one of the few major prizes to elude him by propelling ‌Spain to their first title since 2019.\nBritain's defeat ended the 16-year reign of the captain, Leon Smith, who will now step down.\n\"I'm just really happy, really proud, giving that point to Spain to qualify for the finals,\" said Alcaraz, who played no part in his country's run to the 2025 final. \"It's going to be a massive day. I'm going to really enjoy my time on court. I'm going to do whatever it takes to win. It's something I've been chasing for a really long time.\"\nOf his victory over Norrie, Jodar said: \"I knew Cam is a very tough player but I did a great job to stay calm. It was difficult at the end, but I'm glad at the way I could close it out.\"",
+ "new_text": "Carlos Alcaraz made a triumphant return to Davis Cup action on Saturday by thrashing Britain's Arthur Fery to send Spain into the final against Italy, the holders. The world No 3 was in total control in the BolognaFiere Arena to outclass Fery 6-2, 6-1 and give his side an unassailable 2-0 ‌lead.\nEarlier, Spain's ‌new rising force Rafael Jodar beat Cameron Norrie 6-2, 7-5. Spain will seek to avenge last year's final loss to Italy in Sunday's showpiece.\nAlcaraz had tape on his right knee and a strapping ‌on his left thigh, but was never really extended by an overpowered Fery, who rose to become British No 1 after a stunning run to the Wimbledon semi-finals in July.\nThe seven-time grand slam champion will now set his sights on ticking off one of the few major prizes to elude him by propelling ‌Spain to their first title since 2019.\nBritain's defeat ended the 16-year reign of the captain, Leon Smith, who will now step down.\n\"I'm just really happy, really proud, giving that point to Spain to qualify for the finals,\" said Alcaraz, who played no part in his country's run to the 2025 final. \"It's going to be a massive day. I'm going to really enjoy my time on court. I'm going to do whatever it takes to win. It's something I've been chasing for a really long time.\"\nOf his victory over Norrie, Jodar said: \"I knew Cam is a very tough player but I did a great job to stay calm. It was difficult at the end, but I'm glad at the way I could close it out.\"\nNorrie said: \"I was proud that I fought and gave everything and got myself into that match when he was probably playing his best level. He really does suffocate you with his quality of shot. He moved really, really well, he defended incredibly well. He's playing a really complete game already.\"\nIt was a bruising end to the year for Fery, who said: \"I'm disappointed I wasn't able to help the team with a point.\n\"Obviously I had a very tough draw both days. It's the first time I played Carlos. It's a bit of a special occasion. A bit different in Davis Cup, semi-final, definitely some added pressure because of that.\n\"I felt like I could have done better. It's not easy to face those two guys. A little bit of a shame on a personal level to finish such a great season for me on two tough losses like that. I think also it will allow me in the long term to grow and hopefully improve.\"\nThe tears had flowed for Smith during a team dinner earlier this week, with the Scot describing himself as a \"blubbering mess\", but he held it together as he waved a final goodbye to the Davis Cup arena.\n\"I think I got it out of my system,\" said Smith, whose first tie was in 2010. \"Obviously I'm emotional. It's an emotional time. It's been a long time. When you're in the match, you're not really thinking about that. I was watching Arthur, enjoying being on the court with the guys this week. Today was no different.\n\"I'm at peace with my decision. I've loved it. I've still got all the memories. That's not going to go. So I'm happy.\"\nLorenzo Musetti and Andrea Vavassori won the deciding doubles to clinch Italy's 2-1 win over Czechia. Musetti and Vavassori went a set down against Jiri Lehecka and Tomas Machac, but encouraged by a partisan crowd they came back for a 3-6, 6-1, 7-6 (4) victory.\nMusetti put Italy ahead with a 6-3, 6-4 win over Jakub Mensik. However, Lehecka levelled the match for the Czechs when he beat the world No 7, Flavio Cobolli, 6-2, 1-6, 6-3.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "‌new rising force Rafael Jodar beat Cameron Norrie 6-2, 7-5. Spain will"
+    ],
+    [
+     "del",
+     "now"
+    ],
+    [
+     "eq",
+     "seek to avenge last year's final loss to Italy in Sunday's showpiece."
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "‌on his left thigh, but was never really extended by an overpowered"
+    ],
+    [
+     "del",
+     "Fery"
+    ],
+    [
+     "ins",
+     "Fery,"
+    ],
+    [
+     "eq",
+     "who rose to become British No 1 after a stunning run to"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "end, but I'm glad at the way I could close it out.\""
+    ],
+    [
+     "ins",
+     "Norrie said: \"I was proud that I fought and gave everything and got myself into that match when he was probably playing his best level. He really does suffocate you with his quality of shot. He moved really, really well, he defended incredibly well. He's playing a really complete game already.\" It was a bruising end to the year for Fery, who said: \"I'm disappointed I wasn't able to help the team with a point. \"Obviously I had a very tough draw both days. It's the first time I played Carlos. It's a bit of a special occasion. A bit different in Davis Cup, semi-final, definitely some added pressure because of that. \"I felt like I could have done better. It's not easy to face those two guys. A little bit of a shame on a personal level to finish such a great season for me on two tough losses like that. I think also it will allow me in the long term to grow and hopefully improve.\" The tears had flowed for Smith during a team dinner earlier this week, with the Scot describing himself as a \"blubbering mess\", but he held it together as he waved a final goodbye to the Davis Cup arena. \"I think I got it out of my system,\" said Smith, whose first tie was in 2010. \"Obviously I'm emotional. It's an emotional time. It's been a long time. When you're in the match, you're not really thinking about that. I was watching Arthur, enjoying being on the court with the guys this week. Today was no different. \"I'm at peace with my decision. I've loved it. I've still got all the memories. That's not going to go. So I'm happy.\" Lorenzo Musetti and Andrea Vavassori won the deciding doubles to clinch Italy's 2-1 win over Czechia. Musetti and Vavassori went a set down against Jiri Lehecka and Tomas Machac, but encouraged by a partisan crowd they came back for a 3-6, 6-1, 7-6 (4) victory. Musetti put Italy ahead with a 6-3, 6-4 win over Jakub Mensik. However, Lehecka levelled the match for the Czechs when he beat the world No 7, Flavio Cobolli, 6-2, 1-6, 6-3."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 1.3493,
+  "numbers_changed": [
+   "1",
+   "2",
+   "2010",
+   "3",
+   "4",
+   "6",
+   "7"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9992,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,98 @@
+{
+ "id": "027e6296bb4f56d2-bc94d594-194b13e9",
+ "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+ "domain": "www.aljazeera.com",
+ "source": "Al Jazeera",
+ "country": "Qatar",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-11-29T15:22:47Z",
+ "date": "2026-11-29",
+ "old_title": "Albania police, protesters clash as thousands rally against the government",
+ "new_title": "Albania police, protesters clash as thousands rally against the government",
+ "old_text": "Clashes have broken out between police and protesters in another antigovernment protest in Albania, this one called by students and opposition figures to mark the country's Independence Day.\nAlbanian police used water cannon and tear gas on protesters gathered in the capital, Tirana, on Saturday, as demonstrators threw stones and petrol bombs to try to smash street cameras and government building windows.\nVideo footage showed the main boulevard blanketed in thick smoke as protesters and police exchanged projectiles. The health ministry said eight people were injured, including a police officer and two journalists.\nThe clashes are the latest in a long series of antigovernment protests in Albania demanding the resignation of Prime ‌Minister Edi Rama.\nThe leaderless protest movement, which became known as the Flamingo Revolution, began in May with peaceful rallies against a luxury hotel project in a coastal nature reserve linked to United States President Donald Trump's family.\nThe project fuelled anger over alleged corruption, as protests expanded in October to include poor healthcare facilities and a lack of prospects for young people.\nNovember 28 is typically a day of national celebrations and a public holiday, as this year marks the 114th anniversary of the country's declaration of independence.\nBut this year, thousands gathered in central Tirana as students and opposition parties both called for a nationwide protest.\nPolice were deployed along the main roads leading in and out of the capital on Saturday, conducting vehicle checks.\n\"I came here specifically for the protest,\" Arian Lleshi, a 33-year-old who travelled to Tirana from the United Kingdom, told The Associated Press. \"Why? Because we have been suffering for far too long. We have spread ourselves across Europe and around the world, and it is almost as if we are citizens without a state. We are like stateless citizens.\"\nThe political parties in Albania since the fall of communism in the 1990s \"no longer represent anyone,\" Lleshi said.\n\"They need to make way for a new generation of intellectuals and people who have a greater stake in the country's future.\"\nTirana resident Suzana Gjeta, a retiree, told the AP she was demonstrating for both young people and those like herself \"who are living on just 120 euros [$131] a month\".\n\"We hope this system will go, that Edi Rama will go and that this corruption will end,\" she said.\nIn late October, the government gave police the power to temporarily restrict gatherings near public institutions and impose fines on protesters caught looting and concealing their identity. Protests have since drawn smaller crowds.\nThe European Union, which the Balkan nation aspires to join, has called for an investigation into excessive force by police and called on \"all sides to de-escalate the tension\".",
+ "new_text": "Clashes have broken out between police and protesters in another antigovernment protest in Albania, this one called by students and opposition figures to mark the country's Independence Day.\nAlbanian police used water cannon and tear gas on protesters gathered in the capital, Tirana, on Saturday, as demonstrators threw stones and petrol bombs to try to smash street cameras and government building windows.\nThe health ministry said that 35 people had been injured, including police officers and journalists.\nThe protest began peacefully, but small groups of masked demonstrators broke away and began smashing the windows of ministry buildings along the march route.\nVideo footage showed the main boulevard blanketed in thick smoke as protesters and police exchanged projectiles. Footage also recorded the interior of the environment ministry building set on fire.\nMasked protesters were seen smashing windows at the transport ministry and central bank and trying to break down the interior ministry door, AFP news agency reported. Police officers also fired rubber bullets at civilians on at least one occasion, AFP added.\nThe clashes are the latest in a long series of antigovernment protests in Albania demanding the resignation of Prime ‌Minister Edi Rama.\nThe leaderless protest movement, which became known as the Flamingo Revolution, began in May with peaceful rallies against a luxury hotel project in a coastal nature reserve linked to United States President Donald Trump's family.\nThe project fuelled anger over alleged corruption, as protests expanded in October to include poor healthcare facilities and a lack of prospects for young people.\nNovember 28 is typically a day of national celebrations and a public holiday, as this year marks the 114th anniversary of the country's declaration of independence.\nBut this year, thousands gathered in central Tirana as students and opposition parties both called for a nationwide protest.\nPolice were deployed along the main roads leading in and out of the capital on Saturday, conducting vehicle checks.\n\"I came here specifically for the protest,\" Arian Lleshi, a 33-year-old who travelled to Tirana from the United Kingdom, told The Associated Press. \"Why? Because we have been suffering for far too long. We have spread ourselves across Europe and around the world, and it is almost as if we are citizens without a state. We are like stateless citizens.\"\nThe political parties in Albania since the fall of communism in the 1990s \"no longer represent anyone,\" Lleshi said.\n\"They need to make way for a new generation of intellectuals and people who have a greater stake in the country's future.\"\nTirana resident Suzana Gjeta, a retiree, told the AP she was demonstrating for both young people and those like herself \"who are living on just 120 euros [$131] a month\".\n\"We hope this system will go, that Edi Rama will go and that this corruption will end,\" she said.\nIn late October, the government gave police the power to temporarily restrict gatherings near public institutions and impose fines on protesters caught looting and concealing their identity. Protests have since drawn smaller crowds.\nThe European Union, which the Balkan nation aspires to join, has called for an investigation into excessive force by police and called on \"all sides to de-escalate the tension\".",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "petrol bombs to try to smash street cameras and government building windows."
+    ],
+    [
+     "ins",
+     "The health ministry said that 35 people had been injured, including police officers and journalists. The protest began peacefully, but small groups of masked demonstrators broke away and began smashing the windows of ministry buildings along the march route."
+    ],
+    [
+     "eq",
+     "Video footage showed the main boulevard blanketed in thick smoke as protesters and police exchanged projectiles."
+    ],
+    [
+     "del",
+     "The health"
+    ],
+    [
+     "ins",
+     "Footage also recorded the interior of the environment"
+    ],
+    [
+     "eq",
+     "ministry"
+    ],
+    [
+     "del",
+     "said eight people"
+    ],
+    [
+     "ins",
+     "building set on fire. Masked protesters"
+    ],
+    [
+     "eq",
+     "were"
+    ],
+    [
+     "del",
+     "injured, including a police officer"
+    ],
+    [
+     "ins",
+     "seen smashing windows at the transport ministry"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "two journalists."
+    ],
+    [
+     "ins",
+     "central bank and trying to break down the interior ministry door, AFP news agency reported. Police officers also fired rubber bullets at civilians on at least one occasion, AFP added."
+    ],
+    [
+     "eq",
+     "The clashes are the latest in a long series of antigovernment protests"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2262,
+  "numbers_changed": [
+   "35"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 2,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 1.298,
+ "similarity": 0.9036,
+ "adjudicated_by": "rules"
+}

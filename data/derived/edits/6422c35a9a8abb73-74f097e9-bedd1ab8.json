@@ -1,0 +1,236 @@
+{
+ "id": "6422c35a9a8abb73-74f097e9-bedd1ab8",
+ "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+ "domain": "www.gov.uk",
+ "source": "GOV.UK announcements",
+ "country": "United Kingdom",
+ "category": "government",
+ "lang": "en",
+ "detected_at": "2026-11-29T15:30:14Z",
+ "date": "2026-11-29",
+ "old_title": "Temporary disruption to some DWP online services",
+ "new_title": "Temporary disruption to some DWP online services",
+ "old_text": "Temporary disruption to some DWP online services\nSome DWP online services may be temporarily unavailable.\nWe have taken some DWP online services offline as a precaution after we identified a cyber incident affecting our systems.\nWe are working closely with the National Cyber Security Centre and Government Cyber Coordination Centre to investigate and to bring services back online as quickly as possible and to minimise any disruption.\nRegular benefit and pension payments are not affected and will be paid as normal.\nAs always, we will never ask for your personal information via text or email. Find out how to avoid and report internet scams and phishing.\nWhat should DWP customers do?\nIf customers need help, they should call their usual benefit line, and DWP staff will support them. All benefit helpline numbers can be found on GOV.UK.\nAs we work to resolve this cyber incident as quickly and safely as possible, customers who do not attend or cannot update their circumstances will not be sanctioned. Sanctions already processed earlier will still apply.",
+ "new_text": "Temporary disruption to some DWP online services\nDWP online services are unavailable.\nOur team and specialist cyber experts continue to investigate a cyber-attack on DWP's systems.\nAlongside the National Cyber Security Centre and Government Cyber Coordination Centre, we are working to understand the cause of an attempt to gain unauthorised access to our systems. The DWP has well-rehearsed plans for these scenarios, which were immediately implemented.\nWe want to reassure customers that regular benefit and pension payments will continue to be paid as normal, while our teams work at pace to safely restore online services for the public.\nCustomers should remain vigilant to scams and remember that DWP will never ask for personal or financial information by text message or email. Find out how to avoid and report internet scams and phishing.\nWhat should DWP customers do?\nIf customers need help, they should call their usual benefit line, and DWP staff will support them. All benefit helpline numbers can be found on GOV.UK.\nAs we work to resolve this cyber attack as quickly and safely as possible, customers who do not attend or cannot update their circumstances will not be sanctioned. Sanctions already processed will still apply.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Temporary disruption to some DWP online services"
+    ],
+    [
+     "del",
+     "Some"
+    ],
+    [
+     "eq",
+     "DWP online services"
+    ],
+    [
+     "del",
+     "may be temporarily"
+    ],
+    [
+     "ins",
+     "are"
+    ],
+    [
+     "eq",
+     "unavailable."
+    ],
+    [
+     "del",
+     "We have taken some DWP online services offline as"
+    ],
+    [
+     "ins",
+     "Our team and specialist cyber experts continue to investigate"
+    ],
+    [
+     "eq",
+     "a"
+    ],
+    [
+     "del",
+     "precaution after we identified a cyber incident affecting our"
+    ],
+    [
+     "ins",
+     "cyber-attack on DWP's"
+    ],
+    [
+     "eq",
+     "systems."
+    ],
+    [
+     "del",
+     "We are working closely with"
+    ],
+    [
+     "ins",
+     "Alongside"
+    ],
+    [
+     "eq",
+     "the National Cyber Security Centre and Government Cyber Coordination"
+    ],
+    [
+     "del",
+     "Centre"
+    ],
+    [
+     "ins",
+     "Centre, we are working"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "investigate and"
+    ],
+    [
+     "ins",
+     "understand the cause of an attempt"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "bring services back online as quickly as possible and"
+    ],
+    [
+     "ins",
+     "gain unauthorised access"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "minimise any disruption. Regular"
+    ],
+    [
+     "ins",
+     "our systems. The DWP has well-rehearsed plans for these scenarios, which were immediately implemented. We want to reassure customers that regular"
+    ],
+    [
+     "eq",
+     "benefit and pension payments"
+    ],
+    [
+     "del",
+     "are not affected and"
+    ],
+    [
+     "eq",
+     "will"
+    ],
+    [
+     "ins",
+     "continue to"
+    ],
+    [
+     "eq",
+     "be paid as"
+    ],
+    [
+     "del",
+     "normal. As always, we"
+    ],
+    [
+     "ins",
+     "normal, while our teams work at pace to safely restore online services for the public. Customers should remain vigilant to scams and remember that DWP"
+    ],
+    [
+     "eq",
+     "will never ask for"
+    ],
+    [
+     "del",
+     "your"
+    ],
+    [
+     "eq",
+     "personal"
+    ],
+    [
+     "ins",
+     "or financial"
+    ],
+    [
+     "eq",
+     "information"
+    ],
+    [
+     "del",
+     "via"
+    ],
+    [
+     "ins",
+     "by"
+    ],
+    [
+     "eq",
+     "text"
+    ],
+    [
+     "ins",
+     "message"
+    ],
+    [
+     "eq",
+     "or email. Find out how to avoid and report internet scams and"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "can be found on GOV.UK. As we work to resolve this cyber"
+    ],
+    [
+     "del",
+     "incident"
+    ],
+    [
+     "ins",
+     "attack"
+    ],
+    [
+     "eq",
+     "as quickly and safely as possible, customers who do not attend or cannot update their circumstances will not be sanctioned. Sanctions already processed"
+    ],
+    [
+     "del",
+     "earlier"
+    ],
+    [
+     "eq",
+     "will still apply."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.7849,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.07,
+ "similarity": 0.9584,
+ "adjudicated_by": "rules"
+}

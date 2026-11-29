@@ -1,0 +1,480 @@
+{
+ "id": "a5b4ce71f0ecbff8-40bb18d0-e87b18c7",
+ "url": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-11-29T15:20:39Z",
+ "date": "2026-11-29",
+ "old_title": "Woman, 21, dies in Hednesford crash following police pursuit",
+ "new_title": "Woman, 21, dies in Hednesford crash following police pursuit",
+ "old_text": "- Published\nTwo police forces are being investigated after a 21-year-old woman died in a crash following a police pursuit in Staffordshire.\nThe front-seat passenger of a Seat Ibiza, which had been followed by officers, died at the scene of the crash in Rugeley Road, Hednesford, just after 23:00 GMT on Friday, Staffordshire Police said.\nThe force said the Seat collided with a Vauxhall Astra, which was also being driven by a member of the public, after the police pursuit.\nA 23-year-old man from the Walsall area was arrested on suspicion of causing death by dangerous driving. The force said the Astra driver was helping with police inquiries.\nThe incident has been referred to the Independent Office for Police Conduct (IOPC) due to the police involvement before the collision.\nThe IOPC has confirmed it is investigating the involvement of both West Midlands Police and Staffordshire Police, and added it would be contacting the woman's family to offer its condolences and explain its role.\nWest Midlands Ambulance Service took two other people from the scene to hospital with injuries not believed to be life-threatening or life-changing.\nThe woman's next-of-kin have been informed and are being supported by trained police officers.\nThe route has reopened to traffic after being cordoned off following the incident.\nStaffordshire Police has appealed to witnesses who were in the area at the time or saw the vehicles beforehand to get in touch.\nThe IOPC began its independent investigation just after midnight on Saturday after being alerted by police, and sent investigators to the scene to begin gathering evidence.\nIn a statement, an IOPC spokesperson said they understood a police patrol car had begun a pursuit after a Seat Ibiza, believed to be being driven using cloned plates, after it failed to stop for police in Hednesford.\n\"During the pursuit, the Seat crashed and collided with a Vauxhall Astra.\"\nThe investigation would look at \"police actions\" prior to the fatal collision, they added.",
+ "new_text": "- Published\nStaffordshire Police and West Midlands Police are under investigation after a 21-year-old woman died in a crash following a police pursuit in Staffordshire.\nThe woman, who was a front-seat passenger in a Seat Ibiza being followed by officers, died at the scene of the collision on Rugeley Road in Hednesford shortly after 23:00 GMT on Friday, Staffordshire Police said.\nThe force said the Seat collided with a Vauxhall Astra being driven by a member of the public.\nA 23-year-old man from the Walsall area has been arrested on suspicion of causing death by dangerous driving, while the Astra driver is assisting police with their inquiries.\nWest Midlands Ambulance Service said two other people were taken to hospital with injuries not believed to be life-threatening or life-changing.\nThe woman's next of kin have been informed and are being supported by specially trained officers.\nThe incident was referred to the Independent Office for Police Conduct (IOPC), which is investigating the involvement of both Staffordshire Police and West Midlands Police, because of police contact with the vehicle before the crash.\nThe watchdog said it would contact the woman's family to offer its condolences and explain its role in the investigation.\nThe IOPC launched its independent investigation shortly after midnight on Saturday after being notified by police and sent investigators to the scene to gather evidence.\nAn IOPC spokesperson said a police patrol car had begun pursuing the Seat Ibiza, which was believed to be using cloned number plates, after it failed to stop for officers in Hednesford.\n\"During the pursuit, the Seat crashed and collided with a Vauxhall Astra,\" the spokesperson said.\nThey added the investigation would examine police actions before the fatal collision.\nRugeley Road, which was closed following the crash, has since reopened.\nStaffordshire Police has appealed for witnesses who were in the area at the time, or who saw either vehicle beforehand, to come forward.\nA spokesperson for West Midlands Police said: \"We're assisting both Staffordshire Police and the IOPC with their investigations.\n\"Our thoughts remain with the family of the woman who died.\"",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published"
+    ],
+    [
+     "del",
+     "Two police forces"
+    ],
+    [
+     "ins",
+     "Staffordshire Police and West Midlands Police"
+    ],
+    [
+     "eq",
+     "are"
+    ],
+    [
+     "del",
+     "being investigated"
+    ],
+    [
+     "ins",
+     "under investigation"
+    ],
+    [
+     "eq",
+     "after a 21-year-old woman died in a crash following a police pursuit in Staffordshire. The"
+    ],
+    [
+     "ins",
+     "woman, who was a"
+    ],
+    [
+     "eq",
+     "front-seat passenger"
+    ],
+    [
+     "del",
+     "of"
+    ],
+    [
+     "ins",
+     "in"
+    ],
+    [
+     "eq",
+     "a Seat"
+    ],
+    [
+     "del",
+     "Ibiza, which had been"
+    ],
+    [
+     "ins",
+     "Ibiza being"
+    ],
+    [
+     "eq",
+     "followed by officers, died at the scene of the"
+    ],
+    [
+     "del",
+     "crash"
+    ],
+    [
+     "ins",
+     "collision on Rugeley Road"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "Rugeley Road, Hednesford, just"
+    ],
+    [
+     "ins",
+     "Hednesford shortly"
+    ],
+    [
+     "eq",
+     "after 23:00 GMT on Friday, Staffordshire Police said. The force said the Seat collided with a Vauxhall"
+    ],
+    [
+     "del",
+     "Astra, which was also"
+    ],
+    [
+     "ins",
+     "Astra"
+    ],
+    [
+     "eq",
+     "being driven by a member of the"
+    ],
+    [
+     "del",
+     "public, after the police pursuit."
+    ],
+    [
+     "ins",
+     "public."
+    ],
+    [
+     "eq",
+     "A 23-year-old man from the Walsall area"
+    ],
+    [
+     "del",
+     "was"
+    ],
+    [
+     "ins",
+     "has been"
+    ],
+    [
+     "eq",
+     "arrested on suspicion of causing death by dangerous"
+    ],
+    [
+     "del",
+     "driving. The force said"
+    ],
+    [
+     "ins",
+     "driving, while"
+    ],
+    [
+     "eq",
+     "the Astra driver"
+    ],
+    [
+     "del",
+     "was helping"
+    ],
+    [
+     "ins",
+     "is assisting police"
+    ],
+    [
+     "eq",
+     "with"
+    ],
+    [
+     "del",
+     "police"
+    ],
+    [
+     "ins",
+     "their"
+    ],
+    [
+     "eq",
+     "inquiries."
+    ],
+    [
+     "del",
+     "The incident has been referred to the Independent Office for Police Conduct (IOPC) due to the police involvement before the collision. The IOPC has confirmed it is investigating the involvement of both West Midlands Police and Staffordshire Police, and added it would be contacting the woman's family to offer its condolences and explain its role."
+    ],
+    [
+     "eq",
+     "West Midlands Ambulance Service"
+    ],
+    [
+     "del",
+     "took"
+    ],
+    [
+     "ins",
+     "said"
+    ],
+    [
+     "eq",
+     "two other people"
+    ],
+    [
+     "del",
+     "from the scene"
+    ],
+    [
+     "ins",
+     "were taken"
+    ],
+    [
+     "eq",
+     "to hospital with injuries not believed to be life-threatening or life-changing. The woman's"
+    ],
+    [
+     "del",
+     "next-of-kin"
+    ],
+    [
+     "ins",
+     "next of kin"
+    ],
+    [
+     "eq",
+     "have been informed and are being supported by"
+    ],
+    [
+     "ins",
+     "specially"
+    ],
+    [
+     "eq",
+     "trained"
+    ],
+    [
+     "del",
+     "police"
+    ],
+    [
+     "eq",
+     "officers. The"
+    ],
+    [
+     "del",
+     "route has reopened"
+    ],
+    [
+     "ins",
+     "incident was referred"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "traffic after being cordoned off following"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "incident."
+    ],
+    [
+     "ins",
+     "Independent Office for Police Conduct (IOPC), which is investigating the involvement of both"
+    ],
+    [
+     "eq",
+     "Staffordshire Police"
+    ],
+    [
+     "del",
+     "has appealed"
+    ],
+    [
+     "ins",
+     "and West Midlands Police, because of police contact with the vehicle before the crash. The watchdog said it would contact the woman's family"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "witnesses who were"
+    ],
+    [
+     "ins",
+     "offer its condolences and explain its role"
+    ],
+    [
+     "eq",
+     "in the"
+    ],
+    [
+     "del",
+     "area at the time or saw the vehicles beforehand to get in touch."
+    ],
+    [
+     "ins",
+     "investigation."
+    ],
+    [
+     "eq",
+     "The IOPC"
+    ],
+    [
+     "del",
+     "began"
+    ],
+    [
+     "ins",
+     "launched"
+    ],
+    [
+     "eq",
+     "its independent investigation"
+    ],
+    [
+     "del",
+     "just"
+    ],
+    [
+     "ins",
+     "shortly"
+    ],
+    [
+     "eq",
+     "after midnight on Saturday after being"
+    ],
+    [
+     "del",
+     "alerted"
+    ],
+    [
+     "ins",
+     "notified"
+    ],
+    [
+     "eq",
+     "by"
+    ],
+    [
+     "del",
+     "police,"
+    ],
+    [
+     "ins",
+     "police"
+    ],
+    [
+     "eq",
+     "and sent investigators to the scene to"
+    ],
+    [
+     "del",
+     "begin gathering"
+    ],
+    [
+     "ins",
+     "gather"
+    ],
+    [
+     "eq",
+     "evidence."
+    ],
+    [
+     "del",
+     "In a statement, an"
+    ],
+    [
+     "ins",
+     "An"
+    ],
+    [
+     "eq",
+     "IOPC spokesperson said"
+    ],
+    [
+     "del",
+     "they understood"
+    ],
+    [
+     "eq",
+     "a police patrol car had begun"
+    ],
+    [
+     "del",
+     "a pursuit after a"
+    ],
+    [
+     "ins",
+     "pursuing the"
+    ],
+    [
+     "eq",
+     "Seat Ibiza,"
+    ],
+    [
+     "ins",
+     "which was"
+    ],
+    [
+     "eq",
+     "believed to be"
+    ],
+    [
+     "del",
+     "being driven"
+    ],
+    [
+     "eq",
+     "using cloned"
+    ],
+    [
+     "ins",
+     "number"
+    ],
+    [
+     "eq",
+     "plates, after it failed to stop for"
+    ],
+    [
+     "del",
+     "police"
+    ],
+    [
+     "ins",
+     "officers"
+    ],
+    [
+     "eq",
+     "in Hednesford. \"During the pursuit, the Seat crashed and collided with a Vauxhall"
+    ],
+    [
+     "del",
+     "Astra.\" The"
+    ],
+    [
+     "ins",
+     "Astra,\" the spokesperson said. They added the"
+    ],
+    [
+     "eq",
+     "investigation would"
+    ],
+    [
+     "del",
+     "look at \"police actions\" prior to"
+    ],
+    [
+     "ins",
+     "examine police actions before"
+    ],
+    [
+     "eq",
+     "the fatal"
+    ],
+    [
+     "del",
+     "collision, they added."
+    ],
+    [
+     "ins",
+     "collision. Rugeley Road, which was closed following the crash, has since reopened. Staffordshire Police has appealed for witnesses who were in the area at the time, or who saw either vehicle beforehand, to come forward. A spokesperson for West Midlands Police said: \"We're assisting both Staffordshire Police and the IOPC with their investigations. \"Our thoughts remain with the family of the woman who died.\""
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.9938,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 1,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.9,
+ "similarity": 0.9742,
+ "adjudicated_by": "rules"
+}
