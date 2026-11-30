@@ -1,0 +1,52 @@
+{
+ "id": "19a69e3caaa5d3ca-ced00dcf-dcc50cb3",
+ "url": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
+ "domain": "www.npr.org",
+ "source": "NPR",
+ "country": "United States",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-11-30T18:49:00Z",
+ "date": "2026-11-30",
+ "old_title": "Screen-free tweens try their hand at Dungeons & Dragons",
+ "new_title": "Screen-free tweens try their hand at Dungeons & Dragons",
+ "old_text": "Screen-free tweens try their hand at Dungeons & Dragons\nDungeons & Dragons has captivated players for more than 50 years.\nIn its early days, some parents complained that the role-playing game kept kids holed up inside for hours at a time. NPR even did a 10-minute piece on it in 1979.\nMore recently, D&D has come back into popular culture through shows including Stranger Things, a 2023 blockbuster movie and an influx of interest during the COVID-19 lockdowns.\nNow, what was once a nerdy pastime has become a screen-free parent's dream - a game that relies on imagination, a role of the dice and in-person communication.\n\"It's a great concoction,\" Ted Fair says. He's the (grown-up) Dungeon Master for a group of 9- to 12-year-old kids in Washington Heights in New York. \"When you're able to sit down with ... other people and harmonize like that.\"\nFair's group is part of Tweens Without Screens, a parent collective that focuses on providing technology-free activities for kids. They host events like knitting clubs and urban hikes. They have multiple D&D groups that meet monthly.\n\"I feel like part of what's kind of fun about it is we're trying to figure it out as we go along,\" said Rose Watson, a 12-year-old member of Fair's D&D crew.\nIn their most recent session, the group explored a cave and discovered a mysterious egg. Possibly a dragon egg? They didn't get a chance to find out! A low roll of the dice meant that instead of successfully stealing the egg, it crashed into pieces on the floor.\n\"It's like painting a picture in your mind,\" said Watson. She likes the in-person nature of the game. \"A big part of it is getting together with other people and friendship and making jokes.\"\n\"And collaboration!\" added her 9-year-old brother Leo Watson.\nFor fellow 9-year-old Amos Slodounik, it's about getting to try on a different personality.\n\"You can express yourself in different ways. You can be goofy and nobody will care,\" he said.\nAnd for Benjamin Cho, also 9, the fun is in the imagination. He spent much of the session drawing elaborate tools and creatures for their game (a healing spider donut, for example). \"I like D&D because there's a lot of items and things that you can make up.\"\nEdited by Lauren Migaki\nAudio story edited by Lauren Migaki, Nirvi Shah and Nicole Cohen\nAudio story produced by Lauren Migaki\nVisual design and development by LA Johnson",
+ "new_text": "Screen-free tweens try their hand at Dungeons & Dragons\nDungeons & Dragons has captivated players for more than 50 years.\nIn its early days, some parents complained that the role-playing game kept kids holed up inside for hours at a time. NPR even did a 10-minute piece on it in 1979.\nMore recently, D&D has come back into popular culture through shows including Stranger Things, a 2023 blockbuster movie and an influx of interest during the COVID-19 lockdowns.\nNow, what was once a nerdy pastime has become a screen-free parent's dream - a game that relies on imagination, a roll of the dice and in-person communication.\n\"It's a great concoction,\" Ted Fair says. He's the (grown-up) Dungeon Master for a group of 9- to 12-year-old kids in Washington Heights in New York. \"When you're able to sit down with ... other people and harmonize like that.\"\nFair's group is part of Tweens Without Screens, a parent collective that focuses on providing technology-free activities for kids. They host events like knitting clubs and urban hikes. They have multiple D&D groups that meet monthly.\n\"I feel like part of what's kind of fun about it is we're trying to figure it out as we go along,\" said Rose Watson, a 12-year-old member of Fair's D&D crew.\nIn their most recent session, the group explored a cave and discovered a mysterious egg. Possibly a dragon egg? They didn't get a chance to find out! A low roll of the dice meant that instead of successfully stealing the egg, it crashed into pieces on the floor.\n\"It's like painting a picture in your mind,\" said Watson. She likes the in-person nature of the game. \"A big part of it is getting together with other people and friendship and making jokes.\"\n\"And collaboration!\" added her 9-year-old brother Leo Watson.\nFor fellow 9-year-old Amos Slodounik, it's about getting to try on a different personality.\n\"You can express yourself in different ways. You can be goofy and nobody will care,\" he said.\nAnd for Benjamin Cho, also 9, the fun is in the imagination. He spent much of the session drawing elaborate tools and creatures for their game (a healing spider donut, for example). \"I like D&D because there's a lot of items and things that you can make up.\"\nEdited by Lauren Migaki\nAudio story edited by Lauren Migaki, Nirvi Shah and Nicole Cohen\nAudio story produced by Lauren Migaki\nVisual design and development by LA Johnson",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "a screen-free parent's dream - a game that relies on imagination, a"
+    ],
+    [
+     "del",
+     "role"
+    ],
+    [
+     "ins",
+     "roll"
+    ],
+    [
+     "eq",
+     "of the dice and in-person communication. \"It's a great concoction,\" Ted Fair"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0049,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9996,
+ "adjudicated_by": "rules"
+}

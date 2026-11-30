@@ -1,0 +1,48 @@
+{
+ "id": "8b2675a274a6505b-12a42a4d-e7ec0c5b",
+ "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-11-30T18:59:34Z",
+ "date": "2026-11-30",
+ "old_title": "Police at Man Utd training ground over fan protest",
+ "new_title": "Police at Man Utd training ground over fan protest",
+ "old_text": "- Published\nPolice officers were called to Manchester United's training ground after protesters turned up following the club's latest defeat.\nGreater Manchester Police (GMP) said officers attended \"to assist security after reports of a small protest\" outside the training ground in Carrington. It is believed there were about 10 protesters.\nA GMP spokesperson said the the protest \"passed peacefully and dispersed without any incident or arrests\".\nThe protest came after the Old Trafford club lost 4-0 at home to Brentford, leaving the club in the Premier League relegation zone.\nGMP said it would monitor the situation in the next 24 hours and remain in contact with security officials.\nThe police spokesperson added: \"Officers from our Trafford district will continue to maintain strong links with security around the area over the next 24 hours to protect both the site and the rights of people to protest peacefully.\"\nBBC News has approached Manchester United for comment.\nListen to the best of BBC Radio Manchester on Sounds, watch BBC North West Tonight on BBC iPlayer and follow BBC Manchester on Facebook, external, X, external, and Instagram, external. You can also send story ideas via Whatsapp to 0808 100 2230.",
+ "new_text": "- Published\nPolice officers were called to Manchester United's training ground after protesters turned up following the club's latest defeat.\nGreater Manchester Police (GMP) said officers attended \"to assist security after reports of a small protest\" outside the training ground in Carrington. It is believed there were about 10 protesters.\nA GMP spokesperson said the protest \"passed peacefully and dispersed without any incident or arrests\".\nThe protest came after the Old Trafford club lost 4-0 at home to Brentford, leaving the club in the Premier League relegation zone.\nGMP said it would monitor the situation in the next 24 hours and remain in contact with security officials.\nThe police spokesperson added: \"Officers from our Trafford district will continue to maintain strong links with security around the area over the next 24 hours to protect both the site and the rights of people to protest peacefully.\"\nBBC News has approached Manchester United for comment.\nListen to the best of BBC Radio Manchester on Sounds, watch BBC North West Tonight on BBC iPlayer and follow BBC Manchester on Facebook, external, X, external, and Instagram, external. You can also send story ideas via Whatsapp to 0808 100 2230.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "It is believed there were about 10 protesters. A GMP spokesperson said"
+    ],
+    [
+     "del",
+     "the"
+    ],
+    [
+     "eq",
+     "the protest \"passed peacefully and dispersed without any incident or arrests\". The"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0051,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9992,
+ "adjudicated_by": "rules"
+}

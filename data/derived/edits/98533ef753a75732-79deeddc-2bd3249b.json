@@ -1,0 +1,70 @@
+{
+ "id": "98533ef753a75732-79deeddc-2bd3249b",
+ "url": "https://www.abc.net.au/news/2026-11-27/australia-vs-england-3rd-t20i-at-the-gabba/107435858",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-11-30T18:52:03Z",
+ "date": "2026-11-30",
+ "old_title": "Australia 'have to be better,' humbled by England at rain-soaked Gabba",
+ "new_title": "Australia 'have to be better,' humbled by England at rain-soaked Gabba",
+ "old_text": "Tue, 29 Sept, 11:00 pm, Final score, SAF 4/145, AUS 9/322\nEngland thrashes Australia by seven wickets, bowled out for lowest-ever home total in third T20I at the Gabba\nIn short:\nEngland beats Australia by seven wickets on a rain-soaked evening in Brisbane.\nJamie Overton took a career-best 5-12 as Australia was bowled out for just 108.\nWhat's next?\nThe fourth game in the five-match series is at the SCG, where England can seal the series with a victory.",
+ "new_text": "Wed, 30 Sept, 11:00 pm, Final score, WAW 7/273, TAW 7/299\nEngland thrashes Australia by seven wickets, bowled out for lowest-ever home total in third T20I at the Gabba\nIn short:\nEngland beats Australia by seven wickets on a rain-soaked evening in Brisbane.\nJamie Overton took a career-best 5-12 as Australia was bowled out for just 108.\nWhat's next?\nThe fourth game in the five-match series is at the SCG, where England can seal the series with a victory.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "del",
+     "Tue, 29"
+    ],
+    [
+     "ins",
+     "Wed, 30"
+    ],
+    [
+     "eq",
+     "Sept, 11:00 pm, Final score,"
+    ],
+    [
+     "del",
+     "SAF 4/145, AUS 9/322"
+    ],
+    [
+     "ins",
+     "WAW 7/273, TAW 7/299"
+    ],
+    [
+     "eq",
+     "England thrashes Australia by seven wickets, bowled out for lowest-ever home total"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1519,
+  "numbers_changed": [
+   "145",
+   "273",
+   "29",
+   "299",
+   "30",
+   "322",
+   "4",
+   "7",
+   "9"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9942,
+ "adjudicated_by": "rules"
+}
