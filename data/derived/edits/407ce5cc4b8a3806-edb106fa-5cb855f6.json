@@ -1,0 +1,64 @@
+{
+ "id": "407ce5cc4b8a3806-edb106fa-5cb855f6",
+ "url": "https://www.independent.co.uk/arts-entertainment/music/news/mike-love-beach-boys-death-cause-b3094144.html",
+ "domain": "www.independent.co.uk",
+ "source": "The Independent",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-02T01:50:08Z",
+ "date": "2026-12-02",
+ "old_title": "Mike Love: Cause of death revealed after Beach Boys co-founder died aged 85",
+ "new_title": "Mike Love's cause of death revealed days after Beach Boys co-founder died aged 85",
+ "old_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nMike Love's cause of death has been revealed.\nLove, who co-founded the pioneering pop group the Beach Boys in 1961, died Saturday. He was 85.\nHis representative announced the news Saturday in a statement, saying, \"With great respect, I share that Mike Love died this evening, surrounded by family. An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians. We celebrate his remarkable contribution to American music and the joy he felt performing for his beloved fans.\"\nIn an update Monday, the representative told Today that Love died of cardiac arrest.\nThe only constant member of the group, Love was known for his baritone singing voice as well as for his off-stage conflicts with bandmates, including his cousin Brian Wilson, who died in 2025. As recently as October, he was still appearing live with the band, although he looked frail and remained seated throughout during a show at Nashville's Ryman Auditorium.\nTributes for Love have poured in following news of his death.\nAmong those honoring the \"Good Vibrations\" songwriter was Donald Trump, who wrote on Truth Social: \"The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a unique and beautiful voice, and helped lead the group to Great Fame and Fortune. He will be missed, but never forgotten! My condolences to his wonderful family.\"\nLove's longtime friend and collaborator John Stamos paid tribute in an emotional social media post.\n\"Tonight, I'll cry myself to sleep. I can't remember the last time I did that,\" Stamos began.\n\"I've spent so much of my life celebrating the joy that he brought. Now I'm realizing that the deeper the joy, the deeper the sorrow. It's been a privilege to have loved someone enough to hurt this much.\"\nStamos ended his caption referring to the drawing he posted: \"Mike Love Unfinished by me.\"",
+ "new_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nMike Love's cause of death has been revealed.\nLove, who co-founded the pioneering pop group the Beach Boys in 1961, died Saturday. He was 85.\nHis representative announced the news Saturday in a statement, saying, \"With great respect, I share that Mike Love died this evening, surrounded by family. An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians. We celebrate his remarkable contribution to American music and the joy he felt performing for his beloved fans.\"\nIn an update Monday, the representative told Today that Love died of cardiac arrest.\nThe only constant member of the group, Love was known for his baritone singing voice as well as for his off-stage conflicts with bandmates, including his cousin Brian Wilson, who died in 2025.\nAs recently as October, Love was still appearing live with the band, although he looked frail and remained seated throughout during a show at Nashville's Ryman Auditorium.\nTributes for Love have poured in following news of his death.\nAmong those honoring the \"Good Vibrations\" songwriter was Donald Trump, who wrote on Truth Social: \"The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a unique and beautiful voice, and helped lead the group to Great Fame and Fortune. He will be missed, but never forgotten! My condolences to his wonderful family.\"\nLove's longtime friend and collaborator John Stamos paid tribute in an emotional social media post.\n\"Tonight, I'll cry myself to sleep. I can't remember the last time I did that,\" Stamos began.\n\"I've spent so much of my life celebrating the joy that he brought. Now I'm realizing that the deeper the joy, the deeper the sorrow. It's been a privilege to have loved someone enough to hurt this much.\"\nStamos ended his caption referring to the drawing he posted: \"Mike Love Unfinished by me.\"\nIn addition to Stamos, many others have paid tribute to Love, including Carnie Wilson, daughter of his cousin and late bandmate Brian Wilson.\nResponding to Stamos's post, she wrote: \"I know Sweetie. You had such a special bond. I love you with all my heart, he's singing with his Cousins. I know you'll miss him.\"\nBeach Boys co-founder and Love's former bandmate Al Jardine wrote a short statement on Facebook: \"RIP Mike Love... Sending condolences to his wife Jacquelyne, family, friends and fans everywhere.\"",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "his cousin Brian Wilson, who died in 2025. As recently as October,"
+    ],
+    [
+     "del",
+     "he"
+    ],
+    [
+     "ins",
+     "Love"
+    ],
+    [
+     "eq",
+     "was still appearing live with the band, although he looked frail and"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "caption referring to the drawing he posted: \"Mike Love Unfinished by me.\""
+    ],
+    [
+     "ins",
+     "In addition to Stamos, many others have paid tribute to Love, including Carnie Wilson, daughter of his cousin and late bandmate Brian Wilson. Responding to Stamos's post, she wrote: \"I know Sweetie. You had such a special bond. I love you with all my heart, he's singing with his Cousins. I know you'll miss him.\" Beach Boys co-founder and Love's former bandmate Al Jardine wrote a short statement on Facebook: \"RIP Mike Love... Sending condolences to his wife Jacquelyne, family, friends and fans everywhere.\""
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2457,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.15,
+ "similarity": 0.9992,
+ "adjudicated_by": "rules"
+}

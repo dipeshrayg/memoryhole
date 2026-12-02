@@ -1,0 +1,96 @@
+{
+ "id": "2316c084575e74c3-a7a2c46f-5fbc6c33",
+ "url": "https://www.independent.co.uk/bulletin/sport/luke-littler-darts-world-championships-b3094147.html",
+ "domain": "www.independent.co.uk",
+ "source": "The Independent",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-02T01:50:10Z",
+ "date": "2026-12-02",
+ "old_title": "Luke Littler makes admission after learning of World Darts Championship opponent",
+ "new_title": "All the key matchups from the World Darts Championship draw",
+ "old_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nLuke Littler makes admission after learning of World Darts Championship opponent\n- Luke Littler will begin his bid for a third consecutive World Championship title against Christian Kist, repeating his first-round debut fixture from 2023.\n- Littler admitted he would have preferred a different opponent, but stated the draw will provide extra motivation as he targets another world title.\n- Great rival Luke Humphries is in the same half of the draw, setting up a potential semi-final clash with the world number four.\n- Other notable first-round ties feature James Wade taking on Beau Greaves and three-time champion Michael van Gerwen facing Jose Marques.\n- Fallon Sherrock, who recently earned £501,000 after beating Littler in a one-off leg in October, will open her campaign against Keane Barry.\nMore bulletins",
+ "new_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nAll the key matchups from the World Darts Championship draw\n- Luke Littler will begin his bid for a third consecutive World Darts Championship title against Christian Kist, repeating his first-round debut fixture from 2023.\n- Littler admitted he would have preferred a different opponent, but said that the draw will provide extra motivation as he targets another world title.\n- Rival Luke Humphries is in the same half of the draw, setting up a potential semi-final clash with the world number four.\n- Other notable first-round ties feature James Wade taking on Beau Greaves and three-time champion Michael van Gerwen facing Jose Marques.\n- Fallon Sherrock, who recently earned £501,000 after beating Littler in a one-off leg in October, will open her campaign against Keane Barry.\nMore bulletins",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Start your Independent Membership today. Join today Already a member? Log in"
+    ],
+    [
+     "del",
+     "Luke Littler makes admission after learning of"
+    ],
+    [
+     "ins",
+     "All the key matchups from the"
+    ],
+    [
+     "eq",
+     "World Darts Championship"
+    ],
+    [
+     "del",
+     "opponent"
+    ],
+    [
+     "ins",
+     "draw"
+    ],
+    [
+     "eq",
+     "- Luke Littler will begin his bid for a third consecutive World"
+    ],
+    [
+     "ins",
+     "Darts"
+    ],
+    [
+     "eq",
+     "Championship title against Christian Kist, repeating his first-round debut fixture from 2023. - Littler admitted he would have preferred a different opponent, but"
+    ],
+    [
+     "del",
+     "stated"
+    ],
+    [
+     "ins",
+     "said that"
+    ],
+    [
+     "eq",
+     "the draw will provide extra motivation as he targets another world title. -"
+    ],
+    [
+     "del",
+     "Great rival"
+    ],
+    [
+     "ins",
+     "Rival"
+    ],
+    [
+     "eq",
+     "Luke Humphries is in the same half of the draw, setting up"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1358,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9884,
+ "adjudicated_by": "rules"
+}

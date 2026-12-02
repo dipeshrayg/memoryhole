@@ -1,0 +1,52 @@
+{
+ "id": "1358b13c8c982386-3e89431e-a986ecbc",
+ "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-02T01:45:18Z",
+ "date": "2026-12-02",
+ "old_title": "Who are Spain's People's Party and what do they stand for?",
+ "new_title": "Who are Spain's People's Party and what do they stand for?",
+ "old_text": "Who are Spain's People's Party and what do they stand for?\nSpain's conservative People's Party (PP) leader Alberto NÃoÃ±ez FeijÃ3o has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.\nTogether with the anti-immigration Vox, the two parties secured over 48% of the vote, while outgoing PM Pedro SÃ¡nchez announced his resignation as Socialist leader.\nThe two parties have yet to reach an agreement on any coalition - but as winner, the People's Party will want to asset it's own centre-right programme over the next government, so what will that look like?\nBBC correspondent Mark Lowen takes look.",
+ "new_text": "Who are Spain's People's Party and what do they stand for?\nSpain's conservative People's Party (PP) leader Alberto NÃoÃ±ez FeijÃ3o has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.\nTogether with the anti-immigration Vox, the two parties secured over 48% of the vote, while outgoing PM Pedro SÃ¡nchez announced his resignation as Socialist leader.\nThe two parties have yet to reach an agreement on any coalition - but as winner, the People's Party will want to asset its own centre-right programme over the next government, so what will that look like?\nBBC correspondent Mark Lowen takes look.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "coalition - but as winner, the People's Party will want to asset"
+    ],
+    [
+     "del",
+     "it's"
+    ],
+    [
+     "ins",
+     "its"
+    ],
+    [
+     "eq",
+     "own centre-right programme over the next government, so what will that look like? BBC correspondent Mark Lowen takes look."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": true,
+  "change_ratio": 0.0177,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "COSMETIC",
+ "score": 0.0,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

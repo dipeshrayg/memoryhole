@@ -1,0 +1,50 @@
+{
+ "id": "6d432a0a0ef7bbf1-cb858582-3f98efb3",
+ "url": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-02T01:45:20Z",
+ "date": "2026-12-02",
+ "old_title": "Two men plead guilty to burglary at home of William and Catherine",
+ "new_title": "Two men plead guilty to burglary at home of William and Catherine",
+ "old_text": "- Published\nTwo men who scaled a drainpipe and broke into a dressing room at the country home of the Prince and Princess of Wales have admitted burglary.\nAlbanian nationals Mirgen Doku, 34, and Arilen Ndoci, 32, made off with six pairs of cufflinks and a clock from Anmer Hall, William and Catherine's country retreat, on the Sandringham estate in Norfolk.\nAppearing at Norwich Magistrates' Court earlier, they told the court they were \"so sorry\" and asked for \"forgiveness\".\nPolice were called to Anmer Hall shortly before 18:00 GMT on 23 November following reports of suspicious behaviour.\nThrough an interpreter, Ndoci told the court: \"I am guilty and I'm ever so sorry.\"\nDoku said: \"I'm guilty and I ask for forgiveness.\"\nThe court heard that a third suspect still remained at large.\nAt an earlier hearing, the court had been told the two men had arrived on a track north of the estate without shoes.\nMotion sensors were triggered and there were scuff marks on the drainpipe on the side of the building.\nDoku and Ndoci were spotted on drone footage discarding items in the woodland north of the hall at about 19:13.\nDogs, drones and a helicopter were used to search the area before two men were arrested within the estate's grounds.\nWilliam and Catherine use Anmer Hall as a country retreat during the holidays. The property had been unoccupied at the time of the incident, police said.\nIt is about two miles (3km) east of Sandringham House, one of the King's private residences.\nThe late Queen Elizabeth II gave the hall to William and Catherine after their wedding in 2011.\nThe court heard a second charge of trespassing on a protected site had been \"discontinued\" because Doku and Ndoci were due to be sentenced for a \"burglary that took place at one of the homes of the future king and queen\".\nThe pair were remanded in custody and will be sentenced at Norwich Crown Court on 4 January.\nDo you have a story suggestion for Norfolk? Contact us below.",
+ "new_text": "- Published\nTwo men who scaled a drainpipe and broke into a dressing room at the country home of the Prince and Princess of Wales have admitted burglary.\nAlbanian nationals Mirgen Doku, 34, and Arilen Ndoci, 32, made off with six pairs of cufflinks and a clock from Anmer Hall, William and Catherine's country retreat, on the Sandringham estate in Norfolk.\nAppearing at Norwich Magistrates' Court earlier, they told the court they were \"so sorry\" and asked for \"forgiveness\".\nA Home Office spokesperson confirmed both Doku and Ndoci had \"no valid leave or permission to be in the UK\" and added: \"We will seek to remove foreign national offenders at the first opportunity.\"\nItalian media reported that Ndoci had been arrested several times in relation to a series of burglaries in northern Italy dating back 13 years.\nPolice were called to Anmer Hall shortly before 18:00 GMT on 23 November following reports of suspicious behaviour.\nThrough an interpreter, Ndoci told the court: \"I am guilty and I'm ever so sorry.\"\nDoku said: \"I'm guilty and I ask for forgiveness.\"\nThe court heard that a third suspect still remained at large.\nAt an earlier hearing, the court had been told the two men had arrived on a track north of the estate without shoes.\nMotion sensors were triggered and there were scuff marks on the drainpipe on the side of the building.\nDoku and Ndoci were spotted on drone footage discarding items in the woodland north of the hall at about 19:13.\nDogs, drones and a helicopter were used to search the area before two men were arrested within the estate's grounds.\nWilliam and Catherine use Anmer Hall as a country retreat during the holidays. The property had been unoccupied at the time of the incident, police said.\nIt is about two miles (3km) east of Sandringham House, one of the King's private residences.\nThe late Queen Elizabeth II gave the hall to William and Catherine after their wedding in 2011.\nThe court heard a second charge of trespassing on a protected site had been \"discontinued\" because Doku and Ndoci were due to be sentenced for a \"burglary that took place at one of the homes of the future king and queen\".\nThe pair were remanded in custody and will be sentenced at Norwich Crown Court on 4 January.\nDo you have a story suggestion for Norfolk? Contact us below.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "they told the court they were \"so sorry\" and asked for \"forgiveness\"."
+    ],
+    [
+     "ins",
+     "A Home Office spokesperson confirmed both Doku and Ndoci had \"no valid leave or permission to be in the UK\" and added: \"We will seek to remove foreign national offenders at the first opportunity.\" Italian media reported that Ndoci had been arrested several times in relation to a series of burglaries in northern Italy dating back 13 years."
+    ],
+    [
+     "eq",
+     "Police were called to Anmer Hall shortly before 18:00 GMT on 23"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1701,
+  "numbers_changed": [
+   "13"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 1.066,
+ "similarity": 0.8674,
+ "adjudicated_by": "rules"
+}
