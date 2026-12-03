@@ -1,0 +1,63 @@
+{
+ "id": "93a66b6d296d1b5e-9d08cd9f-1ee40162",
+ "url": "https://www.abc.net.au/news/2026-12-02/portland-wind-farm-faces-20-charges-over-alleged-safety-breaches/107450984",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-03T06:45:35Z",
+ "date": "2026-12-03",
+ "old_title": "Wind farm operators charged over alleged safety breaches after turbine fire",
+ "new_title": "Wind farm operators charged over alleged safety breaches after turbine fire",
+ "old_text": "Wind farm operators charged over alleged safety breaches after turbine fire\nIn short:\nThe operators of the Cape Nelson South Wind Farm near Portland have been charged with 20 safety offences over alleged defects that went unaddressed.\nIt follows an investigation into a turbine destroyed by a fire in 2024.\nWhat's next?\nThe matter will be heard in court next year.",
+ "new_text": "In short:\nThe operators of the Cape Nelson South Wind Farm near Portland have been charged with 20 safety offences over alleged defects that went unaddressed.\nIt follows an investigation into a turbine destroyed by a fire in 2024.\nWhat's next?\nThe matter will be heard in court next year.\nAuthorities have charged the operators of a south-west Victorian wind farm with 20 safety offences after an investigation found serious known defects in five turbines had gone unaddressed, including one destroyed by a fire two years ago.\nEnergy Safe Victoria (ESV) said the project owner, Pacific Hydro, and operator, Worley, face 10 charges each relating to the alleged unsafe operation of turbines at the Cape Nelson South Windfarm near Portland.\nThe state energy regulator said each company faces five charges relating to alleged failures to minimise risks to people from each of the five turbines, and five charges relating to risks to property.\nThe charges follow a fire at the wind farm in June 2024 that destroyed the nacelle and blades of one turbine.\nA blade fell off the turbine during the fire and flaming debris was projected across the surrounding area, the regulator said.\nNo-one was injured, and no property was damaged during the fire.\nESV said its investigation found the fire-damaged turbine's generator bearings had been deteriorating for more than a year before the incident, and similar problems were detected in four other turbines.\nIt was alleged these serious bearing defects in the five turbines were not resolved, despite repeated warnings noted in condition monitoring reports, the regulator said.\nEach charge carries a maximum penalty of $1.73 million for a corporation under the Electricity Safety Act.\nThe matter will be heard in the Melbourne Magistrates' Court in March.\nA Pacific Hydro spokesperson said it acknowledged the seriousness of the fire and the concern it caused within the community.\nThe spokesperson said Worley was engaged as the operations and maintenance manager for the wind farm, and that company had also been prosecuted.\nPacific Hydro conducted a review of its fire prevention and safety systems across all of its wind farms after the incident, the spokesperson said.\nA spokesperson for Worley said the company was carefully considering the charges and took its \"safety, operations and maintenance responsibilities seriously\".\nThe spokesperson said it would not make further public comment in light of the legal proceedings.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "del",
+     "Wind farm operators charged over alleged safety breaches after turbine fire"
+    ],
+    [
+     "eq",
+     "In short: The operators of the Cape Nelson South Wind Farm near"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "2024. What's next? The matter will be heard in court next year."
+    ],
+    [
+     "ins",
+     "Authorities have charged the operators of a south-west Victorian wind farm with 20 safety offences after an investigation found serious known defects in five turbines had gone unaddressed, including one destroyed by a fire two years ago. Energy Safe Victoria (ESV) said the project owner, Pacific Hydro, and operator, Worley, face 10 charges each relating to the alleged unsafe operation of turbines at the Cape Nelson South Windfarm near Portland. The state energy regulator said each company faces five charges relating to alleged failures to minimise risks to people from each of the five turbines, and five charges relating to risks to property. The charges follow a fire at the wind farm in June 2024 that destroyed the nacelle and blades of one turbine. A blade fell off the turbine during the fire and flaming debris was projected across the surrounding area, the regulator said. No-one was injured, and no property was damaged during the fire. ESV said its investigation found the fire-damaged turbine's generator bearings had been deteriorating for more than a year before the incident, and similar problems were detected in four other turbines. It was alleged these serious bearing defects in the five turbines were not resolved, despite repeated warnings noted in condition monitoring reports, the regulator said. Each charge carries a maximum penalty of $1.73 million for a corporation under the Electricity Safety Act. The matter will be heard in the Melbourne Magistrates' Court in March. A Pacific Hydro spokesperson said it acknowledged the seriousness of the fire and the concern it caused within the community. The spokesperson said Worley was engaged as the operations and maintenance manager for the wind farm, and that company had also been prosecuted. Pacific Hydro conducted a review of its fire prevention and safety systems across all of its wind farms after the incident, the spokesperson said. A spokesperson for Worley said the company was carefully considering the charges and took its \"safety, operations and maintenance responsibilities seriously\". The spokesperson said it would not make further public comment in light of the legal proceedings."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 5.8197,
+  "numbers_changed": [
+   "1.73",
+   "10",
+   "20",
+   "2024"
+  ],
+  "market_figures_changed": [
+   "$1.73 m"
+  ],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.932,
+ "similarity": 0.8897,
+ "adjudicated_by": "rules"
+}

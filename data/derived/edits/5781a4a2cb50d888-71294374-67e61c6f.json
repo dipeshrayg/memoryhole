@@ -1,0 +1,112 @@
+{
+ "id": "5781a4a2cb50d888-71294374-67e61c6f",
+ "url": "https://www.dw.com/en/uk-probes-suspicious-package-report-at-us-run-air-base/a-80112064?maca=en-rss-en-all-1573-rdf",
+ "domain": "www.dw.com",
+ "source": "Deutsche Welle",
+ "country": "Germany",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-03T06:44:06Z",
+ "date": "2026-12-03",
+ "old_title": "UK emergency crews respond to package alert at air base used by US and NATO intelligence",
+ "new_title": "No threat after UK emergency crews respond to package alert at air base used by US and NATO intelligence",
+ "old_text": "British emergency services on Tuesday responded to reports of a suspicious package at the Royal Air Force (RAF) Molesworth base in eastern England.\nThe incident at the US-run base, which houses intelligence teams for Europe and Africa, comes after separate security incidents at Molesworth and RAF Fairford in the past few months.\nWhat do we know about the alert?\n\"We are aware of reports of a suspicious package at RAF Molesworth. The protection of our personnel and bases is a top priority and emergency services are currently responding,\" a UK Defense Ministry spokesperson said in a statement.\nThe broadcaster Sky News reported that the base's post office had temporarily closed and that personnel had been told to avoid it and the surrounding area. A US Air Force spokesperson told the broadcaster that the service was aware of the incident.\nThe US Air Force operates the base, about 110 kilometers (70 miles) north of London.\nWhy is security tight at UK air bases?\nPolice arrested two Latvian nationals living in the UK inside the base perimeter on October 8. Officers had found an abandoned vehicle near the base and a small breach in the perimeter fence. Both men were released on bail while counterterrorism police continued their investigation.\nPolice said at the time they had found no indication that the arrests were linked to a separate suspected plot targeting RAF Fairford in southwestern England.\nThe US Air Force used Fairford to launch strikes on Iran. By early October, all US bombers deployed there had returned to their home bases.",
+ "new_text": "The US military said there was no threat from a suspicious package at the Royal Air Force (RAF) Molesworth base in eastern England.\n\"The situation has been contained and currently poses no risk to the base populace or local community,\" the US Air Forces in Europe said in statement.\nThe incident at the US-run base, which houses intelligence teams for Europe and Africa, comes after separate security incidents at Molesworth and RAF Fairford in the past few months.\nWhat do we know about the alert?\nEarlier, the UK Defense Ministry said in a statement that they were aware of the developing situation at RAF Molesworth.\n\"The protection of our personnel and bases is a top priority and emergency services are currently responding,\" the statement said.\nThe broadcaster Sky News reported that the base's post office had temporarily closed and that personnel had been told to avoid it and the surrounding area. A US Air Force spokesperson told the broadcaster that the service was aware of the incident.\nThe US Air Force operates the base, about 110 kilometers (70 miles) north of London.\nWhy is security tight at UK air bases?\nPolice arrested two Latvian nationals living in the UK inside the base perimeter on October 8. Officers had found an abandoned vehicle near the base and a small breach in the perimeter fence. Both men were released on bail while counterterrorism police continued their investigation.\nPolice said at the time they had found no indication that the arrests were linked to a separate suspected plot targeting RAF Fairford in southwestern England.\nThe US Air Force used Fairford to launch strikes on Iran. By early October, all US bombers deployed there had returned to their home bases.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "del",
+     "British emergency services on Tuesday responded to reports of"
+    ],
+    [
+     "ins",
+     "The US military said there was no threat from"
+    ],
+    [
+     "eq",
+     "a suspicious package at the Royal Air Force (RAF) Molesworth base in eastern England."
+    ],
+    [
+     "ins",
+     "\"The situation has been contained and currently poses no risk to the base populace or local community,\" the US Air Forces in Europe said in statement."
+    ],
+    [
+     "eq",
+     "The incident at the US-run base, which houses intelligence teams for Europe"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "in the past few months. What do we know about the alert?"
+    ],
+    [
+     "del",
+     "\"We are"
+    ],
+    [
+     "ins",
+     "Earlier, the UK Defense Ministry said in a statement that they were"
+    ],
+    [
+     "eq",
+     "aware of"
+    ],
+    [
+     "del",
+     "reports of a suspicious package"
+    ],
+    [
+     "ins",
+     "the developing situation"
+    ],
+    [
+     "eq",
+     "at RAF Molesworth."
+    ],
+    [
+     "del",
+     "The"
+    ],
+    [
+     "ins",
+     "\"The"
+    ],
+    [
+     "eq",
+     "protection of our personnel and bases is a top priority and emergency services are currently responding,\""
+    ],
+    [
+     "del",
+     "a UK Defense Ministry spokesperson said in a statement."
+    ],
+    [
+     "ins",
+     "the statement said."
+    ],
+    [
+     "eq",
+     "The broadcaster Sky News reported that the base's post office had temporarily"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.3101,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9704,
+ "adjudicated_by": "rules"
+}
