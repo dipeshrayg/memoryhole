@@ -1,0 +1,64 @@
+{
+ "id": "4cfec5e63fc33e7f-769c2a48-63407ad7",
+ "url": "https://www.france24.com/en/tv-shows/a-propos/20261201-china-espionage-whether-not-nvidia-was-aware-it-must-be-held-accountable-expert-says",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-04T14:37:15Z",
+ "date": "2026-12-04",
+ "old_title": "China espionage: \"Whether or not Nvidia was aware, it should be held accountable\", expert says",
+ "new_title": "China espionage: 'Whether or not Nvidia was aware, it should be held accountable,' expert says",
+ "old_text": "China espionage: \"Whether or not Nvidia was aware, it should be held accountable\", expert says\nIssued on:\nSpeaking with FRANCE 24's Sharon Gaffney, Sunny Cheung, Fellow at the Wilson Centre, says that \"Nvidia chips eventually, through Megaspeed, have been shipped to China\", stressing that \"whether or not Nvidia is informed, is aware, it should be held accountable\". Following reports that Nvidia chips have been used on Russian drones to target Ukrainian civilians, he says that tech companies must ensure that \"along the supply chain from upstream to downstream to the end user and customer there will be proper use and no malicious application of their own technology\".",
+ "new_text": "China espionage: 'Whether or not Nvidia was aware, it should be held accountable,' expert says\nIssued on:\nSpeaking with FRANCE 24's Sharon Gaffney, Sunny Cheung, Fellow at the Wilson Centre, says that \"Nvidia chips eventually, through Megaspeed, have been shipped to China\", stressing that \"whether or not Nvidia is informed, is aware, it should be held accountable\". Following reports that Nvidia chips have been used on Russian drones to target Ukrainian civilians, he says that tech companies must ensure that \"along the supply chain from upstream to downstream to the end user and customer there will be proper use and no malicious application of their own technology\".",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "China espionage:"
+    ],
+    [
+     "del",
+     "\"Whether"
+    ],
+    [
+     "ins",
+     "'Whether"
+    ],
+    [
+     "eq",
+     "or not Nvidia was aware, it should be held"
+    ],
+    [
+     "del",
+     "accountable\","
+    ],
+    [
+     "ins",
+     "accountable,'"
+    ],
+    [
+     "eq",
+     "expert says Issued on: Speaking with FRANCE 24's Sharon Gaffney, Sunny Cheung,"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": true,
+  "change_ratio": 0.0374,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "COSMETIC",
+ "score": 0.0,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,151 @@
+{
+ "id": "258130861f4825f3-43670305-1f96faf2",
+ "url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-04T14:37:18Z",
+ "date": "2026-12-04",
+ "old_title": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
+ "new_title": "US plans to deploy 500-strong international force in Gaza within 60 days",
+ "old_text": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes\nSaudi Arabia said Thursday that debris from an intercepted Houthi cruise missile struck an office tower in Riyadh, as attacks between the Iran-backed rebels and the Saudi-led coalition intensify following renewed fighting in Yemen's civil war. Witnesses reported a loud explosion and ambulance sirens in the capital. Follow our liveblog for the latest developments.\n• Israeli opposition leader Gadi Eisenkot came closer to forming a new government after reaching agreements with all the party leaders in his bloc, as he strives to unseat Benjamin Netanyahu, Israel's longest-serving prime minister.\n• Key Eisenkot ally Naftali Bennett ruled out backing a minority government reliant on the largest Arab party, presenting a fresh obstacle and the threat of new elections.\n• Houthi media said that Saudi strikes had hit several cities in Yemen controlled by the Iran-backed group, including the capital Sanaa and the strategic port of Hodeidah on the Red Sea.\n(FRANCE 24 with Reuters, AP and AFP)",
+ "new_text": "US plans to deploy 500-strong international force in Gaza within 60 days\nThe US general heading a multinational peacekeeping mission backed by President Donald Trump's Board of Peace said on Thursday that the force would deploy up to 500 personnel, including troops from Morocco, Kosovo and Albania, to an Israeli military-controlled area in Gaza within 60 days. Israel's Foreign Ministry said the force's sole mission would be to disarm Hamas. Follow our liveblog to see how the day's events unfolded.\nThis liveblog is no longer being updated.\n• Israeli opposition leader Gadi Eisenkot came closer to forming a new government after reaching agreements with all the party leaders in his bloc, as he strives to unseat Benjamin Netanyahu, Israel's longest-serving prime minister.\n• Key Eisenkot ally Naftali Bennett ruled out backing a minority government reliant on the largest Arab party, presenting a fresh obstacle and the threat of new elections.\n• Houthi media said that Saudi strikes had hit several cities in Yemen controlled by the Iran-backed group, including the capital Sanaa and the strategic port of Hodeidah on the Red Sea.\n(FRANCE 24 with Reuters, AP and AFP)",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "del",
+     "Live: Saudi Arabia and Houthi rebels accuse each other"
+    ],
+    [
+     "ins",
+     "US plans to deploy 500-strong international force in Gaza within 60 days The US general heading a multinational peacekeeping mission backed by President Donald Trump's Board"
+    ],
+    [
+     "eq",
+     "of"
+    ],
+    [
+     "del",
+     "missile strikes Saudi Arabia"
+    ],
+    [
+     "ins",
+     "Peace"
+    ],
+    [
+     "eq",
+     "said"
+    ],
+    [
+     "ins",
+     "on"
+    ],
+    [
+     "eq",
+     "Thursday that"
+    ],
+    [
+     "del",
+     "debris"
+    ],
+    [
+     "ins",
+     "the force would deploy up to 500 personnel, including troops"
+    ],
+    [
+     "eq",
+     "from"
+    ],
+    [
+     "ins",
+     "Morocco, Kosovo and Albania, to"
+    ],
+    [
+     "eq",
+     "an"
+    ],
+    [
+     "del",
+     "intercepted Houthi cruise missile struck an office tower"
+    ],
+    [
+     "ins",
+     "Israeli military-controlled area"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "Riyadh, as attacks between"
+    ],
+    [
+     "ins",
+     "Gaza within 60 days. Israel's Foreign Ministry said"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "Iran-backed rebels and the Saudi-led coalition intensify following renewed fighting in Yemen's civil war. Witnesses reported a loud explosion and ambulance sirens in the capital."
+    ],
+    [
+     "ins",
+     "force's sole mission would be to disarm Hamas."
+    ],
+    [
+     "eq",
+     "Follow our liveblog"
+    ],
+    [
+     "del",
+     "for"
+    ],
+    [
+     "ins",
+     "to see how"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "latest developments."
+    ],
+    [
+     "ins",
+     "day's events unfolded. This liveblog is no longer being updated."
+    ],
+    [
+     "eq",
+     "• Israeli opposition leader Gadi Eisenkot came closer to forming a new"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.7679,
+  "numbers_changed": [
+   "500",
+   "60"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.7,
+ "similarity": 0.748,
+ "adjudicated_by": "rules"
+}

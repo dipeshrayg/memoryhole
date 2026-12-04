@@ -1,0 +1,84 @@
+{
+ "id": "2f2d968f7c0530b9-d11095b9-7342869e",
+ "url": "https://www.theguardian.com/politics/2026/dec/01/it-puts-us-back-in-the-game-meat-exporter-says-eu-reset-to-save-firm-13m-a-year",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Business",
+ "country": "United Kingdom",
+ "category": "finance",
+ "lang": "en",
+ "detected_at": "2026-12-04T14:43:59Z",
+ "date": "2026-12-04",
+ "old_title": "EU reset deal to cut paperwork from five hours to two minutes, beef exporter tells MPs",
+ "new_title": "EU reset deal to cut paperwork from five hours to two minutes, beef exporter tells MPs",
+ "old_text": "A British meat exporter has told MPs that Andy Burnham's EU reset deal will cut his paperwork from five hours to two minutes for every truck of beef he sends to France.\nToby Ovens, managing director of Broughton Transport in Wiltshire, also said it would reduce the cost of exporting by up to £1.3m a year, as he detailed the dividends he will earn from the reset on food exporting to the EU.\nHowever, MPs have also been told the deal was unlikely to lower prices on the British high street.\nOvens told the business select committee on Tuesday that he \"celebrated\" the day Burnham agreed the new deal.\n\"It is a massive improvement,\" he told them. \"It puts us back in the game.\"\nHe left the committee chair and Labour MP, Liam Byrne, momentarily lost for words when he told him exactly how exporting would be improved under the deal for a common food standards area with the EU.\nBrandishing a wad of paper, he said he would have to fill out just five forms instead of 26 sets of forms which took five hours for every truck dispatched from the abattoir.\n\"I think there are four different health certificates here, each one with 57 stamps on it - another one was 61 stamps. That day, I had five trucks that left that abattoir for distribution throughout Europe,\" he said.\nWhen asked how paperwork time would reduce once the sanitary and phytosanitary deal comes into force in 2028, he replied: \"There is a link in the computer system which will generate one piece of paperwork - a two-minute job. That is the reality.\"\nHe told the committee that the slashing of paperwork would reduce his costs by about \"£400 to £500 a day\". For his business, which sends 50 trucks to Calais every week, this would amount to a saving of up to £25,000 a week, or £1.3m a year.\nBefore the UK quit the EU, very little paperwork was necessary for food exporters. Ovens said that, before Brexit, a truck at an abattoir would be loaded and \"gone within an hour\".\nHe said the process is much longer under current arrangements. \"We are waiting for vets; the truck has to be loaded before the vet can inspect it, the vet then has to send the paperwork to Calais; the border control people have to look at it to make sure it is all right and if there is a thumbs up, the trucks are released,\" he said.\nIn January, Ovens spoke of the \"pure hell\" caused by Brexit, including once incident when he had a truck full of frozen meat held in Calais for 27 days.\nBalwinder Dhoot, director of sustainability and growth at the Food and Drink Federation, said he did not think cutting paperwork would reduce food prices in British supermarkets as it would mainly benefit exporters.\n\"The cost pressures on food are predominantly to do with energy,\" he said, as well as regulatory pressures with \"three separate taxes on packaging in the UK\".\nGail Soutar, head of trade and business strategy at the National Farmer's Union, said there would only a \"marginal\" impact on food price inflation as the UK had not been doing \"the full gambit of checks\" on food imports.",
+ "new_text": "A British meat exporter has told MPs that Andy Burnham's EU reset deal will cut his paperwork from five hours to two minutes per truck leaving MPs speechless.\nToby Ovens, managing director of Broughton Transport in Wiltshire, also said it would reduce the cost of exporting by up to £1.3m a year, as he detailed the dividends he will earn from the reset on food exporting to the EU.\nHowever, MPs have also been told the deal was unlikely to lower prices on the British high street.\nOvens told the business select committee on Tuesday that he \"celebrated\" the day Burnham agreed the new deal.\n\"It is a massive improvement,\" he told them. \"It puts us back in the game.\"\nHe left the committee chair and Labour MP, Liam Byrne, momentarily lost for words when he told him exactly how exporting would be improved under the deal for a common food standards area with the EU.\nBrandishing a wad of paper, he said he would have to fill out just five forms instead of 26 sets of forms which took five hours for every truck dispatched from the abattoir.\n\"I think there are four different health certificates here, each one with 57 stamps on it - another one was 61 stamps. That day, I had five trucks that left that abattoir for distribution throughout Europe,\" he said.\nWhen asked how paperwork time would reduce once the sanitary and phytosanitary deal comes into force in 2028, he replied: \"There is a link in the computer system which will generate one piece of paperwork - a two-minute job. That is the reality.\"\nHe told the committee that the slashing of paperwork would reduce his costs by about \"£400 to £500 a truck\". For his business, which sends 50 trucks to Calais every week, this would amount to a saving of up to £25,000 a week, or £1.3m a year.\nBefore the UK quit the EU, very little paperwork was necessary for food exporters. Ovens said that, before Brexit, a truck at an abattoir would be loaded and \"gone within an hour\".\nHe said the process is much longer under current arrangements. \"We are waiting for vets; the truck has to be loaded before the vet can inspect it, the vet then has to send the paperwork to Calais; the border control people have to look at it to make sure it is all right and if there is a thumbs up, the trucks are released,\" he said.\nIn January, Ovens spoke of the \"pure hell\" caused by Brexit, including once incident when he had a truck full of frozen meat held in Calais for 27 days.\nBalwinder Dhoot, director of sustainability and growth at the Food and Drink Federation, said he did not think cutting paperwork would reduce food prices in British supermarkets as it would mainly benefit exporters.\n\"The cost pressures on food are predominantly to do with energy,\" he said, as well as regulatory pressures with \"three separate taxes on packaging in the UK\".\nGail Soutar, head of trade and business strategy at the National Farmer's Union, said there would only a \"marginal\" impact on food price inflation as the UK had not been doing \"the full gambit of checks\" on food imports.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "reset deal will cut his paperwork from five hours to two minutes"
+    ],
+    [
+     "del",
+     "for every"
+    ],
+    [
+     "ins",
+     "per"
+    ],
+    [
+     "eq",
+     "truck"
+    ],
+    [
+     "del",
+     "of beef he sends to France."
+    ],
+    [
+     "ins",
+     "leaving MPs speechless."
+    ],
+    [
+     "eq",
+     "Toby Ovens, managing director of Broughton Transport in Wiltshire, also said it"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "of paperwork would reduce his costs by about \"£400 to £500 a"
+    ],
+    [
+     "del",
+     "day\"."
+    ],
+    [
+     "ins",
+     "truck\"."
+    ],
+    [
+     "eq",
+     "For his business, which sends 50 trucks to Calais every week, this"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0256,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9891,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,45 @@
+The biggest technology companies in the world issued a strong warning over the mounting threat to encryption technology by artificial intelligence (AI) this week.
+On Wednesday, OpenAI, Anthropic, Apple, Alphabet's Google, Oracle and Cloudflare issued a joint statement urging organisations to adopt "post-quantum cryptography" and "to accelerate the migration as soon as possible".
+The joint statement came after an announcement by the United States National Security Agency (NSA) that AI companies had disclosed "recent discoveries that impact the security of some cryptographic systems currently in use".
+"This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information," the NSA said in a statement on Wednesday.
+But what does this all mean and how could it affect businesses and individuals?
+What have technology companies warned?
+On Wednesday, the NSA, the Office of the National Cyber Director (ONCD), and the Cybersecurity and Infrastructure Security Agency (CISA) said in a joint statement that the latest models in AI had demonstrated problem-solving capabilities that have "real implications for the digital security systems - often referred to as 'cryptographic' systems - that secure our communications systems and other digital infrastructure".
+In short, this means that AI models are increasingly demonstrating the potential to break through encryption systems that have been used to protect data and online systems for years.
+The statement added that the advance in AI does not present an "immediate and widespread threat to that cryptography".
+"However, with the rapid evolution of SI [Super Intelligence] and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind," the statement read.
+In their separate joint statement, the tech companies said: "We strongly support the guidance issued by the US government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible."
+"We are working to support organisations and governments in implementing this change across the internet."
+The CEO of Cloudflare, Matthew Prince, responded to the statement on X: "Do not ignore this".
+"Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards," he wrote.
+Why has this come up now?
+With cryptography protecting and authenticating private information such as card payment and passport data, the alarm was raised following media speculation that AI-driven research had exposed flaws in commonly used cryptographic algorithms.
+At the same time, on Monday, Anthropic announced that it had made a discovery that could have a long-term impact on the security of "post-quantum cryptography" - more advanced encryption systems which could protect data from a quantum computer attack.
+The company and other cryptographers described the discovery as having little practical impact, as the NSA is referring to discoveries affecting systems "currently in use". But cyber experts view the announcement as a sign that other, more consequential, discoveries may have officials worried.
+While those discoveries have yet to be announced, the Financial Times reported on Thursday that OpenAI and Anthropic had discovered the flaws but that they do not relate to RSA, one of the cryptographic algorithm standards thought to be vulnerable to quantum computers.
+What is 'post-quantum encryption'?
+Researchers worldwide are looking to develop devices known as "quantum computers", which so far are hypothetical, but which would outperform modern computers by using quantum particles - microscopic particles which have wave-like properties and obey the rules of quantum mechanics rather than classical physics.
+According to NIST, in 2024, such computers would have the potential to accomplish complex tasks such as drug design.
+However, NIST explained that to protect against a cyber attack using a quantum computer, the global community "must retire current encryption algorithms".
+"Post-quantum encryption algorithms must be based on math problems that would be difficult for both conventional and quantum computers to solve."
+What do we use encryption for?
+A lot of things.
+Encryption is a method of scrambling data to render it unreadable to those who are not authorised to view it, thereby protecting sensitive data.
+It is used when you shop online, use banking apps, or log into email accounts. Messaging services like WhatsApp and Signal are also known to employ end-to-end encryption of messages between the sender and the person on the other end of the message.
+Most electronic medical records are also encrypted.
+What are governments doing about this?
+The CEO of the British National Cyber Security Centre, Richard Horne, said in a statement on Wednesday that the advisory from the US and NSA had highlighted the importance of post-quantum cryptographic migration "with a particular focus on completing the highest priority actions by 1st January 2031′′.
+"Keeping to these deadlines will significantly increase the likelihood that your systems will be protected from any potential threats," Horne said.
+Similarly, the German Federal Office for Information Security said that, from its point of view, the question of if or when quantum computers will be formed is "no longer paramount".
+"First post-quantum algorithms have been selected by NIST for standardisation and post-quantum cryptography will be used by default. Therefore, the migration to post-quantum cryptography should be pushed forward," the agency said.
+How serious is this, and how long will it take to fix?
+Daniele Micciancio, a cryptography researcher at the University of California, San Diego, told Al Jazeera that information about which discoveries have prompted the statements about migrating to post-quantum cryptography has not been made public.
+"When the NSA, CISA and ONCD issued their guidance earlier today, one possibility was that they simply wanted to reassure organisations that transitioning to post-quantum cryptography remains the right path."
+Micciancio added that the "unusually urgent tone" of the statements suggested that tech firms and the US government could have "more concrete concerns", such as AI advances that could "shorten the timeline" before encryption systems become vulnerable.
+But migrating to post-quantum cryptography will take years.
+Last year, the British National Cyber Security Centre set a recommended deadline for organisations to migrate to post-quantum encryption technology of 2035.
+What do businesses and individuals need to do now?
+For everyday people, these advisories have no immediate impact, and no action is needed.
+Changes to the backend of companies that are either beginning migration or in the process of moving towards post-quantum cryptography are in progress.
+Once companies that make the encryption software - for example, Microsoft or Cloudflare - complete their work, they will update existing systems being used by individuals, businesses and other organisations with the new cryptography.
+However, business owners should check if they are operating any software that does not automatically update.
