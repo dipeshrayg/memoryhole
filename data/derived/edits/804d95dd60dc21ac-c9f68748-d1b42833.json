@@ -1,0 +1,56 @@
+{
+ "id": "804d95dd60dc21ac-c9f68748-d1b42833",
+ "url": "https://www.abc.net.au/news/2026-12-04/man-charged-over-allegedly-jumping-at-chris-hemsworth/107464626",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-05T15:30:00Z",
+ "date": "2026-12-05",
+ "old_title": "Man who lunged at Chris Hemsworth charged with public nuisance",
+ "new_title": "Man who lunged at Chris Hemsworth charged with public nuisance",
+ "old_text": "Man who lunged at Chris Hemsworth at Gold Coast event charged with public nuisance\nIn short:\nA man has been charged with causing public nuisance after allegedly lunging at Australian actor Chris Hemsworth at a Gold Coast event.\nVideo shared online appeared to show the man allegedly jumping a barrier before rushing toward Hemsworth during an interview.\nWhat's next?\nQueensland Police say the man is expected to appear in court on January 4.",
+ "new_text": "Man who lunged at Chris Hemsworth at Gold Coast event charged with public nuisance\nIn short:\nA man has been charged with causing public nuisance after lunging at Australian actor Chris Hemsworth at a Gold Coast event.\nVideo shared online appeared to show the man jumping a barrier before rushing toward Hemsworth during an interview.\nWhat's next?\nQueensland Police say the man is expected to appear in court on January 4.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "In short: A man has been charged with causing public nuisance after"
+    ],
+    [
+     "del",
+     "allegedly"
+    ],
+    [
+     "eq",
+     "lunging at Australian actor Chris Hemsworth at a Gold Coast event. Video shared online appeared to show the man"
+    ],
+    [
+     "del",
+     "allegedly"
+    ],
+    [
+     "eq",
+     "jumping a barrier before rushing toward Hemsworth during an interview. What's next?"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0274,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9981,
+ "adjudicated_by": "rules"
+}

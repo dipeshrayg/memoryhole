@@ -1,0 +1,48 @@
+{
+ "id": "0463cac4db064073-85a4273f-958a0548",
+ "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+ "domain": "www.npr.org",
+ "source": "NPR",
+ "country": "United States",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-05T15:26:14Z",
+ "date": "2026-12-05",
+ "old_title": "The Supreme Court case that could change America's gun laws",
+ "new_title": "The Supreme Court case that could change America's gun laws",
+ "old_text": "The Supreme Court case that could change America's gun laws\nThe Supreme Court this week is hearing arguments testing what power - if any - states have to make their own judgments about semi-automatic weapons.\nIn 1994 Congress banned a swath of these so-called assault weapons, but 10 years later, the ban expired after support for it waned in the face of politically potent opposition from gun enthusiasts. And today there are at least 16 million such weapons in circulation.\nBut some states - especially those with large and dense population centers - then initiated their own bans, which the lower courts have largely upheld. Now, the Supreme court will hear arguments in those cases, testing whether those state bans will be allowed to stand.\nIn recent years the Supreme Court's ultra-conservative super-majority has issued a series of decisions far more friendly to gun rights than in the past. Those decisions have allowed guns in the home for self-defense, and guns outside the home to be carried, as well. Now the question before the court is whether state bans on such weapons violate the Second Amendment right to bear arms.\nSee more videos in this series:",
+ "new_text": "The Supreme Court case that could change America's gun laws\nThe Supreme Court this week is hearing arguments testing what power - if any - states have to make their own judgments about semi-automatic weapons.\nIn 1994 Congress banned a swath of these so-called assault weapons, but 10 years later, the ban expired after support for it waned in the face of politically potent opposition from gun enthusiasts. And today there are at least 16 million such weapons in circulation.\nBut some states - especially those with large and dense population centers - then initiated their own bans, which the lower courts have largely upheld. Now, the Supreme court will hear arguments in those cases, testing whether those state bans will be allowed to stand.\nIn recent years the Supreme Court's ultra-conservative super-majority has issued a series of decisions far more friendly to gun rights than in the past. Those decisions have allowed guns in the home for self-defense, and guns outside the home to be carried, as well. Now the question before the court is whether state bans on such weapons violate the Second Amendment right to bear arms.\nSee more videos in this series:\nEditor's note: Clarification: This web story has been updated to clarify that a 1994 federal law banned a subset of semiautomatic weapons. Dec. 4, 2026",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Second Amendment right to bear arms. See more videos in this series:"
+    ],
+    [
+     "ins",
+     "Editor's note: Clarification: This web story has been updated to clarify that a 1994 federal law banned a subset of semiautomatic weapons. Dec. 4, 2026"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1276,
+  "numbers_changed": [
+   "1994",
+   "2026",
+   "4"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9912,
+ "adjudicated_by": "rules"
+}

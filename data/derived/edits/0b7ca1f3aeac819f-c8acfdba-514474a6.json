@@ -1,0 +1,187 @@
+{
+ "id": "0b7ca1f3aeac819f-c8acfdba-514474a6",
+ "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-05T15:39:47Z",
+ "date": "2026-12-05",
+ "old_title": "Abu Dhabi Grand Prix: Lando Norris heads Max Verstappen in Abu Dhabi Friday practice",
+ "new_title": "Abu Dhabi Grand Prix: Lando Norris heads Max Verstappen in Friday practice",
+ "old_text": "- Published\nMcLaren's Lando Norris headed Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.\nNorris was 0.141 seconds faster than Verstappen as McLaren and Red Bull were well clear of their rivals on both qualifying and race pace.\nThe times reflect a final race showdown between the two teams over third place in the constructors' championship, for which they are tied on points going into the weekend.\nMercedes driver George Russell was third fastest, but 0.592 seconds off the pace, ahead of Ferrari's Charles Leclerc and world champion Kimi Antonelli in fifth in the second Mercedes.\nRed Bull's Isack Hadjar was sixth fastest ahead of McLaren's Oscar Piastri and Ferrari's Lewis Hamilton.\nOn the race-simulation runs later in the second session, it was the same pair setting the pace, but this time Verstappen had a slight advantage over Norris. Russell was about 0.4secs off the pace.\nFerrari, who clinched second in the constructors' championship last weekend in Qatar, were not competitive on either short runs or long.\nWhile Red Bull and McLaren have a serious matter to settle, Mercedes are treating the weekend somewhat as a test session as they assess different aerodynamic specifications across their two cars.\nAntonelli is driving a Mercedes in hybrid specification, twinning the new floor that was introduced with the team's last big upgrade in Malaysia in October with the previous-specification bodywork.\nTeam-mate George Russell has the latest spec car, both floor and bodywork, but his car has a version of the flip-flop style rotating rear wing that was pioneered by Ferrari this season before Red Bull and McLaren followed suit with their own designs.\nMercedes are hoping to learn lessons on aerodynamics for 2027 as the latest-spec car has proved faster but harder to set up since it made its debut.\nThere was a near-miss at Turn Two between Aston Martin's Lance Stroll and Piastri.\nStroll, who had inadvertently left his pit-lane speed limiter on, was meandering across the track towards the racing line at about quarter-speed as Piastri approached.\nThe Australian had to take avoiding action, bouncing across the grass, and swearing over the radio about the incident.",
+ "new_text": "- Published\nMcLaren's Lando Norris and Red Bull's Max Verstappen were the class of the field in Friday practice at the Abu Dhabi Grand Prix.\nNorris led with a lap time 0.141 seconds faster than Verstappen. Both were well clear of their rivals on both qualifying and race pace.\nThe times reflect a final race showdown between the two teams over third place in the constructors' championship, for which they are tied on points going into the weekend.\nAbout $10m (Â£7.7m) worth of prize money - and the size of staff bonuses - rests on the outcome of the fight\nNeither Norris nor Verstappen spoke to the media after the session, as it was not their turn to do so.\nBut Norris' team-mate Oscar Piastri, who was seventh fastest, said: \"It was feeling good. I didn't quite get everything out of it on the softs (tyres), but the potential is definitely there.\n\"Max has looked very quick as well so it is not going to be an easy weekend for us but overall things are looking pretty good.\"\nMercedes driver George Russell was third fastest, but 0.592 seconds off the pace, and said the team were nowhere near the dominant performance they showed in Qatar last weekend.\n\"Quite a long way off compared to the the McLarens and Red Bull, who look particularly strong,\" Russell said.\n\"Abu Dhabi is never a particularly super-strong circuit for us and when we saw the strengths of the car last weekend we knew this was going to be a bit of a challenge.\"\nRussell said he did not expect to be in the battle for pole position on Saturday.\n\"I don't think so,\" he said. \"We were 0.5secs off the quickest today. I am not sure there is a lot in the set-up, it's just the characteristics of the car.\"\nRussell was ahead of Ferrari's Charles Leclerc and world champion Kimi Antonelli in fifth in the second Mercedes.\nRed Bull's Isack Hadjar was sixth fastest, ahead of Piastri and Ferrari's Lewis Hamilton.\nOn the race-simulation runs later in the second session, it was the same pair setting the pace, but this time Verstappen had a slight advantage over Norris. Russell was about 0.4secs back.\nFerrari, who clinched second in the constructors' championship last weekend in Qatar, were not competitive on either short runs or long.\nWhile Red Bull and McLaren have a serious matter to settle, Mercedes are treating the weekend somewhat as a test session as they assess different aerodynamic specifications across their two cars.\nAntonelli is driving a Mercedes in hybrid specification, twinning the new floor that was introduced with the team's last big upgrade in Malaysia in October with the previous-specification bodywork.\nRussell has the latest spec car, both floor and bodywork, but his car has a version of the flip-flop style rotating rear wing that was pioneered by Ferrari this season before Red Bull and McLaren followed suit with their own designs.\nMercedes are hoping to learn lessons on aerodynamics for 2027 as the latest-spec car has proved faster but harder to set up since it made its debut.\nRussell said: \"It's small learnings to be had. Nothing drastic and may just help with development for the future.\"\nThere was a near-miss at Turn Two between Aston Martin's Lance Stroll and Piastri.\nStroll, who had inadvertently left his pit-lane speed limiter on, was meandering across the track towards the racing line at about quarter-speed as Piastri approached.\nThe Australian had to take avoiding action, bouncing across the grass, and swearing over the radio about the incident.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published McLaren's Lando Norris"
+    ],
+    [
+     "del",
+     "headed"
+    ],
+    [
+     "ins",
+     "and"
+    ],
+    [
+     "eq",
+     "Red Bull's Max Verstappen"
+    ],
+    [
+     "ins",
+     "were the class of the field"
+    ],
+    [
+     "eq",
+     "in Friday practice at the Abu Dhabi Grand Prix. Norris"
+    ],
+    [
+     "del",
+     "was"
+    ],
+    [
+     "ins",
+     "led with a lap time"
+    ],
+    [
+     "eq",
+     "0.141 seconds faster than"
+    ],
+    [
+     "del",
+     "Verstappen as McLaren and Red Bull"
+    ],
+    [
+     "ins",
+     "Verstappen. Both"
+    ],
+    [
+     "eq",
+     "were well clear of their rivals on both qualifying and race pace."
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "championship, for which they are tied on points going into the weekend."
+    ],
+    [
+     "ins",
+     "About $10m (Â£7.7m) worth of prize money - and the size of staff bonuses - rests on the outcome of the fight Neither Norris nor Verstappen spoke to the media after the session, as it was not their turn to do so. But Norris' team-mate Oscar Piastri, who was seventh fastest, said: \"It was feeling good. I didn't quite get everything out of it on the softs (tyres), but the potential is definitely there. \"Max has looked very quick as well so it is not going to be an easy weekend for us but overall things are looking pretty good.\""
+    ],
+    [
+     "eq",
+     "Mercedes driver George Russell was third fastest, but 0.592 seconds off the pace,"
+    ],
+    [
+     "ins",
+     "and said the team were nowhere near the dominant performance they showed in Qatar last weekend. \"Quite a long way off compared to the the McLarens and Red Bull, who look particularly strong,\" Russell said. \"Abu Dhabi is never a particularly super-strong circuit for us and when we saw the strengths of the car last weekend we knew this was going to be a bit of a challenge.\" Russell said he did not expect to be in the battle for pole position on Saturday. \"I don't think so,\" he said. \"We were 0.5secs off the quickest today. I am not sure there is a lot in the set-up, it's just the characteristics of the car.\" Russell was"
+    ],
+    [
+     "eq",
+     "ahead of Ferrari's Charles Leclerc and world champion Kimi Antonelli in fifth in the second Mercedes. Red Bull's Isack Hadjar was sixth"
+    ],
+    [
+     "del",
+     "fastest"
+    ],
+    [
+     "ins",
+     "fastest,"
+    ],
+    [
+     "eq",
+     "ahead of"
+    ],
+    [
+     "del",
+     "McLaren's Oscar"
+    ],
+    [
+     "eq",
+     "Piastri and Ferrari's Lewis Hamilton. On the race-simulation runs later in the"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "time Verstappen had a slight advantage over Norris. Russell was about 0.4secs"
+    ],
+    [
+     "del",
+     "off the pace."
+    ],
+    [
+     "ins",
+     "back."
+    ],
+    [
+     "eq",
+     "Ferrari, who clinched second in the constructors' championship last weekend in Qatar,"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "team's last big upgrade in Malaysia in October with the previous-specification bodywork."
+    ],
+    [
+     "del",
+     "Team-mate George"
+    ],
+    [
+     "eq",
+     "Russell has the latest spec car, both floor and bodywork, but his"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "proved faster but harder to set up since it made its debut."
+    ],
+    [
+     "ins",
+     "Russell said: \"It's small learnings to be had. Nothing drastic and may just help with development for the future.\""
+    ],
+    [
+     "eq",
+     "There was a near-miss at Turn Two between Aston Martin's Lance Stroll"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.7444,
+  "numbers_changed": [
+   "0.5",
+   "10",
+   "7.7"
+  ],
+  "market_figures_changed": [
+   "$10m",
+   "£7.7m"
+  ],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 2,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 2.345,
+ "similarity": 0.8458,
+ "adjudicated_by": "rules"
+}

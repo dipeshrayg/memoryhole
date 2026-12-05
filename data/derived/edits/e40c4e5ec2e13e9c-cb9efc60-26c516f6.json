@@ -1,0 +1,120 @@
+{
+ "id": "e40c4e5ec2e13e9c-cb9efc60-26c516f6",
+ "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Technology",
+ "country": "United Kingdom",
+ "category": "technology",
+ "lang": "en",
+ "detected_at": "2026-12-05T15:38:49Z",
+ "date": "2026-12-05",
+ "old_title": "Canada warns some public websites may go offline after AI cyber threats",
+ "new_title": "Canada warns some public websites may go offline after AI cyber threats",
+ "old_text": "- Published\nThe Canadian government has warned it will be taking some public-facing webpages offline, after hackers accessed hundreds of thousands of government documents using artificial intelligence (AI).\nThe government said it had \"detected unauthorised activity\" that seemed to be the result of \"malicious cyber threat actors using AI-enabled tools\".\nAccording to Foreign Minister Anita Anand's office, the attack affected nearly 125,000 files from Canada's export control system, known as Nexcol, which manages export permits and certificates.\nAbout 4,600 people or organisations were also impacted, her office added.\nIt is the latest in a series of suspected cyber-attacks on government institutions.\nThese have become more common with the expansion of AI able to exploit weaknesses in IT systems.\nAnand said her department had become aware of a threat on 25 November. Services were restored three days later after efforts to \"contain and mitigate\" the breach.\nThe Canadian Office of the Chief Information Officer stressed on Monday that the taking of any government webpages offline was \"as a precaution\" while security patches were applied.\nAny affected organisations or individuals would be notified \"as quickly as possible\", it added.\n\"At this point, officials have identified approximately 4,600 individuals or organisations that have been affected through the breach of the Nexcol system,\" Anand's office said on Tuesday.\n\"Global Affairs Canada directly contacted all affected individuals and organisations to notify them of the data breach,\" it said, adding: \"We continue to work closely with the Canadian Centre for Cyber Security (CCCS) to protect our cyber networks.\"\nThe CCCS says an increasing number of hackers are using automated and AI-enabled tools to carry out malicious activity.\nThese tools can link, automate and repeat multiple stages of an attack across many targets, and they can help threat actors find vulnerabilities in systems more quickly.\nCanada's Prime Minister Mark Carney warned on Tuesday that attacks of this nature will become \"more prevalent\".\n\"This type of threat to our national security, to our security, is only going to increase because of the developments in AI. It's something that we're working on, of course, internally within Canada across agencies,\" Carney told reporters.\nAttacks like this have been observed in other countries, Canada's Defence Minister David McGuinty said.\n\"This is not just a Canadian phenomenon. This has been happening in the United States. It's been happening in Europe, and it is part and parcel of seemingly a new approach to the utilization of AI, which is disturbing,\" McGuinty said.\nCanada's announcement comes after UK Prime Minister Andy Burnham said a separate cyber-attack on the Department for Work and Pensions website last week had likely been carried out using AI tools.\nBurnham told the House of Commons Liaison Committee the \"speed and nature of the activity\" and subsequent investigations suggested that AI aided the attack.\nIt left millions of people without access to the online pensions and benefits systems after the government was forced to take the platforms offline as a precautionary measure.\nHackers have also recently launched successful attacks on Ukraine's air raid alert app and FBI databases in the US, while several government websites were temporarily taken offline after cyber-security researchers alerted them to a flaw with a programming language they had found using AI.",
+ "new_text": "- Published\nThe Canadian government has warned it will be taking some public-facing webpages offline, after hackers accessed hundreds of thousands of government documents using artificial intelligence (AI).\nThe government said it had \"detected unauthorised activity\" that seemed to be the result of \"malicious cyber threat actors using AI-enabled tools\".\nForeign Minister Anita Anand's office said the attack affected nearly 125,000 files from Canada's export control system, known as Nexcol, which manages export permits and certificates.\nAbout 4,600 people or organisations had been affected, it added.\nIt is the latest in a series of suspected cyber-attacks on government institutions.\nThese have become more common with the expansion of AI able to exploit weaknesses in IT systems.\nAnand said her department had become aware of a threat on 25 November. Services were restored three days later after efforts to \"contain and mitigate\" the breach.\nThe Canadian Office of the Chief Information Officer stressed on Monday that the taking of any government webpages offline was \"as a precaution\" while security patches were applied.\nAny affected organisations or individuals would be notified \"as quickly as possible\", it added.\n\"At this point, officials have identified approximately 4,600 individuals or organisations that have been affected through the breach of the Nexcol system,\" Anand's office said on Tuesday.\n\"Global Affairs Canada directly contacted all affected individuals and organisations to notify them of the data breach,\" it said, adding: \"We continue to work closely with the Canadian Centre for Cyber Security (CCCS) to protect our cyber networks.\"\nThe CCCS says an increasing number of hackers are using automated and AI-enabled tools to carry out malicious activity.\nThese tools can link, automate and repeat multiple stages of an attack across many targets, and they can help threat actors find vulnerabilities in systems more quickly.\nCanada's Prime Minister Mark Carney warned on Tuesday that attacks of this nature will become \"more prevalent\".\n\"This type of threat to our national security, to our security, is only going to increase because of the developments in AI. It's something that we're working on, of course, internally within Canada across agencies,\" Carney told reporters.\nAttacks like this had been observed in other countries, Canada's Defence Minister David McGuinty said.\n\"This is not just a Canadian phenomenon. This has been happening in the United States. It's been happening in Europe, and it is part and parcel of seemingly a new approach to the utilisation of AI, which is disturbing,\" McGuinty said.\nCanada's announcement comes after UK Prime Minister Andy Burnham said a separate cyber-attack on the Department for Work and Pensions website last week had likely been carried out using AI tools.\nBurnham told the House of Commons Liaison Committee the \"speed and nature of the activity\" and subsequent investigations suggested that AI aided the attack.\nIt left millions of people without access to the online pensions and benefits systems after the government was forced to take the platforms offline as a precautionary measure.\nHackers have also recently launched successful attacks on Ukraine's air raid alert app and FBI databases in the US, while several government websites were temporarily taken offline after cyber-security researchers alerted them to a flaw with a programming language they had found using AI.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "to be the result of \"malicious cyber threat actors using AI-enabled tools\"."
+    ],
+    [
+     "del",
+     "According to"
+    ],
+    [
+     "eq",
+     "Foreign Minister Anita Anand's"
+    ],
+    [
+     "del",
+     "office,"
+    ],
+    [
+     "ins",
+     "office said"
+    ],
+    [
+     "eq",
+     "the attack affected nearly 125,000 files from Canada's export control system, known"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Nexcol, which manages export permits and certificates. About 4,600 people or organisations"
+    ],
+    [
+     "del",
+     "were also impacted, her office"
+    ],
+    [
+     "ins",
+     "had been affected, it"
+    ],
+    [
+     "eq",
+     "added. It is the latest in a series of suspected cyber-attacks on"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "course, internally within Canada across agencies,\" Carney told reporters. Attacks like this"
+    ],
+    [
+     "del",
+     "have"
+    ],
+    [
+     "ins",
+     "had"
+    ],
+    [
+     "eq",
+     "been observed in other countries, Canada's Defence Minister David McGuinty said. \"This"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "it is part and parcel of seemingly a new approach to the"
+    ],
+    [
+     "del",
+     "utilization"
+    ],
+    [
+     "ins",
+     "utilisation"
+    ],
+    [
+     "eq",
+     "of AI, which is disturbing,\" McGuinty said. Canada's announcement comes after UK"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0336,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9941,
+ "adjudicated_by": "rules"
+}

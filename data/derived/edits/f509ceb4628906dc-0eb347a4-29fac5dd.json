@@ -1,0 +1,52 @@
+{
+ "id": "f509ceb4628906dc-0eb347a4-29fac5dd",
+ "url": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Science",
+ "country": "United Kingdom",
+ "category": "science",
+ "lang": "en",
+ "detected_at": "2026-12-05T15:40:13Z",
+ "date": "2026-12-05",
+ "old_title": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
+ "new_title": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
+ "old_text": "A man who previously worked as a Nasa contractor has pleaded guilty to stealing a wheel intended for a lunar exploration vehicle and attempting to sell it online for $2,000.\nChristopher Garcia, a 28-year-old Louisiana resident who formerly served in the air force reserve, admitted to stealing government property, according to the US attorney's office for the southern district of Texas.\nProsecutors said Garcia advertised a wheel belonging to Nasa's Volatiles Investigating Polar Exploration Rover (Viper) project on Facebook Marketplace in June 2025. The advertisement caught the attention of a Nasa employee, who alerted officials at the Johnson space center in Houston, Texas.\nAlthough Garcia took down the advertisement, investigators identified him as the person behind the listing and established that he had previously worked as a Nasa contractor. The stolen wheel is estimated to be worth upwards of $40,000.\nDuring a plea hearing, judge Jason Libby asked assistant US attorney Liesel Roscher if the wheel had been recovered. Roscher responded that Garcia had eventually returned the treads, but that other parts remain missing, the Houston Chronicle reported.\nGarcia is scheduled to be sentenced in late February and could receive a federal prison term of up to a decade, along with a fine of as much as $250,000.\nNasa's Viper initiative has encountered several hurdles since work on the rover, which cost $450m to build, began in 2023. The vehicle was originally scheduled to arrive at the lunar south pole in 2024 to investigate deposits of frozen water.\nResearchers hope those reserves could provide drinking water and liquid hydrogen, supporting Nasa's ambitions to establish a permanent human presence on the lunar surface.\nFinancial pressures and repeated scheduling problems nearly led Nasa to abandon the program in July 2024. But the agency remained open to preserving the rover, inviting interested companies to come forward before moving forward with plans to take it apart. Viper's future remained uncertain until September 2025, when Nasa selected Blue Origin to transport the rover to the moon.",
+ "new_text": "A man who previously worked as a Nasa contractor has pleaded guilty to stealing a wheel intended for a lunar exploration vehicle and attempting to sell it online for $2,000.\nChristopher Garcia, a 28-year-old Louisiana resident who formerly served in the air force reserve, admitted to stealing government property, according to the US attorney's office for the southern district of Texas.\nProsecutors said Garcia advertised a wheel belonging to Nasa's Volatiles Investigating Polar Exploration Rover (Viper) project on Facebook Marketplace in June 2025. The advertisement caught the attention of a Nasa employee, who alerted officials at the Johnson space center in Houston, Texas.\nAlthough Garcia took down the advertisement, investigators identified him as the person behind the listing and established that he had previously worked as a Nasa contractor. The stolen wheel is estimated to be worth upwards of $40,000.\nDuring a plea hearing, Judge Jason Libby asked assistant US attorney Liesel Roscher if the wheel had been recovered. Roscher responded that Garcia had eventually returned the treads, but that other parts remain missing, the Houston Chronicle reported.\nGarcia is scheduled to be sentenced in late February and could receive a federal prison term of up to a decade, along with a fine of as much as $250,000.\nNasa's Viper initiative has encountered several hurdles since work on the rover, which cost $450m to build, began in 2023. The vehicle was originally scheduled to arrive at the lunar south pole in 2024 to investigate deposits of frozen water.\nResearchers hope those reserves could provide drinking water and liquid hydrogen, supporting Nasa's ambitions to establish a permanent human presence on the lunar surface.\nFinancial pressures and repeated scheduling problems nearly led Nasa to abandon the program in July 2024. But the agency remained open to preserving the rover, inviting interested companies to come forward before moving forward with plans to take it apart. Viper's future remained uncertain until September 2025, when Nasa selected Blue Origin to transport the rover to the moon.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "is estimated to be worth upwards of $40,000. During a plea hearing,"
+    ],
+    [
+     "del",
+     "judge"
+    ],
+    [
+     "ins",
+     "Judge"
+    ],
+    [
+     "eq",
+     "Jason Libby asked assistant US attorney Liesel Roscher if the wheel had"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": true,
+  "change_ratio": 0.006,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "COSMETIC",
+ "score": 0.0,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

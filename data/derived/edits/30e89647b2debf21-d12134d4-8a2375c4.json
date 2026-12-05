@@ -1,0 +1,107 @@
+{
+ "id": "30e89647b2debf21-d12134d4-8a2375c4",
+ "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Business",
+ "country": "United Kingdom",
+ "category": "finance",
+ "lang": "en",
+ "detected_at": "2026-12-05T15:36:45Z",
+ "date": "2026-12-05",
+ "old_title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+ "new_title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+ "old_text": "- Published\nThe US unexpectedly shed 6,000 jobs in November while the unemployment rate fell to 4%, according to new data.\nEconomists polled by Bloomberg and Reuters had expected the economy to add 90,000 in the month.\nExperts said the data painted a complicated picture of the US economy ahead of next week's Federal Reserve meeting.\nThe Fed is widely expected to raise interest rates, after holding steady last month despite high inflation.\nWhile the fall in the unemployment rate - from 4.1% in October - was welcomed, experts said the downward revision of the number of jobs added over September and October was a concern.\nThe US economy added 78,000 fewer jobs over those two months than previously reported, according to the Bureau of Labor Statistics.\nKit Rees, investment strategist at Quilter, said that indicated \"all might not be as well with the US labour market as was previously thought, in spite of the unemployment rate paradoxically ticking down to 4%\".\nHe believes the Federal Reserve is still likely to raise interest rates at its final meeting for the year, but Friday's data \"clouds what is already a complicated picture and will give some members pause for thought\".\nThe Fed will be watching the jobs market for any signs of weakness \"incredibly closely\" from here.\n\"For now, hiring is on hold, but so are layoffs, and the Fed will likely be comfortable with that situation going into next week,\" Rees said.\nMichael Field, chief equity strategist at Morningstar, said while a loss of jobs was not unprecedented, it does show that broader economic uncertainty was influencing business confidence.\n\"Today's mixed readings might give the Federal Reserve pause. The US economy is still motoring along, but it's not infallible, and any interest rate hikes will have to be done carefully,\" he said.",
+ "new_text": "- Published\nThe US unexpectedly shed 6,000 jobs in November while the unemployment rate fell to 4%, according to new data.\nEconomists polled by Bloomberg and Reuters had expected the economy to add 90,000 jobs last month.\nExperts said the data painted a complicated picture of the US economy ahead of next week's Federal Reserve meeting.\nThe Fed is widely expected to raise interest rates, after holding steady last month despite high inflation.\nIn November overall, jobs were added in health care and manufacturing, while jobs were lost in transportation and warehousing and retail trade.\nWhile the fall in the unemployment rate - from 4.1% in October - was welcomed, experts said the downward revision of the number of jobs added over September and October was a concern.\nThe US economy added 78,000 fewer jobs over those two months than previously reported, according to the Bureau of Labor Statistics.\nKit Rees, investment strategist at Quilter, said that indicated \"all might not be as well with the US labour market as was previously thought, in spite of the unemployment rate paradoxically ticking down to 4%\".\nShe believes the Federal Reserve is still likely to raise interest rates at its final meeting for the year, but Friday's data \"clouds what is already a complicated picture and will give some members pause for thought\".\nThe Fed will be watching the jobs market for any signs of weakness \"incredibly closely\" from here.\n\"For now, hiring is on hold, but so are layoffs, and the Fed will likely be comfortable with that situation going into next week,\" Rees said.\nMichael Field, chief equity strategist at Morningstar, said while a loss of jobs was not unprecedented, it does show that broader economic uncertainty was influencing business confidence.\n\"Today's mixed readings might give the Federal Reserve pause. The US economy is still motoring along, but it's not infallible, and any interest rate hikes will have to be done carefully,\" he said.\nOver the past 12 months, average hourly earnings increased by 3%.\nWith inflation at 3.7%, it means hourly earnings are not keeping pace with price rises - another factor that will make the Fed \"less gung ho\" about plans to raise interest rates, according to James Bentley, director at Financial Markets Online.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "polled by Bloomberg and Reuters had expected the economy to add 90,000"
+    ],
+    [
+     "del",
+     "in the"
+    ],
+    [
+     "ins",
+     "jobs last"
+    ],
+    [
+     "eq",
+     "month. Experts said the data painted a complicated picture of the US"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "to raise interest rates, after holding steady last month despite high inflation."
+    ],
+    [
+     "ins",
+     "In November overall, jobs were added in health care and manufacturing, while jobs were lost in transportation and warehousing and retail trade."
+    ],
+    [
+     "eq",
+     "While the fall in the unemployment rate - from 4.1% in October"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "thought, in spite of the unemployment rate paradoxically ticking down to 4%\"."
+    ],
+    [
+     "del",
+     "He"
+    ],
+    [
+     "ins",
+     "She"
+    ],
+    [
+     "eq",
+     "believes the Federal Reserve is still likely to raise interest rates at"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "any interest rate hikes will have to be done carefully,\" he said."
+    ],
+    [
+     "ins",
+     "Over the past 12 months, average hourly earnings increased by 3%. With inflation at 3.7%, it means hourly earnings are not keeping pace with price rises - another factor that will make the Fed \"less gung ho\" about plans to raise interest rates, according to James Bentley, director at Financial Markets Online."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2649,
+  "numbers_changed": [
+   "12",
+   "3",
+   "3.7"
+  ],
+  "market_figures_changed": [
+   "3%",
+   "3.7%"
+  ],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 1.25,
+ "similarity": 0.9608,
+ "adjudicated_by": "rules"
+}
