@@ -1,0 +1,48 @@
+{
+ "id": "f0772ed8162d566e-38d3919a-b2dce3c7",
+ "url": "https://www.independent.co.uk/bulletin/sport/manchester-united-carrington-protest-coventry-b3097299.html",
+ "domain": "www.independent.co.uk",
+ "source": "The Independent",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-06T15:33:42Z",
+ "date": "2026-12-06",
+ "old_title": "Man United game delayed after angry fans block team bus from leaving Carrington",
+ "new_title": "Man United game delayed after angry fans block team bus from leaving Carrington",
+ "old_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nMan United game delayed after angry fans block team bus from leaving Carrington\n- Manchester United supporters blocked the team bus from leaving the Carrington training ground ahead of their Premier League match against Coventry City, delaying kickoff by two hours.\n- Hooded supporters forced the bus to turn back into the facility on Saturday in the second consecutive weekend of protests outside Carrington.\n- Manager Mauricio Pochettino attempted to speak with the angry fans before Greater Manchester Police arrived to manage the situation.\n- The team then boarded two minibuses, which were also blocked from exiting the Carrington complex; a third attempt at leaving Carrington, with a larger force of support from Greater Manchester Police, was successful.\n- The protest follows the club's worst start to a league season in 96 years, with United currently on an 11-game winless Premier League run.\nMore bulletins",
+ "new_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nMan United game delayed after angry fans block team bus from leaving Carrington\n- Manchester United supporters blocked the team bus from leaving the Carrington training ground ahead of their Premier League match against Coventry City, delaying kickoff by nearly two hours.\n- Hooded supporters forced the bus to turn back into the facility on Saturday in the second consecutive weekend of protests outside Carrington.\n- Manager Mauricio Pochettino attempted to speak with the angry fans before Greater Manchester Police arrived to manage the situation.\n- The team then boarded two minibuses, which were also blocked from exiting the Carrington complex; a third attempt at leaving Carrington, with a larger force of support from Greater Manchester Police, was successful.\n- The protest follows the club's worst start to a league season in 96 years, with United currently on an 11-game winless Premier League run.\nMore bulletins",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "ahead of their Premier League match against Coventry City, delaying kickoff by"
+    ],
+    [
+     "ins",
+     "nearly"
+    ],
+    [
+     "eq",
+     "two hours. - Hooded supporters forced the bus to turn back into"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0056,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9989,
+ "adjudicated_by": "rules"
+}

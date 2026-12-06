@@ -1,0 +1,68 @@
+{
+ "id": "3dbfef6f4f17563d-fc59df2a-7f8269ea",
+ "url": "https://www.abc.net.au/news/2026-12-02/cricket-aya-stafford-brisbane-heat-renegades-wbbl-result/107450994",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-06T15:32:21Z",
+ "date": "2026-12-06",
+ "old_title": "'Unbelievable' 16yo phenom sparks Heat in WBBL super over thriller",
+ "new_title": "'Unbelievable' 16yo phenom sparks Heat in WBBL super over thriller",
+ "old_text": "Tue, 6 Oct, 12:00 am, Final score, INA 149, AUA 274\nBrisbane Heat buoyed to WBBL win by 16-year-old Aya Stafford's four-wicket haul\nIn short:\nAya Stafford, 16, has taken four wickets to help the Brisbane Heat down the Melbourne Renegades in a WBBL clash that went into a super over.\nFellow Heat youngster Lucy Hamilton, 20, bowled what was deemed the \"perfect\" over in the super over to hold off the Renegades.\nWhat's next?\nThe Heat will face the Scorchers in the WBBL challenger final in Perth tomorrow night.",
+ "new_text": "Fri, 9 Oct, 12:00 am, Final score, AUW 3/168, BAW 166\nBrisbane Heat buoyed to WBBL win by 16-year-old Aya Stafford's four-wicket haul\nIn short:\nAya Stafford, 16, has taken four wickets to help the Brisbane Heat down the Melbourne Renegades in a WBBL clash that went into a super over.\nFellow Heat youngster Lucy Hamilton, 20, bowled what was deemed the \"perfect\" over in the super over to hold off the Renegades.\nWhat's next?\nThe Heat will face the Scorchers in the WBBL challenger final in Perth tomorrow night.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "del",
+     "Tue, 6"
+    ],
+    [
+     "ins",
+     "Fri, 9"
+    ],
+    [
+     "eq",
+     "Oct, 12:00 am, Final score,"
+    ],
+    [
+     "del",
+     "INA 149, AUA 274"
+    ],
+    [
+     "ins",
+     "AUW 3/168, BAW 166"
+    ],
+    [
+     "eq",
+     "Brisbane Heat buoyed to WBBL win by 16-year-old Aya Stafford's four-wicket haul"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1333,
+  "numbers_changed": [
+   "149",
+   "166",
+   "168",
+   "274",
+   "3",
+   "6",
+   "9"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9927,
+ "adjudicated_by": "rules"
+}

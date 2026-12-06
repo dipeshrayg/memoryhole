@@ -1,0 +1,160 @@
+{
+ "id": "428d8df6c710ee2a-6952e1d5-39e17649",
+ "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-forest-airport-name-change-b3097315.html",
+ "domain": "www.independent.co.uk",
+ "source": "The Independent",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-06T15:33:36Z",
+ "date": "2026-12-06",
+ "old_title": "Trump renames national forest after John Wayne in response to airport name change",
+ "new_title": "Trump renames national forest after John Wayne in response to airport name change",
+ "old_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nPresident Donald Trump has ordered that a national forest in California be renamed in honor of late actor John Wayne days after his name was stripped from an airport.\nSan Bernardino National Forest, located east of Los Angeles, will be renamed the John Wayne National Forest under an executive order Trump signed on Friday.\nTrump also asked the Interior Department to rename Santiago Peak, the highest point in Orange County, to John Wayne Peak.\nThe Republican president announced the change during a speech at the Ronald Reagan Presidential Library in Southern California, where Wayne's family members joined him on stage for the signing.\n\"Here in California, they recently voted to remove the name of John Wayne from the John Wayne Airport. I don't like it. Does anybody like that idea?\" Trump asked, eliciting some boos from the crowd. \"I like John Wayne. I didn't know him, never met him. I liked him. He was a real guy.\"\n\"Fifty years ago, he made a statement that was not good,\" Trump said of Wayne earlier Friday as he left the White House. \"But he's done so much good.\"\nThe forest is the latest of several geographic features Trump has sought to rename during his second term. His renaming effort began with his switch from the Gulf of Mexico to the Gulf of America.\nIt also spans federal buildings, agencies and military bases, and restores some contentious historical figures scrubbed by previous presidents.\nSan Bernardino was named by a Spanish Franciscan missionary in the early 1800s to honor Bernardino of Siena, an Italian Catholic saint. According to the county's website, the area's snowcapped mountains reminded missionaries of Siena, Italy.\nJohn Wayne's name removed from airport\nOn Tuesday, California's Orange County voted to drop John Wayne's name from the local airport due to his past racist remarks. The county said the airport will return to its former name.\nThe airport in Santa Ana was known as the Orange County Airport for four decades after county supervisors voted to rename it John Wayne Airport after the actor's death in 1979.\nTrump had called the decision \"terrible\" and said he was looking into possible federal action.\nCommunity members in favor of the change pointed to the actor's statements against Black people, Native Americans and the LGBTQ+ community in a 1971 Playboy magazine interview.\nWayne was quoted saying, \"I believe in white supremacy until the blacks are educated to a point of responsibility. I don't believe in giving authority and positions of leadership and judgment to irresponsible people.\"\nHe also said he felt no remorse for the subjugation of Native Americans, and he used a homophobic slur.\nAn official at the airport, Komal Kumar, said this week that the Federal Aviation Administration leaves renaming decisions up to the local government.\nU.S. Transportation Secretary Sean Duffy framed the airport's name change as \"cancel culture\" from the left.\nHe said Friday on the social media platform X that he has directed the FAA to keep references to Wayne in the aviation charts and navigation points that pilots use.\nWayne, a longtime resident of Orange County, is best known for his roles in Western and war films during Hollywood's Golden Age.",
+ "new_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nPresident Donald Trump has ordered that a national forest in California be renamed in honor of late actor John Wayne, days after his name was stripped from an airport.\nSan Bernardino National Forest, located east of Los Angeles, will be renamed the John Wayne National Forest under an executive order Trump signed on Friday.\nTrump also ordered the Interior Department to rename Santiago Peak, the highest point in Orange County, to John Wayne Peak.\nThe Republican president announced the change during a speech at the Ronald Reagan Presidential Library in Southern California, where Wayne's family members joined him on stage for the signing.\n\"Here in California, they recently voted to remove the name of John Wayne from the John Wayne Airport. I don't like it. Does anybody like that idea?\" Trump asked, eliciting some boos from the crowd. \"I like John Wayne. I didn't know him, never met him. I liked him. He was a real guy.\"\n\"Fifty years ago, he made a statement that was not good,\" Trump said of Wayne earlier Friday as he left the White House. \"But he's done so much good.\"\nThe forest is the latest of several geographic features Trump has sought to rename during his second term. His renaming effort began with his switch from the Gulf of Mexico to the Gulf of America. It also spans federal buildings, agencies and military bases, and restores some contentious historical figures scrubbed by previous presidents.\nSan Bernardino was named by a Spanish Franciscan missionary in the early 1800s to honor Bernardino of Siena, an Italian Catholic saint. According to the county's website, the area's snowcapped mountains reminded missionaries of Siena, Italy.\nJohn Wayne's name removed from airport\nWayne, a longtime resident of Orange County, is best known for his roles in Western and war films during Hollywood's Golden Age.\nOn Tuesday, California's Orange County voted to drop John Wayne's name from the local airport due to his past racist remarks. The county said the airport will return to its former name.\nThe airport in Santa Ana was known as the Orange County Airport for four decades after county supervisors voted to rename it John Wayne Airport after the actor's death in 1979.\nTrump had called the decision \"terrible\" and said he was looking into possible federal action.\nPeople in favor of the change pointed to the actor's statements about Black people, Native Americans and the LGBTQ+ community in a 1971 Playboy magazine interview.\nWayne was quoted saying, \"I believe in white supremacy until the blacks are educated to a point of responsibility. I don't believe in giving authority and positions of leadership and judgment to irresponsible people.\"\nHe also said he felt no remorse for the subjugation of Native Americans, and he used a homophobic slur.\nAn official at the airport, Komal Kumar, said this week that the FAA leaves renaming decisions up to the local government.\nU.S. Transportation Secretary Sean Duffy framed the airport's name change as \"cancel culture\" from the left.\nHe said Friday on X that he has directed the FAA to keep references to Wayne in the aviation charts and navigation points that pilots use.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "national forest in California be renamed in honor of late actor John"
+    ],
+    [
+     "del",
+     "Wayne"
+    ],
+    [
+     "ins",
+     "Wayne,"
+    ],
+    [
+     "eq",
+     "days after his name was stripped from an airport. San Bernardino National"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "National Forest under an executive order Trump signed on Friday. Trump also"
+    ],
+    [
+     "del",
+     "asked"
+    ],
+    [
+     "ins",
+     "ordered"
+    ],
+    [
+     "eq",
+     "the Interior Department to rename Santiago Peak, the highest point in Orange"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "mountains reminded missionaries of Siena, Italy. John Wayne's name removed from airport"
+    ],
+    [
+     "ins",
+     "Wayne, a longtime resident of Orange County, is best known for his roles in Western and war films during Hollywood's Golden Age."
+    ],
+    [
+     "eq",
+     "On Tuesday, California's Orange County voted to drop John Wayne's name from"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "the decision \"terrible\" and said he was looking into possible federal action."
+    ],
+    [
+     "del",
+     "Community members"
+    ],
+    [
+     "ins",
+     "People"
+    ],
+    [
+     "eq",
+     "in favor of the change pointed to the actor's statements"
+    ],
+    [
+     "del",
+     "against"
+    ],
+    [
+     "ins",
+     "about"
+    ],
+    [
+     "eq",
+     "Black people, Native Americans and the LGBTQ+ community in a 1971 Playboy"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "An official at the airport, Komal Kumar, said this week that the"
+    ],
+    [
+     "del",
+     "Federal Aviation Administration"
+    ],
+    [
+     "ins",
+     "FAA"
+    ],
+    [
+     "eq",
+     "leaves renaming decisions up to the local government. U.S. Transportation Secretary Sean"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "name change as \"cancel culture\" from the left. He said Friday on"
+    ],
+    [
+     "del",
+     "the social media platform"
+    ],
+    [
+     "eq",
+     "X that he has directed the FAA to keep references to Wayne in the aviation charts and navigation points that pilots use."
+    ],
+    [
+     "del",
+     "Wayne, a longtime resident of Orange County, is best known for his roles in Western and war films during Hollywood's Golden Age."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1082,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9986,
+ "adjudicated_by": "rules"
+}

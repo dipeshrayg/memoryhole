@@ -1,0 +1,404 @@
+{
+ "id": "2e85b3299bc6649f-247f0b40-4e41fc6a",
+ "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-06T15:28:29Z",
+ "date": "2026-12-06",
+ "old_title": "Pakistan mine attack: Five killed as militants seize hostages",
+ "new_title": "Pakistan mine attack: Three foreigners among eight killed",
+ "old_text": "- Published\nFive people have been killed and dozens more taken hostage in a militant attack on a mining project in the Balochistan region of Pakistan.\nSeparatist group the Balochistan Liberation Front (BLF) claimed responsibility for the attack and said two of the 46 hostages were South African nationals and two others were Australian.\nAnother 14 people were wounded in the attack on the Reko Diq copper mining project, one of the largest underdeveloped sites for copper and gold, according to the company running it.\nThe western Balochistan region is prone to separatist violence, with the BLF among militant groups seeking independence from Pakistan.\nBalochistan's Chief Minister Sarfaz Bugti said four civilians and a member of security staff were killed \"during the terrorist attack and subsequent exchange of fire\".\nBugti said more than 950 people, including foreign nationals, had so far been \"safely secured\" by Pakistani security forces.\nThe Barrick Mining Corporation, which co-owns the mine with the Pakistani government, confirmed the attack on the installation, saying the safety of staff was its \"utmost priority\".\nAustralia had earlier confirmed \"at least two\" of its citizens were among the miners seized at the project, run by the Canadian company.\nAustralian Foreign Minister Penny Wong said the government had \"serious concerns\" for the welfare of the workers being held at the site.\nShe added: \"This is a developing situation and it will be an incredibly anxious time for the Australian families. We will do everything we can to support them.\"\nThe South African High Commission in Islamabad also told the BBC that it believed that at least two South Africans had been taken.\nReko Diq lies around 310 miles (500km) west of the provincial capital, Quetta, near Pakistan's borders with Iran and Afghanistan.\nLocal government officials initially said the Balochistan Liberation Army (BLA), the region's largest armed separatist group, had been behind the incident.\nIt is a proscribed terrorist group in Pakistan and Western countries, including the UK and the US.\nThe BLA and other rebel groups have waged a decades-long insurgency and has launched numerous deadly attacks, often targeting police stations, railway lines and highways.\nThe BLA and the BLF often co-ordinate attacks, according to the Mapping Militants Project, though there is as-yet no indication they did so for the attack on Reko Diq.\nThe BLF released footage apperaring to show a group of hostages being held.\nA BLF spokesman said the group's fighters had entered the mining site after using explosives to destroy an entrance gate.\nThe UK Foreign Office advises against all travel to the Balochistan.",
+ "new_text": "- Published\nThree foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in the Balochistan region of Pakistan, the government says.\nOne Australian and two South Africans were among the dead, Pakistan's foreign ministry said. Those killed have not been identified.\nOfficials said others had been taken hostage, while a further 14 had been wounded in the attack. Seven attackers were killed during a hostage rescue operation, the government said.\nThe Balochistan Liberation Front (BLF) claimed responsibility for the attack on the Reko Diq copper mining project, and said it had taken 46 hostages, two of whom were South African and two others Australian.\nThe western region of Pakistan is prone to separatist violence, with the BLF among militant groups seeking its independence.\nThose killed had been \"murdered in cold blood and haste\" after the attackers made \"propaganda videos\", the government added.\nThe Pakistani government said more than 1,000 employees at the mine - operating on one of the largest underdeveloped sites for copper and gold - had been evacuated during a rescue operation.\nIt added that one soldier had been killed in the gunfight.\nPakistan also accused India, its longtime adversary, of sponsoring the network behind the attack. Delhi denied any involvement and said the claim was \"baseless\".\nThe Barrick Mining Corporation, which co-owns the mine with the Pakistani government, said four employees and four contractors had been killed, adding that their families had been notified.\nThe firm's president Mark Hill said the company was \"working tirelessly\" with Pakistan \"to secure all our remaining personnel\" and that all operations at Reko Diq had been suspended.\nAustralia had earlier confirmed \"at least two\" of its citizens were among around 30 miners seized at the project.\nAustralian Foreign Minister Penny Wong said the Pakistani government had confirmed that \"a number of other Australians affected by the attack are now safe\".\nIn a statement on Sunday, Australian Prime Minister Anthony Albanese condemned the attack.\n\"Our hearts go out to the family and friends of the Australian killed at the Reko Diq mine in Pakistan,\" he posted on X.\nReko Diq lies around 310 miles (500km) west of the provincial capital, Quetta, near Pakistan's borders with Iran and Afghanistan.\nLocal government officials initially said the Balochistan Liberation Army (BLA), the region's largest armed separatist group, had been behind the incident.\nIt is a proscribed terrorist group in Pakistan and Western countries, including the UK and the US.\nThe BLA and other rebel groups have waged a decades-long insurgency and have launched numerous deadly attacks, often targeting police stations, railway lines and highways.\nThe BLA and the BLF often co-ordinate attacks, according to the Mapping Militants Project, though there is as-yet no indication they did so for the attack on Reko Diq.\nThe BLF released footage appearing to show a group of hostages being held.\nA BLF spokesman said the group's fighters had entered the mining site after using explosives to destroy an entrance gate.\nBalochistan has long grappled with extensive exploitation of its resources and this has been a major catalyst for insurgency and unrest.\nLocals, particularly the Balochs, have blamed the national government for allowing the exploitation of and profiting from Balochistan's resources while neglecting development of the region itself.\nThe Pakistani government said attacks like the one on the Reko Diq mine stood \"in direct contradiction to the aspirations of the people of Balochistan, who seek peace, opportunity, investment and development\".\nThe UK Foreign Office advises against all travel to Balochistan.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published"
+    ],
+    [
+     "del",
+     "Five people"
+    ],
+    [
+     "ins",
+     "Three foreign nationals and five Pakistanis"
+    ],
+    [
+     "eq",
+     "have been killed"
+    ],
+    [
+     "del",
+     "and dozens more taken hostage"
+    ],
+    [
+     "eq",
+     "in a militant attack on a mining project in the Balochistan region of"
+    ],
+    [
+     "del",
+     "Pakistan. Separatist group"
+    ],
+    [
+     "ins",
+     "Pakistan,"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "ins",
+     "government says. One Australian and two South Africans were among the dead, Pakistan's foreign ministry said. Those killed have not been identified. Officials said others had been taken hostage, while a further 14 had been wounded in the attack. Seven attackers were killed during a hostage rescue operation, the government said. The"
+    ],
+    [
+     "eq",
+     "Balochistan Liberation Front (BLF) claimed responsibility for the attack"
+    ],
+    [
+     "del",
+     "and said two of the 46 hostages were South African nationals and two others were Australian. Another 14 people were wounded in the attack"
+    ],
+    [
+     "eq",
+     "on the Reko Diq copper mining project,"
+    ],
+    [
+     "del",
+     "one"
+    ],
+    [
+     "ins",
+     "and said it had taken 46 hostages, two"
+    ],
+    [
+     "eq",
+     "of"
+    ],
+    [
+     "del",
+     "the largest underdeveloped sites for copper"
+    ],
+    [
+     "ins",
+     "whom were South African"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "gold, according to the company running it."
+    ],
+    [
+     "ins",
+     "two others Australian."
+    ],
+    [
+     "eq",
+     "The western"
+    ],
+    [
+     "del",
+     "Balochistan"
+    ],
+    [
+     "eq",
+     "region"
+    ],
+    [
+     "ins",
+     "of Pakistan"
+    ],
+    [
+     "eq",
+     "is prone to separatist violence, with the BLF among militant groups seeking"
+    ],
+    [
+     "del",
+     "independence from Pakistan. Balochistan's Chief Minister Sarfaz Bugti said four civilians"
+    ],
+    [
+     "ins",
+     "its independence. Those killed had been \"murdered in cold blood"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "a member of security staff were killed \"during"
+    ],
+    [
+     "ins",
+     "haste\" after"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "terrorist attack and subsequent exchange of fire\". Bugti"
+    ],
+    [
+     "ins",
+     "attackers made \"propaganda videos\", the government added. The Pakistani government"
+    ],
+    [
+     "eq",
+     "said more than"
+    ],
+    [
+     "del",
+     "950 people, including foreign nationals,"
+    ],
+    [
+     "ins",
+     "1,000 employees at the mine - operating on one of the largest underdeveloped sites for copper and gold -"
+    ],
+    [
+     "eq",
+     "had"
+    ],
+    [
+     "del",
+     "so far"
+    ],
+    [
+     "eq",
+     "been"
+    ],
+    [
+     "del",
+     "\"safely secured\" by Pakistani security forces."
+    ],
+    [
+     "ins",
+     "evacuated during a rescue operation. It added that one soldier had been killed in the gunfight. Pakistan also accused India, its longtime adversary, of sponsoring the network behind the attack. Delhi denied any involvement and said the claim was \"baseless\"."
+    ],
+    [
+     "eq",
+     "The Barrick Mining Corporation, which co-owns the mine with the Pakistani government,"
+    ],
+    [
+     "del",
+     "confirmed"
+    ],
+    [
+     "ins",
+     "said four employees and four contractors had been killed, adding that their families had been notified. The firm's president Mark Hill said"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "attack on the installation, saying the safety of staff"
+    ],
+    [
+     "ins",
+     "company"
+    ],
+    [
+     "eq",
+     "was"
+    ],
+    [
+     "del",
+     "its \"utmost priority\"."
+    ],
+    [
+     "ins",
+     "\"working tirelessly\" with Pakistan \"to secure all our remaining personnel\" and that all operations at Reko Diq had been suspended."
+    ],
+    [
+     "eq",
+     "Australia had earlier confirmed \"at least two\" of its citizens were among"
+    ],
+    [
+     "del",
+     "the"
+    ],
+    [
+     "ins",
+     "around 30"
+    ],
+    [
+     "eq",
+     "miners seized at the"
+    ],
+    [
+     "del",
+     "project, run by the Canadian company."
+    ],
+    [
+     "ins",
+     "project."
+    ],
+    [
+     "eq",
+     "Australian Foreign Minister Penny Wong said the"
+    ],
+    [
+     "ins",
+     "Pakistani"
+    ],
+    [
+     "eq",
+     "government had"
+    ],
+    [
+     "del",
+     "\"serious concerns\" for"
+    ],
+    [
+     "ins",
+     "confirmed that \"a number of other Australians affected by"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "welfare"
+    ],
+    [
+     "ins",
+     "attack are now safe\". In a statement on Sunday, Australian Prime Minister Anthony Albanese condemned the attack. \"Our hearts go out to the family and friends"
+    ],
+    [
+     "eq",
+     "of the"
+    ],
+    [
+     "del",
+     "workers being held"
+    ],
+    [
+     "ins",
+     "Australian killed"
+    ],
+    [
+     "eq",
+     "at the"
+    ],
+    [
+     "del",
+     "site. She added: \"This is a developing situation and it will be an incredibly anxious time for the Australian families. We will do everything we can to support them.\" The South African High Commission"
+    ],
+    [
+     "ins",
+     "Reko Diq mine"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "Islamabad also told the BBC that it believed that at least two South Africans had been taken."
+    ],
+    [
+     "ins",
+     "Pakistan,\" he posted on X."
+    ],
+    [
+     "eq",
+     "Reko Diq lies around 310 miles (500km) west of the provincial capital,"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "The BLA and other rebel groups have waged a decades-long insurgency and"
+    ],
+    [
+     "del",
+     "has"
+    ],
+    [
+     "ins",
+     "have"
+    ],
+    [
+     "eq",
+     "launched numerous deadly attacks, often targeting police stations, railway lines and highways."
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "did so for the attack on Reko Diq. The BLF released footage"
+    ],
+    [
+     "del",
+     "apperaring"
+    ],
+    [
+     "ins",
+     "appearing"
+    ],
+    [
+     "eq",
+     "to show a group of hostages being held. A BLF spokesman said"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "entered the mining site after using explosives to destroy an entrance gate."
+    ],
+    [
+     "ins",
+     "Balochistan has long grappled with extensive exploitation of its resources and this has been a major catalyst for insurgency and unrest. Locals, particularly the Balochs, have blamed the national government for allowing the exploitation of and profiting from Balochistan's resources while neglecting development of the region itself. The Pakistani government said attacks like the one on the Reko Diq mine stood \"in direct contradiction to the aspirations of the people of Balochistan, who seek peace, opportunity, investment and development\"."
+    ],
+    [
+     "eq",
+     "The UK Foreign Office advises against all travel to"
+    ],
+    [
+     "del",
+     "the"
+    ],
+    [
+     "eq",
+     "Balochistan."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 1.171,
+  "numbers_changed": [
+   "1,000",
+   "30",
+   "950"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 4,
+  "blocks_added": 3,
+  "blocks_removed": 1,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 3.0,
+ "similarity": 0.9034,
+ "adjudicated_by": "rules"
+}

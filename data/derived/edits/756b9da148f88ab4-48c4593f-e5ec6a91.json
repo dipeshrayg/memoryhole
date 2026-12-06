@@ -1,0 +1,68 @@
+{
+ "id": "756b9da148f88ab4-48c4593f-e5ec6a91",
+ "url": "https://www.abc.net.au/news/2026-12-04/bancroft-scores-100-in-tense-battle-wth-lyon/107464278",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-06T15:32:42Z",
+ "date": "2026-12-06",
+ "old_title": "Cam Bancroft peels off Shield ton in tense battle with Nathan Lyon",
+ "new_title": "Cam Bancroft peels off Shield ton in tense battle with Nathan Lyon",
+ "old_text": "Tue, 6 Oct, 12:00 am, Final score, INA 149, AUA 274\nCam Bancroft scores Sheffield Shield ton in tense battled with Nathan Lyon\nIn short:\nCameron Bancroft scored 100 and had a tense exchange with Nathan Lyon on day two of the Sheffield Shield clash between Western Australian and New South Wales.\nDiscarded Test spinner Lyon returned figures of 3-74.\nMeanwhile, Marnus Labuschagne and Beau Webster both fell cheaply at the MCG and Adelaide Oval, respectively.",
+ "new_text": "Fri, 9 Oct, 12:00 am, Final score, AUW 3/168, BAW 166\nCam Bancroft scores Sheffield Shield ton in tense battled with Nathan Lyon\nIn short:\nCameron Bancroft scored 100 and had a tense exchange with Nathan Lyon on day two of the Sheffield Shield clash between Western Australian and New South Wales.\nDiscarded Test spinner Lyon returned figures of 3-74.\nMeanwhile, Marnus Labuschagne and Beau Webster both fell cheaply at the MCG and Adelaide Oval, respectively.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "del",
+     "Tue, 6"
+    ],
+    [
+     "ins",
+     "Fri, 9"
+    ],
+    [
+     "eq",
+     "Oct, 12:00 am, Final score,"
+    ],
+    [
+     "del",
+     "INA 149, AUA 274"
+    ],
+    [
+     "ins",
+     "AUW 3/168, BAW 166"
+    ],
+    [
+     "eq",
+     "Cam Bancroft scores Sheffield Shield ton in tense battled with Nathan Lyon"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1579,
+  "numbers_changed": [
+   "149",
+   "166",
+   "168",
+   "274",
+   "3",
+   "6",
+   "9"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9924,
+ "adjudicated_by": "rules"
+}
