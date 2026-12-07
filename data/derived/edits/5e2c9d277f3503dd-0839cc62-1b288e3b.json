@@ -1,0 +1,76 @@
+{
+ "id": "5e2c9d277f3503dd-0839cc62-1b288e3b",
+ "url": "https://www.france24.com/en/marine-le-pen-calls-for-ai-labelling-rules-which-the-eu-already-has",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-07T18:55:37Z",
+ "date": "2026-12-07",
+ "old_title": "Marine Le Pen calls for AI labelling rules, which the EU already has",
+ "new_title": "Marine Le Pen calls for AI labelling rules, which the EU already has",
+ "old_text": "Marine Le Pen calls for AI labelling rules, which the EU already has\nIssued on:\nFive candidates for France's 2027 presidential election faced off over artificial intelligence at a major tech summit in Paris on Friday. Front-runner Marine Le Pen, whom voters see as the candidate best placed to handle AI according to a September Ifop poll, told France 24 that AI-generated images should be labelled, a rule already in force under the EU's AI Act - a law which her party has proposed scaling back.\nTech 24's Peter O'Brien reports from the Adopt AI summit at the Grand Palais.",
+ "new_text": "Marine Le Pen calls for AI labelling rules, which the EU already has\nIssued on:\nFive candidates for France's 2027 presidential election faced off over artificial intelligence at a major tech summit in Paris on Friday. Frontrunner Marine Le Pen, whom voters see as the candidate best placed to handle AI according to a September Ifop poll, told FRANCE 24 that AI-generated images should be labelled, a rule already in force under the EU's AI Act - a law that her party has proposed scaling back. Tech 24's Peter O'Brien reports from the Adopt AI summit at the Grand Palais.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "over artificial intelligence at a major tech summit in Paris on Friday."
+    ],
+    [
+     "del",
+     "Front-runner"
+    ],
+    [
+     "ins",
+     "Frontrunner"
+    ],
+    [
+     "eq",
+     "Marine Le Pen, whom voters see as the candidate best placed to handle AI according to a September Ifop poll, told"
+    ],
+    [
+     "del",
+     "France"
+    ],
+    [
+     "ins",
+     "FRANCE"
+    ],
+    [
+     "eq",
+     "24 that AI-generated images should be labelled, a rule already in force under the EU's AI Act - a law"
+    ],
+    [
+     "del",
+     "which"
+    ],
+    [
+     "ins",
+     "that"
+    ],
+    [
+     "eq",
+     "her party has proposed scaling back. Tech 24's Peter O'Brien reports from the Adopt AI summit at the Grand Palais."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.06,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9986,
+ "adjudicated_by": "rules"
+}
