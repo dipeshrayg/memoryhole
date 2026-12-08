@@ -1,0 +1,52 @@
+{
+ "id": "12f3466b9981b9b1-78e07756-3f378ded",
+ "url": "https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-08T18:10:53Z",
+ "date": "2026-12-08",
+ "old_title": "Manchester United not planning to alter pre-match travel plans after fans' blockade",
+ "new_title": "Manchester United not planning to alter pre-match travel plans after fans' blockade",
+ "old_text": "Manchester United will not alter travel plans despite their win against Coventry on Saturday being delayed by 95 minutes because of a fans' protest. United play RB Leipzig at Old Trafford in the Champions League on Tuesday and Mauricio Pochettino, their head coach, said preparations will be as normal.\nRetroReds1878, a United fans collective involved in organising the blockade on Saturday, has stated there will be further protests.\nUnited were unable to kick off at 3pm on Saturday after more than 100 supporters prevented the team coach from leaving the club's Carrington training centre, a 20-minute drive from Old Trafford. A third attempt to complete the trip was successful and though Pochettino was adamant preparations have not been altered, he did leave open the possibility they might be.\n\"No, we are going to follow our plan,\" Pochettino said. \"Hope that all goes well, and then we can arrive on time to play. We are in communication with our security people, and at the moment we are not going to change. Nothing.\"\nLeny Yoro was forced off after four minutes of the 3-1 victory against Coventry. A muscle injury to his right leg will keep the defender out for a number of weeks. It was the first such problem sustained by the 21‐year‐old centre-back, who told Pochettino he believes truncated warm-up time was the cause. The teams kicked off at 4.35pm, the United delegation having arrived just 55 minutes previously.\n\"So disappointed with the Premier League with the way they push us to play with not enough time for the way we need to prepare,\" Pochettino said. \"It is very sad because now we are losing a player. What was the rush, to wait another 15 minutes more? I have spoken to Leny, he is very down. I asked if he believed it was because of lack of time and he said: 'Yes.'\"\nPochettino was asked if the Premier League needs a rule to allow greater time for a warm-up in future in unforeseen circumstances such as on Saturday. \"Why didn't they ask us, Coventry and medical staff, medical stuff? They need to make the decision, need to be involved. For the future, the doctor needs to be, the medical staff need to be involved.\"\nMarcus Rashford has returned to training following a hip and groin problem. \"We are so happy to see him now on the field today [Monday] and he was involved in different drills with the team,\" Pochettino said. \"He's a great player, an important player.\"\nOn seven points, United are in 19th place in the league phase of the Champions League group phase after five matches, occupying an unseeded knockout berth with three games remaining.",
+ "new_text": "Manchester United will not alter travel plans despite their win against Coventry on Saturday being delayed by 95 minutes because of a fan protest. United play RB Leipzig at Old Trafford in the Champions League on Tuesday and Mauricio Pochettino, their head coach, said preparations will be as normal.\nRetroReds1878, a United fans collective involved in organising the blockade on Saturday, has stated there will be further protests.\nUnited were unable to kick off at 3pm on Saturday after more than 100 supporters prevented the team coach from leaving the club's Carrington training centre, a 20-minute drive from Old Trafford. A third attempt to complete the trip was successful and though Pochettino was adamant preparations have not been altered, he did leave open the possibility they might be.\n\"No, we are going to follow our plan,\" Pochettino said. \"Hope that all goes well, and then we can arrive on time to play. We are in communication with our security people, and at the moment we are not going to change. Nothing.\"\nLeny Yoro was forced off after four minutes of the 3-1 victory against Coventry. A muscle injury to his right leg will keep the defender out for a number of weeks. It was the first such problem sustained by the 21‐year‐old centre-back, who told Pochettino he believes truncated warm-up time was the cause. The teams kicked off at 4.35pm, the United delegation having arrived just 55 minutes previously.\n\"So disappointed with the Premier League with the way they push us to play with not enough time for the way we need to prepare,\" Pochettino said. \"It is very sad because now we are losing a player. What was the rush, to wait another 15 minutes more? I have spoken to Leny, he is very down. I asked if he believed it was because of lack of time and he said: 'Yes.'\"\nPochettino was asked if the Premier League needs a rule to allow greater time for a warm-up in future in unforeseen circumstances such as on Saturday. \"Why didn't they ask us, Coventry and medical staff, medical stuff? They need to make the decision, need to be involved. For the future, the doctor needs to be, the medical staff need to be involved.\"\nMarcus Rashford has returned to training following a hip and groin problem. \"We are so happy to see him now on the field today [Monday] and he was involved in different drills with the team,\" Pochettino said. \"He's a great player, an important player.\"\nOn seven points, United are in 19th place in the league phase of the Champions League group phase after five matches, occupying an unseeded knockout berth with three games remaining.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "against Coventry on Saturday being delayed by 95 minutes because of a"
+    ],
+    [
+     "del",
+     "fans'"
+    ],
+    [
+     "ins",
+     "fan"
+    ],
+    [
+     "eq",
+     "protest. United play RB Leipzig at Old Trafford in the Champions League"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0045,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9978,
+ "adjudicated_by": "rules"
+}

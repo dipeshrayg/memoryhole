@@ -1,0 +1,98 @@
+{
+ "id": "2a93ebf27dcbec0f-eaa40567-dac4e6f1",
+ "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
+ "domain": "www.dw.com",
+ "source": "Deutsche Welle",
+ "country": "Germany",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-08T17:59:07Z",
+ "date": "2026-12-08",
+ "old_title": "China condemns killing of immigrant chef Liang Jie Cai in NYC",
+ "new_title": "China condemns killing of immigrant chef Liang Jie Cai in NYC",
+ "old_text": "China on Monday condemned the killing of immigrant chef Liang Jie Cai in New York City.\nLiang, also known as Jacky, was allegedly assaulted by three youths in the subway in Brooklyn on November 25 while coming home from a long restaurant shift.\nVideo of the attack, showing Liang being stomped on his head, widely circulated on social media.\nLiang, who suffered severe head trauma as a result of the attack, died of his injuries in the hospital on Friday.\nThe 42-year-old Chinese citizen, who came to the US in 2022, was from Guangdong province. He is survived by his wife and son.\nWhat did China say about the killing of Liang Jie Cai?\n\"We express our deep condolences over the victim's death and our sympathy to his family,\" Chinese Ministry of Foreign Affairs spokesperson Mao Ning said.\n\"We hope the case will be handled fairly in accordance with the law and that the perpetrator will be severely punished.\"\n\"The Chinese government attaches great importance to protecting the safety and lawful rights and interests of Chinese citizens overseas,\" Mao Ning said. \"We hope the US side will take the problems in this case seriously, adopt effective measures to prevent discriminatory violence, and provide a safe and friendly environment for Chinese citizens living in the United States.\"\nThe minors allegedly involved in Liang's killing were 17, 15 and 12 when the attack happened. They have all been charged.\nNew Yorkers rally for end to anti-Asian violence\nLiang's killing has triggered outrage in New York, with the Asian-American community particularly incensed by the attack. Community leaders and local politicians on Saturday held a rally calling for justice for Liang.\nNew York City Mayor Zohran Mamdani has also condemned the assault and has spoken with US President Donald Trump about Liang's case. Mamdani asked Trump to grant visas to Liang's family and son, with the president granting that request.\nTrump, meanwhile, has offered to send in the National Guard to New York City to deal with crime. Mamdani has not yet commented on that offer.",
+ "new_text": "China on Monday condemned the killing of immigrant chef Liang Jie Cai in New York City.\nLiang, also known as Jacky, was allegedly assaulted by three youths in the subway in Brooklyn on November 25 while coming home from a long restaurant shift.\nVideo of the incident widely circulated on social media.\nLiang, who suffered severe head trauma, died of his injuries in the hospital on Friday.\nThe 42-year-old Chinese citizen, who came to the US in 2022, was from Guangdong province. He is survived by his wife and son.\nWhat do we know about the suspects?\nThe minors allegedly involved in Liang's killing were 17, 15 and 12 when the attack happened.\nThe 17-year-old has been indicted on murder charges, Brooklyn District Attorney Eric Gonzalez said Monday, according to the Associated Press.\nThe other two suspects have also been charged. The youngest, who has since turned 13, was initially charged with attempted murder and assault, but he has had his charges upgraded to murder, according to US media reports on Monday.\nThe 15-year-old has been charged with gang assault and assault.\nWhat did China say about the killing of Liang Jie Cai?\n\"We express our deep condolences over the victim's death and our sympathy to his family,\" Chinese Ministry of Foreign Affairs spokesperson Mao Ning said.\n\"We hope the case will be handled fairly in accordance with the law and that the perpetrator will be severely punished.\"\n\"The Chinese government attaches great importance to protecting the safety and lawful rights and interests of Chinese citizens overseas,\" Mao Ning said. \"We hope the US side will take the problems in this case seriously, adopt effective measures to prevent discriminatory violence, and provide a safe and friendly environment for Chinese citizens living in the United States.\"\nNew Yorkers rally for end to anti-Asian violence\nLiang's killing has triggered outrage in New York, with the Asian-American community particularly incensed by the attack. Community leaders and local politicians on Saturday held a rally calling for justice for Liang.\nNew York City Mayor Zohran Mamdani has also condemned the assault and has spoken with US President Donald Trump about Liang's case. Mamdani asked Trump to grant visas to Liang's family and son, with the president granting that request.\nTrump, meanwhile, has offered to send in the National Guard to New York City to deal with crime. Mamdani has not yet commented on that offer.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "25 while coming home from a long restaurant shift. Video of the"
+    ],
+    [
+     "del",
+     "attack, showing Liang being stomped on his head,"
+    ],
+    [
+     "ins",
+     "incident"
+    ],
+    [
+     "eq",
+     "widely circulated on social media. Liang, who suffered severe head"
+    ],
+    [
+     "del",
+     "trauma as a result of the attack,"
+    ],
+    [
+     "ins",
+     "trauma,"
+    ],
+    [
+     "eq",
+     "died of his injuries in the hospital on Friday. The 42-year-old Chinese"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "was from Guangdong province. He is survived by his wife and son."
+    ],
+    [
+     "ins",
+     "What do we know about the suspects? The minors allegedly involved in Liang's killing were 17, 15 and 12 when the attack happened. The 17-year-old has been indicted on murder charges, Brooklyn District Attorney Eric Gonzalez said Monday, according to the Associated Press. The other two suspects have also been charged. The youngest, who has since turned 13, was initially charged with attempted murder and assault, but he has had his charges upgraded to murder, according to US media reports on Monday. The 15-year-old has been charged with gang assault and assault."
+    ],
+    [
+     "eq",
+     "What did China say about the killing of Liang Jie Cai? \"We"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "safe and friendly environment for Chinese citizens living in the United States.\""
+    ],
+    [
+     "del",
+     "The minors allegedly involved in Liang's killing were 17, 15 and 12 when the attack happened. They have all been charged."
+    ],
+    [
+     "eq",
+     "New Yorkers rally for end to anti-Asian violence Liang's killing has triggered"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.3801,
+  "numbers_changed": [
+   "13"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 1.013,
+ "similarity": 0.8762,
+ "adjudicated_by": "rules"
+}

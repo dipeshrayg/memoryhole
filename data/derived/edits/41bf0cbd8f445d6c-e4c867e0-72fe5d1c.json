@@ -1,0 +1,72 @@
+{
+ "id": "41bf0cbd8f445d6c-e4c867e0-72fe5d1c",
+ "url": "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-08T18:09:40Z",
+ "date": "2026-12-08",
+ "old_title": "David Gray: Kilmarnock appoint former Hibs head coach as new manager",
+ "new_title": "David Gray: Kilmarnock appoint former Hibs head coach as new manager",
+ "old_text": "- Published\nKilmarnock have appointed David Gray as their new manager, three months on from his sacking as Hibernian head coach.\nThe 38-year-old replaces Neil McCann, who was relieved of his duties at Rugby Park after a defeat to Gray's former side last Wednesday.\nGray, who also captained Hibs as a player, led the Leith side to a third-placed finish in his first season in charge before guiding the team to fifth last term.\nHowever, the Easter Road icon was sacked in September just six games into the current Scottish Premiership campaign with the club ninth in the table on six points.\nThe former right-back joins a Kilmarnock side bottom of Scotland's top flight, but a precious victory at Motherwell on Saturday under interim boss Kris Doolan moved them to within two points of the four teams above them, including Hibs before the latter's Monday league meeting with Rangers (20:00 GMT).\nKilmarnock host Dundee on Saturday (15:00).\nThe Ayrshire club's majority shareholder Billy Bowie said Gray impressed the board \"with his knowledge and ambition\".\n\"The importance of this appointment was not lost on myself or my fellow directors,\" Bowie added.\n\"We understand frustrations from our supporters given the current circumstances, but we hope everyone will continue to stick with us as we navigate what is clearly an ultra-competitive top flight this season.\n\"We have acted decisively to allow David to get to work as soon as possible, with four more important fixtures coming up ahead of the January transfer window opening.\"",
+ "new_text": "- Published\nKilmarnock have appointed David Gray as their new manager, three months on from his sacking as Hibernian head coach.\nThe 38-year-old replaces Neil McCann, who was relieved of his duties at Rugby Park after a defeat to Gray's former side last Wednesday. Liam Craig will once again assist Gray.\nThe former defender, who also captained Hibs as a player, led the Leith side to a third-placed finish in his first season in charge before guiding the team to fifth last term.\nHowever, the Easter Road icon was sacked in September just six games into the current Scottish Premiership campaign with the club ninth in the table on six points.\nGray joins a Kilmarnock side bottom of Scotland's top flight, but a precious victory at Motherwell on Saturday under interim boss Kris Doolan moved them to within two points of the four teams above them, including Hibs before the latter's Monday league meeting with Rangers (20:00 GMT).\nKilmarnock host Dundee on Saturday (15:00).\nThe Ayrshire club's majority shareholder Billy Bowie said Gray impressed the board \"with his knowledge and ambition\".\n\"The importance of this appointment was not lost on myself or my fellow directors,\" Bowie added.\n\"We understand frustrations from our supporters given the current circumstances, but we hope everyone will continue to stick with us as we navigate what is clearly an ultra-competitive top flight this season.\n\"We have acted decisively to allow David to get to work as soon as possible, with four more important fixtures coming up ahead of the January transfer window opening.\"",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "at Rugby Park after a defeat to Gray's former side last Wednesday."
+    ],
+    [
+     "del",
+     "Gray,"
+    ],
+    [
+     "ins",
+     "Liam Craig will once again assist Gray. The former defender,"
+    ],
+    [
+     "eq",
+     "who also captained Hibs as a player, led the Leith side to"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Premiership campaign with the club ninth in the table on six points."
+    ],
+    [
+     "del",
+     "The former right-back"
+    ],
+    [
+     "ins",
+     "Gray"
+    ],
+    [
+     "eq",
+     "joins a Kilmarnock side bottom of Scotland's top flight, but a precious"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0598,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9921,
+ "adjudicated_by": "rules"
+}
