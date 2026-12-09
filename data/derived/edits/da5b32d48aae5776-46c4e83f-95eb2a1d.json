@@ -1,0 +1,52 @@
+{
+ "id": "da5b32d48aae5776-46c4e83f-95eb2a1d",
+ "url": "https://variety.com/2026/film/awards/producers-guild-award-documentary-nominees-1236968927/",
+ "domain": "variety.com",
+ "source": "Variety",
+ "country": "United States",
+ "category": "culture",
+ "lang": "en",
+ "detected_at": "2026-12-09T20:36:28Z",
+ "date": "2026-12-09",
+ "old_title": "'You Can See Everything' and 'Musk' Among Producers Guild Awards Documentary Nominees",
+ "new_title": "'You Can See Everything' and 'Musk' Among Producers Guild Awards Documentary Nominees",
+ "old_text": "The Producers Guild of America announced on Tuesday the 2027 Documentary Motion Picture nominees for the 38th annual Producers Guild Awards. The awards honor achievement in documentary filmmaking and significant accomplishments in the application of emerging technology. Winners will be revealed at the awards ceremony on Feb. 27 at the Fairmont Century Plaza in Los Angeles, where Casey Bloys will receive the Milestone Award.\nThe guild recognized seven nominees in the Outstanding Producer of Documentary Motion Picture category, including Focus Features' \"The AI Doc: Or How I Became an Apocaloptimist\"; Watermelon Pictures' \"American Doctor\"; 1-2 Special's \"Closure\"; National Geographic's \"Everest: The Other Side\"; Bleecker Street's \"Musk\"; Mubi's \"Nuisance Bear\" and A24's \"You Can See Everything.\"\nThe PGA will also recognize one film with the Innovation Award, which honors distinctiveness, inventiveness and impact in expanding the conventions of program format, content, audience interaction, production technique and delivery.\nThe nominees include \"Friday Night Baseball Live in Apple Immersive on Apple TV\" (Apple); \"Less Than 5gr of Saffron\" (Ten2Ten Films / Atlas V / INK Stories); \"The Old Stories: Moses\" (Innovative Dreams / Amazon MGM Studios / Wonder Project) and \"Theodore Roosevelt Presidential Library: Immersive Visitor Experience\" (Future of Storytelling/Local Projects).\nWinners will be selected by a jury co-led by Joanna Popper, Angela Russo-Otstot and Justin Wilkes.\nPGA members will be able to engage with finalists and interact with producers at the PGA Innovation Award Finalists Showcase, which will be hosted by AGBO on its downtown Los Angeles campus on Jan. 30. Each of the finalists will also be featured in Produced By magazine, and their producers will participate in \"A Conversation with the Finalists for the 2027 PGA Innovation Award,\" a virtual panel in January.",
+ "new_text": "The Producers Guild of America announced on Tuesday the 2027 Documentary Motion Picture nominees for the 38th annual Producers Guild Awards. The awards honor achievement in documentary filmmaking and significant accomplishments in the application of emerging technology. Winners will be revealed at the awards ceremony on Feb. 27 at the Fairmont Century Plaza in Los Angeles, where Casey Bloys will receive the Milestone Award.\nThe guild recognized seven nominees in the Outstanding Producer of Documentary Motion Picture category, including Focus Features' \"The AI Doc: Or How I Became an Apocaloptimist\"; Watermelon Pictures' \"American Doctor\"; 1-2 Special's \"Closure\"; National Geographic's \"Everest: The Other Side\"; Bleecker Street's \"Musk\" produced by Anonymous Content; Mubi's \"Nuisance Bear\" and A24's \"You Can See Everything.\"\nThe PGA will also recognize one film with the Innovation Award, which honors distinctiveness, inventiveness and impact in expanding the conventions of program format, content, audience interaction, production technique and delivery.\nThe nominees include \"Friday Night Baseball Live in Apple Immersive on Apple TV\" (Apple); \"Less Than 5gr of Saffron\" (Ten2Ten Films / Atlas V / INK Stories); \"The Old Stories: Moses\" (Innovative Dreams / Amazon MGM Studios / Wonder Project) and \"Theodore Roosevelt Presidential Library: Immersive Visitor Experience\" (Future of Storytelling/Local Projects).\nWinners will be selected by a jury co-led by Joanna Popper, Angela Russo-Otstot and Justin Wilkes.\nPGA members will be able to engage with finalists and interact with producers at the PGA Innovation Award Finalists Showcase, which will be hosted by AGBO on its downtown Los Angeles campus on Jan. 30. Each of the finalists will also be featured in Produced By magazine, and their producers will participate in \"A Conversation with the Finalists for the 2027 PGA Innovation Award,\" a virtual panel in January.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Doctor\"; 1-2 Special's \"Closure\"; National Geographic's \"Everest: The Other Side\"; Bleecker Street's"
+    ],
+    [
+     "del",
+     "\"Musk\";"
+    ],
+    [
+     "ins",
+     "\"Musk\" produced by Anonymous Content;"
+    ],
+    [
+     "eq",
+     "Mubi's \"Nuisance Bear\" and A24's \"You Can See Everything.\" The PGA will"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0212,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9913,
+ "adjudicated_by": "rules"
+}
