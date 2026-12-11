@@ -1,0 +1,92 @@
+{
+ "id": "60bb70f3615e23e2-2d74c547-8ed18709",
+ "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Business",
+ "country": "United Kingdom",
+ "category": "finance",
+ "lang": "en",
+ "detected_at": "2026-12-11T23:15:03Z",
+ "date": "2026-12-11",
+ "old_title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+ "new_title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+ "old_text": "- Published\nMegaspeed has denied it has any ties to a man accused of smuggling billions of dollars worth of Nvidia chips into China.\nThe Singaporean technology firm is at the centre of the ongoing scandal surrounding Nvidia and its chief executive Jensen Huang - who had an affair with its former executive, a suspected Chinese intelligence asset.\nUS federal attorneys on Monday charged a Chinese national, Shuwei \"Sam\" Shao, with diverting Nvidia chips on behalf of Megaspeed for the benefit of its customers in China.\nTan Yong Pong, Megaspeed's chairman and chief executive, rejected the claims, saying the firm had \"never authorised Shao to act on its behalf in any capacity\".\nPong went on to state: \"Any activities conducted by Shao under the name of Megaspeed are entirely unrelated to the company.\"\nMegaspeed was a little known firm based in Singapore until October, when allegations about Alice Huang working for China and her personal involvement with Jensen Huang became public.\nJensen Huang has already sat through days of private and public testimony over his extramarital affair with Alice Huang, saying he knew little about her or Megaspeed.\nHowever, Huang said last week he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.\n\"We know our customers, and we don't sell to customers who divert, or would divert,\" he said.\nUS attorneys made clear they disagreed with that assessment, referring to Megaspeed as a company \"that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China\".\nAs for Megaspeed, it had earlier distanced itself from Alice Huang, saying last month that she left the firm in 2025.\nPong suggested on Tuesday that Megaspeed may pursue its own legal action against Shao, noting the company could \"seek remedies against Shao for any losses or damages caused to the Company as a result of his unauthorised or unlawful use of the Company's name\".\n\"The company is undertaking an internal investigation and is committed to fully cooperating with the US government,\" Pong added.\nIn an unsealed indictment of Shao, US attorneys for the Department of Justice in New York said he had worked since at least 2024 to purchase 1,000 or more computer servers containing Nvidia chips.\nHe did so with the help of two other men, Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang. Liaw co-founded and was a top executive of Super Micro Computer Inc., a company based in Silicon Valley that manufactures computer servers. Chang was a sales manager in Taiwan for the company.\nThe value of the purchases Shao allegedly facilitated was at least $2.5 billion, US attorneys said.\nThe Nvidia chips within the servers were barred under US export laws from being sold to any entity within China.\nHowever, Shao, Liaw and Chang allegedly conspired to make it appear as though the computer servers that had been purchased were to be used in the US.\nThey set up \"dummy\" servers that could pass inspections by representatives of Supermicro, which had previously refused to sell directly to Megaspeed due to compliance issues.\n\"In fact the actual servers had already been unlawfully shipped to China,\" the US attorneys said on Tuesday.\nThe US attorneys also claimed that Liaw, the Supermicro executive, admitted in private messages that Megaspeed was the \"downstream buyer\" of the transactions taking place through Shao.",
+ "new_text": "- Published\nMegaspeed has denied it has any ties to a man accused of smuggling billions of dollars worth of Nvidia chips into China.\nThe Singaporean technology firm is at the centre of the ongoing scandal surrounding Nvidia and its chief executive Jensen Huang - who had an affair with its former executive, a suspected Chinese intelligence asset.\nUS federal attorneys on Monday charged a Chinese national, Shuwei \"Sam\" Shao, with diverting Nvidia chips on behalf of Megaspeed for the benefit of its customers in China.\nTan Yong Pong, Megaspeed's chairman and chief executive, rejected the claims, saying the firm had \"never authorised Shao to act on its behalf in any capacity\".\nTan went on to state: \"Any activities conducted by Shao under the name of Megaspeed are entirely unrelated to the company.\"\nMegaspeed was a little known firm based in Singapore until October, when allegations about Alice Huang working for China and her personal involvement with Jensen Huang became public.\nJensen Huang has already sat through days of private and public testimony over his extramarital affair with Alice Huang, saying he knew little about her or Megaspeed.\nHowever, Huang said last week he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.\n\"We know our customers, and we don't sell to customers who divert, or would divert,\" he said.\nUS attorneys made clear they disagreed with that assessment, referring to Megaspeed as a company \"that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China\".\nAs for Megaspeed, it had earlier distanced itself from Alice Huang, saying last month that she left the firm in 2025.\nTan suggested on Tuesday that Megaspeed may pursue its own legal action against Shao, noting the company could \"seek remedies against Shao for any losses or damages caused to the Company as a result of his unauthorised or unlawful use of the Company's name\".\n\"The company is undertaking an internal investigation and is committed to fully cooperating with the US government,\" Tan added.\nIn an unsealed indictment of Shao, US attorneys for the Department of Justice in New York said he had worked since at least 2024 to purchase 1,000 or more computer servers containing Nvidia chips.\nHe did so with the help of two other men, Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang. Liaw co-founded and was a top executive of Super Micro Computer Inc., a company based in Silicon Valley that manufactures computer servers. Chang was a sales manager in Taiwan for the company.\nThe value of the purchases Shao allegedly facilitated was at least $2.5 billion, US attorneys said.\nThe Nvidia chips within the servers were barred under US export laws from being sold to any entity within China.\nHowever, Shao, Liaw and Chang allegedly conspired to make it appear as though the computer servers that had been purchased were to be used in the US.\nThey set up \"dummy\" servers that could pass inspections by representatives of Supermicro, which had previously refused to sell directly to Megaspeed due to compliance issues.\n\"In fact the actual servers had already been unlawfully shipped to China,\" the US attorneys said on Tuesday.\nThe US attorneys also claimed that Liaw, the Supermicro executive, admitted in private messages that Megaspeed was the \"downstream buyer\" of the transactions taking place through Shao.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "had \"never authorised Shao to act on its behalf in any capacity\"."
+    ],
+    [
+     "del",
+     "Pong"
+    ],
+    [
+     "ins",
+     "Tan"
+    ],
+    [
+     "eq",
+     "went on to state: \"Any activities conducted by Shao under the name"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Alice Huang, saying last month that she left the firm in 2025."
+    ],
+    [
+     "del",
+     "Pong"
+    ],
+    [
+     "ins",
+     "Tan"
+    ],
+    [
+     "eq",
+     "suggested on Tuesday that Megaspeed may pursue its own legal action against"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "internal investigation and is committed to fully cooperating with the US government,\""
+    ],
+    [
+     "del",
+     "Pong"
+    ],
+    [
+     "ins",
+     "Tan"
+    ],
+    [
+     "eq",
+     "added. In an unsealed indictment of Shao, US attorneys for the Department"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0108,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.5,
+ "similarity": 0.9961,
+ "adjudicated_by": "rules"
+}

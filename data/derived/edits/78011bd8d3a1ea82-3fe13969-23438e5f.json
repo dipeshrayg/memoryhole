@@ -1,0 +1,64 @@
+{
+ "id": "78011bd8d3a1ea82-3fe13969-23438e5f",
+ "url": "https://www.bbc.co.uk/news/videos/c98r78z3dx3po?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-11T23:05:56Z",
+ "date": "2026-12-11",
+ "old_title": "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'",
+ "new_title": "Robert Pattinson tells BBC getting Bond 'doesn't feel real yet'",
+ "old_text": "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'\nRobert Pattinson told the BBC that being cast as the new James Bond \"doesn't feel real yet\", as he has been shooting an upcoming Batman film since his casting was announced in November.\n\"It's so beyond my imagination to be going from Batman to that, and doing it with Denis [Villeneuve] who's, like, the most incredible director,\" Pattinson told BBC's Noor Nanji.\nPattinson was attending the London premiere of Villeneuve's new film, Dune: Part Three, in London on Wednesday evening. The British actor plays Scytale in the science fiction franchise.",
+ "new_text": "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'\nRobert Pattinson has told the BBC that being cast as the new James Bond \"doesn't feel real yet\", as he has been shooting an upcoming Batman film since his casting was announced in November.\n\"It's so beyond my imagination to be going from Batman to that, and doing it with Denis [Villeneuve] who's, like, the most incredible director,\" Pattinson told BBC's culture correspondent Noor Nanji.\nPattinson was attending the London premiere of Villeneuve's new film, Dune: Part Three, in London on Wednesday evening. The British actor plays Scytale in the science fiction franchise.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "'I've been shooting Batman, so it doesn't feel real yet' Robert Pattinson"
+    ],
+    [
+     "ins",
+     "has"
+    ],
+    [
+     "eq",
+     "told the BBC that being cast as the new James Bond \"doesn't"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "with Denis [Villeneuve] who's, like, the most incredible director,\" Pattinson told BBC's"
+    ],
+    [
+     "ins",
+     "culture correspondent"
+    ],
+    [
+     "eq",
+     "Noor Nanji. Pattinson was attending the London premiere of Villeneuve's new film,"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0288,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9915,
+ "adjudicated_by": "rules"
+}

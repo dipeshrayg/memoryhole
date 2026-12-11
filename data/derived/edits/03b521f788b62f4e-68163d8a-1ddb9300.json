@@ -1,0 +1,64 @@
+{
+ "id": "03b521f788b62f4e-68163d8a-1ddb9300",
+ "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+ "domain": "news.un.org",
+ "source": "UN News",
+ "country": "International",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-11T23:11:22Z",
+ "date": "2026-12-11",
+ "old_title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+ "new_title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+ "old_text": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence\nWarring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN Human Rights Commission said on Monday.\nThe UN Independent Commission of Inquiry on the Human Rights Situation in the two DRC provinces voiced alarm over the recent escalation of hostilities in South Kivu.\nClashes between Congolese forces and the M23 armed group, now associated with the newly announced Front for the Reformation of the Nation (FRN) alliance, have forced thousands of people to flee their homes and further heightened insecurity for populations already severely affected by the conflict.\nThe commission also expressed deep concern over the upsurge of violence involving armed groups in North Kivu, particularly in Rutshuru territory, including allegations of deliberate attacks against civilians.\nMembers urged all parties to comply fully with their obligations under international law and to take immediate measures to protect civilians, end attacks, prevent sexual violence, end child recruitment and ensure safe humanitarian access to people in need.\nUphold obligations, honour commitments\n\"All parties to the conflict must uphold their obligations under international law. Protecting civilians and preventing further human rights violations and abuses cannot wait,\" said Arnauld Akodjenou, chair of the commission.\nIts warning comes a year after the DRC and Rwanda signed the Washington Accords for Peace and Prosperity.\nThe renewed violence underscores the urgent need for the parties to honour their commitments and for the international community to step up efforts to achieve lasting peace, the commission said, stressing that respect for human rights, accountability for violations and victims' rights to justice and reparations must be central to all diplomatic efforts.\nMoreover, underlying drivers of the conflict, including economic factors and the exploitation of natural resources, must also be addressed.\nInvestigations continue\nMeanwhile, the commission continues to investigate alleged violations of international human rights and humanitarian laws. It has gathered substantial information concerning allegations of serious violations and abuses by parties to the conflict, including alarming accounts of killings, sexual violence, abductions, forced recruitment and reprisals against civilians.\nThe commission will present its report to the UN Human Rights Council in March.\nIt is speaking out now \"because the violence must stop\", said Mr. Akodjenou, emphasising that \"the people of the DRC have suffered enough.\"\nThe Independent Commission of Inquiry on the Human Rights Situation in the South and North Kivu Provinces of the Democratic Republic of the Congo was established by the UN Human Rights Council in February 2025.\nIt is comprised of three members who are not UN staff and do not receive payment for their work.",
+ "new_text": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence\nWarring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council said on Monday.\nThe UN Independent Commission of Inquiry on the Human Rights Situation in the two DRC provinces voiced alarm over the recent escalation of hostilities in South Kivu.\nClashes between Congolese forces and the M23 armed group, now associated with the newly announced Front for the Reformation of the Nation (FRN) alliance, have forced thousands of people to flee their homes and further heightened insecurity for populations already severely affected by the conflict.\nThe commission also expressed deep concern over the upsurge of violence involving armed groups in North Kivu, particularly in Rutshuru territory, including allegations of deliberate attacks against civilians.\nMembers urged all parties to comply fully with their obligations under international law and to take immediate measures to protect civilians, end attacks, prevent sexual violence, end child recruitment and ensure safe humanitarian access to people in need.\nUphold obligations, honour commitments\n\"All parties to the conflict must uphold their obligations under international law. Protecting civilians and preventing further human rights violations and abuses cannot wait,\" said Arnauld Akodjenou, chair of the commission.\nIts warning comes a year after the DRC and Rwanda signed the Washington Accords for Peace and Prosperity.\nThe renewed violence underscores the urgent need for the parties to honour their commitments and for the international community to step up efforts to achieve lasting peace, the commission said, stressing that respect for human rights, accountability for violations and victims' rights to justice and reparations must be central to all diplomatic efforts.\nMoreover, underlying drivers of the conflict, including economic factors and the exploitation of natural resources, must also be addressed.\nInvestigations continue\nMeanwhile, the commission continues to investigate alleged violations of international human rights and humanitarian laws. It has gathered substantial information concerning allegations of serious violations and abuses by parties to the conflict, including alarming accounts of killings, sexual violence, abductions, forced recruitment and reprisals against civilians.\nThe commission will present its report to the UN Human Rights Council in March.\nIt is speaking out now \"because the violence must stop\", said Mr. Akodjenou, emphasising that \"the people of the DRC have suffered enough.\"\nThe Independent Commission of Inquiry on the Human Rights Situation in the South and North Kivu Provinces of the Democratic Republic of the Congo was established by the UN Human Rights Council in February 2025.\nIt is comprised of three members who are not UN staff and do not receive payment for their work.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "to protect civilians amid renewed fighting in North and South Kivu, investigators"
+    ],
+    [
+     "del",
+     "appointed"
+    ],
+    [
+     "ins",
+     "mandated"
+    ],
+    [
+     "eq",
+     "by the UN Human Rights"
+    ],
+    [
+     "del",
+     "Commission"
+    ],
+    [
+     "ins",
+     "Council"
+    ],
+    [
+     "eq",
+     "said on Monday. The UN Independent Commission of Inquiry on the Human"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0088,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9991,
+ "adjudicated_by": "rules"
+}

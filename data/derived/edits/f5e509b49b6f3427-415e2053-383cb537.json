@@ -1,0 +1,232 @@
+{
+ "id": "f5e509b49b6f3427-415e2053-383cb537",
+ "url": "https://www.france24.com/en/tv-shows/the-debate/20261209-chatbots-for-children-human-interactions-in-the-age-of-ai-toys",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-11T23:08:57Z",
+ "date": "2026-12-11",
+ "old_title": "Chatbots for children? Human interactions in the age of AI toys",
+ "new_title": "Chatbots for children? Human interactions in the age of AI toys",
+ "old_text": "Chatbots for children? Human interactions in the age of AI toys\nIssued on:\nAttention Christmas shoppers. There's humanity's screen addiction issues, that choice between Lego or the Lego app. And then there's the next level. Introducing AI toys, which include cuddly chatbots for children, interactive furry friends that tell your tots their secrets are safe with them.\nFive short years after the first commercial rollout of ChatGPT, we'll ask if this ok and why in a child's formative years, some parents are happy to entrust conversations to an interactive device. Its makers guarantee that it only works when the parent's smartphone is nearby and connected. Already, there's calls to pull these items from shelves like the recent five-year moratorium on AI toy sales signed by New York State governor Kathy Hochul.\nBut there's the broader issue: what does this say about the time we devoted to the virtual world versus the real world? It's many adults who prefer interacting with avatars and machines than confronting the unforseen and dealing with their fellow humans. All too human are the masters of those chatbots which feed us flattery and ready-made answers. How are they profiting from us? For all the talk of generative AI going rogue like a Frankenstein monster, is the real issue us consumers and our willful submission to the algorithm?\nProduced by François Picard, Antonia Cimini, Juliette Laffont, Ilayda Habip, Charles Wente.",
+ "new_text": "Chatbots for children? Human interactions in the age of AI toys\nIssued on:\nAttention Christmas shoppers. First came humanity's screen addiction issues: that choice between Lego or the Lego app. Now comes the next level. Introducing AI toys, which include cuddly chatbots for children - interactive furry friends that tell your tots their secrets are safe with them.\nFive short years after the first commercial rollout of ChatGPT, we ask if this ok and why in a child's formative years, some parents are happy to entrust conversations to an interactive device. Its makers guarantee that it only works when the parent's smartphone is nearby and connected. Already, there are calls to pull these items from shelves, like the recent five-year moratorium on AI toy sales signed by New York state governor Kathy Hochul.\nBut there's also a broader issue: what does this say about the time we devote to the virtual world versus the real world? Many adults prefer interacting with avatars and machines than confronting the unforeseen and dealing with their fellow humans. All too human are the masters of those chatbots, which feed us flattery and ready-made answers. How are they profiting from us? For all the talk of generative AI going rogue like a Frankenstein monster, is the real issue us consumers and our wilful submission to the algorithm?\nProduced by François Picard, Antonia Cimini, Juliette Laffont, Ilayda Habip, Charles Wente.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "interactions in the age of AI toys Issued on: Attention Christmas shoppers."
+    ],
+    [
+     "del",
+     "There's"
+    ],
+    [
+     "ins",
+     "First came"
+    ],
+    [
+     "eq",
+     "humanity's screen addiction"
+    ],
+    [
+     "del",
+     "issues,"
+    ],
+    [
+     "ins",
+     "issues:"
+    ],
+    [
+     "eq",
+     "that choice between Lego or the Lego app."
+    ],
+    [
+     "del",
+     "And then there's"
+    ],
+    [
+     "ins",
+     "Now comes"
+    ],
+    [
+     "eq",
+     "the next level. Introducing AI toys, which include cuddly chatbots for"
+    ],
+    [
+     "del",
+     "children,"
+    ],
+    [
+     "ins",
+     "children -"
+    ],
+    [
+     "eq",
+     "interactive furry friends that tell your tots their secrets are safe with them. Five short years after the first commercial rollout of ChatGPT,"
+    ],
+    [
+     "del",
+     "we'll"
+    ],
+    [
+     "ins",
+     "we"
+    ],
+    [
+     "eq",
+     "ask if this ok and why in a child's formative years, some"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "it only works when the parent's smartphone is nearby and connected. Already,"
+    ],
+    [
+     "del",
+     "there's"
+    ],
+    [
+     "ins",
+     "there are"
+    ],
+    [
+     "eq",
+     "calls to pull these items from"
+    ],
+    [
+     "del",
+     "shelves"
+    ],
+    [
+     "ins",
+     "shelves,"
+    ],
+    [
+     "eq",
+     "like the recent five-year moratorium on AI toy sales signed by New York"
+    ],
+    [
+     "del",
+     "State"
+    ],
+    [
+     "ins",
+     "state"
+    ],
+    [
+     "eq",
+     "governor Kathy Hochul. But there's"
+    ],
+    [
+     "del",
+     "the"
+    ],
+    [
+     "ins",
+     "also a"
+    ],
+    [
+     "eq",
+     "broader issue: what does this say about the time we"
+    ],
+    [
+     "del",
+     "devoted"
+    ],
+    [
+     "ins",
+     "devote"
+    ],
+    [
+     "eq",
+     "to the virtual world versus the real world?"
+    ],
+    [
+     "del",
+     "It's many"
+    ],
+    [
+     "ins",
+     "Many"
+    ],
+    [
+     "eq",
+     "adults"
+    ],
+    [
+     "del",
+     "who"
+    ],
+    [
+     "eq",
+     "prefer interacting with avatars and machines than confronting the"
+    ],
+    [
+     "del",
+     "unforseen"
+    ],
+    [
+     "ins",
+     "unforeseen"
+    ],
+    [
+     "eq",
+     "and dealing with their fellow humans. All too human are the masters of those"
+    ],
+    [
+     "del",
+     "chatbots"
+    ],
+    [
+     "ins",
+     "chatbots,"
+    ],
+    [
+     "eq",
+     "which feed us flattery and ready-made answers. How are they profiting from"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "like a Frankenstein monster, is the real issue us consumers and our"
+    ],
+    [
+     "del",
+     "willful"
+    ],
+    [
+     "ins",
+     "wilful"
+    ],
+    [
+     "eq",
+     "submission to the algorithm? Produced by François Picard, Antonia Cimini, Juliette Laffont, Ilayda Habip, Charles Wente."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1588,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9889,
+ "adjudicated_by": "rules"
+}

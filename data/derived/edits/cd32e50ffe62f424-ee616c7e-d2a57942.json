@@ -1,0 +1,52 @@
+{
+ "id": "cd32e50ffe62f424-ee616c7e-d2a57942",
+ "url": "https://variety.com/2026/film/news/daisy-jelley-madison-bailey-neo-noir-thriller-socal-1236969750/",
+ "domain": "variety.com",
+ "source": "Variety",
+ "country": "United States",
+ "category": "culture",
+ "lang": "en",
+ "detected_at": "2026-12-11T23:21:50Z",
+ "date": "2026-12-11",
+ "old_title": "Daisy Jelley Joins Madison Bailey in Neo-Noir Thriller 'SoCal' (EXCLUSIVE)",
+ "new_title": "Daisy Jelley Joins Madison Bailey in Neo-Noir Thriller 'SoCal' (EXCLUSIVE)",
+ "old_text": "Daisy Jelley (\"Icebreaker,\" \"Poser\") has joined the cast of \"SoCal,\" a neo-noir thriller from writer-director Cameron Van Hoy.\n\"Outer Banks\" alum Madison Bailey stars in the film, set in San Diego in the summer of 1999. Bailey plays Ramona, a sharp, resourceful high schooler who deals on the side. \"When the school's star quarterback hires her to find his missing girlfriend, Ashley Walker (Jelley),\" a synopsis of the film explains, \"Ramona tracks her down and falls for her. What follows is a lustful odyssey through picture-perfect SoCal, where Ramona can't tell if their love is real or part of a game that ends in murder.\"\nMitchell Hoog (\"Saved by the Bell,\" \"The Conjuring: The Devil Made Me Do It\") also joins the cast, playing Michael Sleeper, the football player with a dark past who kicks off the series of events.\nVan Hoy (\"Flinch,\" \"The Prince\") wrote and directs \"SoCal.\" The filmmaker is also producing the project alongside Stacy Kemp Ferrari, Matt Luber, Lena Roklin, Stella Bulochnikov, Jolene Rapino, Mike Karz, Bill Bindley and Blaine Kern III. \"SoCal\" is developed by Ardor Pictures, Ferrari Films, Live Nation Studios, Gulfstream Pictures and Luber Roklin Entertainment.\nNews of Jelley's casting comes after she recently landed the lead in Netflix's \"Icebreaker,\" the series adaptation of Hannah Grace's New York Times bestselling novel and BookTok phenomenon. Jelley plays Anastasia \"Stassie\" Allen, a figure skater chasing Olympic gold, opposite Connor Simos, in the series backed by Alex Cooper's Unwell Productions. Jelley also stars in the streamer's upcoming psychological thriller \"Poser.\" She joins Annie Murphy and Sadie Stanley in the eight-episode series from creator and showrunner Lauren Iungerich (\"On My Block\"). Jelley is represented by Olivia Bell Management out of the U.K. and Strand Management out of the U.S.\nHoog is represented by Luber Roklin Entertainment, Buchwald, and Bloch Law.",
+ "new_text": "Daisy Jelley (\"Icebreaker,\" \"Poser\") has joined the cast of \"SoCal,\" a neo-noir thriller from writer-director Cameron Van Hoy.\n\"Outer Banks\" alum Madison Bailey stars in the film, set in San Diego in the summer of 1999. Bailey plays Ramona, a sharp, resourceful high schooler who deals on the side. \"When the school's star quarterback hires her to find his missing girlfriend, Ashley Walker (Jelley),\" a synopsis of the film explains, \"Ramona tracks her down and falls for her. What follows is a lustful odyssey through picture-perfect SoCal, where Ramona can't tell if their love is real or part of a game that ends in murder.\"\nMitchell Hoog (\"Your Friends & Neighbors\") also joins the cast, playing Michael Sleeper, the football player with a dark past who kicks off the series of events.\nVan Hoy (\"Flinch,\" \"The Prince\") wrote and directs \"SoCal.\" The filmmaker is also producing the project alongside Stacy Kemp Ferrari, Matt Luber, Lena Roklin, Stella Bulochnikov, Jolene Rapino, Mike Karz, Bill Bindley and Blaine Kern III. \"SoCal\" is developed by Ardor Pictures, Ferrari Films, Live Nation Studios, Gulfstream Pictures and Luber Roklin Entertainment.\nNews of Jelley's casting comes after she recently landed the lead in Netflix's \"Icebreaker,\" the series adaptation of Hannah Grace's New York Times bestselling novel and BookTok phenomenon. Jelley plays Anastasia \"Stassie\" Allen, a figure skater chasing Olympic gold, opposite Connor Simos, in the series backed by Alex Cooper's Unwell Productions. Jelley also stars in the streamer's upcoming psychological thriller \"Poser.\" She joins Annie Murphy and Sadie Stanley in the eight-episode series from creator and showrunner Lauren Iungerich (\"On My Block\"). Jelley is represented by Olivia Bell Management out of the U.K. and Strand Management out of the U.S.\nHoog is represented by Luber Roklin Entertainment, Buchwald, and Bloch Law.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "real or part of a game that ends in murder.\" Mitchell Hoog"
+    ],
+    [
+     "del",
+     "(\"Saved by the Bell,\" \"The Conjuring: The Devil Made Me Do It\")"
+    ],
+    [
+     "ins",
+     "(\"Your Friends & Neighbors\")"
+    ],
+    [
+     "eq",
+     "also joins the cast, playing Michael Sleeper, the football player with a"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0528,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 1,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.877,
+ "similarity": 0.9071,
+ "adjudicated_by": "rules"
+}
