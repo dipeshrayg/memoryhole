@@ -1,0 +1,68 @@
+{
+ "id": "d3ec3285cc0c9c34-96b8a5b3-5be7c642",
+ "url": "https://www.independent.co.uk/news/world/americas/crime/milwaukee-islamic-center-shooting-updates-b3101410.html",
+ "domain": "www.independent.co.uk",
+ "source": "The Independent",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-12T21:55:13Z",
+ "date": "2026-12-12",
+ "old_title": "Two dead including swastika-clad shooter who livestreamed assault on Wisconsin mosque",
+ "new_title": "Two dead including swastika-clad shooter who livestreamed assault on Wisconsin mosque",
+ "old_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nA targeted attack at an Islamic center in Wisconsin left a heavily armed shooter and an innocent victim dead, and wounded one other person Friday afternoon after the gunman, wearing clothing emblazoned with a swastika, opened fire with an assault-style rifle while livestreaming his onslaught as a prayer service ended.\nThe gunman, a 19-year-old man, was taken out by a heroic security guard or bystander who appeared to return fire from behind a building support post. Another person was wounded in the melee. Milwaukee Police Chief Jeffrey Norman said investigators believe it was \"a targeted attack on the Muslim community.\"\nOfficers responded to reports of an active shooter at about 1:20 pm CT outside the Islamic Dawa Center in Milwaukee, police said during a press conference. The suspect stopped his vehicle, got out and immediately began firing his weapon, wounding one victim and killing a second in the rapid succession of rounds he rattled off as he marched toward the front door from the side of the building.\nThe chief called the person who appeared to take the shooter out with a return-fire headshot \"courageous\" and \"heroic.\" The suspect was taken to a hospital, where he died of his injuries.\nPolice uncovered rifles, magazines and ballistic armor bearing a swastika, the chief said. The investigation remains active, and the FBI is assisting.\nCBS News noted similarities to the 2019 attack on a mosque in Christchurch, New Zealand.\nMilwaukee Mayor Cavalier Johnson called it \"a sad day\" and said the attack was \"not representative of who we are as a city.\" He said the livestream looked like some form of \"sick entertainment.\"\nOthman Atta, the executive director of the Islamic Society of Milwaukee, told 12 News that the witness who neutralized the shooter was an armed security guard. A witness told the outlet that one of the deceased was a \"congregant.\"\nA video circulating online shows black-clad gunman firing away as he walked toward the entrance of mosque as prayer services ended Friday before being taken down by counter fire.\nThe center is a mosque and community organization that offers educational programming, support for formerly incarcerated Muslims and a food pantry, according to its website.\nWisconsin Governor Tony Evers said in a statement that he is closely monitoring the situation.\n\"As we learn more and as the first responders do their important work, we are praying for all those on the scene, their families, and everyone affected by this violence,\" he said.\nPresident Donald Trump has also reportedly been briefed on the shooting.\nAfter the eruption of gunfire, city police urged residents to avoid the area. Witnesses were slowly ushered out of the center, where police, firefighters and officials from the sheriff's office were present, according to 12 News. Aerial footage indicated a large police presence in the area.\n\"We are horrified and heartbroken,\" Council on American-Islamic Relations National Executive Director Nihad Awad said in a statement.\n\"Given the wave of coordinated bomb threats and terroristic emails targeting more than 100 mosques and Islamic schools across dozens of states just this week, and the broader climate of unchecked anti-Muslim hate, today's livestreamed attack on a house of worship was tragically predictable,\" Awad said.",
+ "new_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nA targeted attack at an Islamic center in Wisconsin left a heavily-armed shooter and an innocent victim dead, and wounded one other person Friday afternoon after the gunman, wearing clothing emblazoned with a swastika, opened fire with an assault-style rifle while livestreaming his onslaught as a prayer service ended.\nThe gunman, a 19-year-old man, was taken out by a heroic security guard or bystander who appeared to return fire from behind a building support post. Another person was wounded in the melee. Milwaukee Police Chief Jeffrey Norman said investigators believe it was \"a targeted attack on the Muslim community.\"\nOfficers responded to reports of an active shooter at about 1:20 pm CT outside the Islamic Dawa Center in Milwaukee, police said during a press conference. The suspect stopped his vehicle, got out and immediately began firing his weapon, wounding one victim and killing a second in the rapid succession of rounds he rattled off as he marched toward the front door from the side of the building.\nThe police chief called the person who appeared to take the shooter out with a return-fire headshot \"courageous\" and \"heroic.\" The suspect was taken to a hospital, where he died of his injuries.\nPolice uncovered rifles, magazines and ballistic armor bearing a swastika, the chief said. The investigation remains active, and the FBI is assisting.\nCBS News noted similarities to the 2019 attack on a mosque in Christchurch, New Zealand.\nMilwaukee Mayor Cavalier Johnson called it \"a sad day\" and said the attack was \"not representative of who we are as a city.\" He said the livestream looked like some form of \"sick entertainment.\"\nOthman Atta, the executive director of the Islamic Society of Milwaukee, told 12 News that the witness who neutralized the shooter was an armed security guard. A witness told the outlet that one of the deceased was a \"congregant.\"\nA video circulating online shows black-clad gunman firing away as he walked toward the entrance of mosque as prayer services ended Friday before being taken down by counter fire.\nThe center is a mosque and community organization that offers educational programming, support for formerly incarcerated Muslims and a food pantry, according to its website.\nWisconsin Governor Tony Evers said in a statement that he is closely monitoring the situation.\n\"As we learn more and as the first responders do their important work, we are praying for all those on the scene, their families, and everyone affected by this violence,\" he said.\nPresident Donald Trump has also reportedly been briefed on the shooting.\nAfter the eruption of gunfire, city police urged residents to avoid the area. Witnesses were slowly ushered out of the center, where police, firefighters and officials from the sheriff's office were present, according to 12 News. Aerial footage indicated a large police presence in the area.\n\"We are horrified and heartbroken,\" Council on American-Islamic Relations National Executive Director Nihad Awad said in a statement.\n\"Given the wave of coordinated bomb threats and terroristic emails targeting more than 100 mosques and Islamic schools across dozens of states just this week, and the broader climate of unchecked anti-Muslim hate, today's livestreamed attack on a house of worship was tragically predictable,\" Awad said.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "in A targeted attack at an Islamic center in Wisconsin left a"
+    ],
+    [
+     "del",
+     "heavily armed"
+    ],
+    [
+     "ins",
+     "heavily-armed"
+    ],
+    [
+     "eq",
+     "shooter and an innocent victim dead, and wounded one other person Friday"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "marched toward the front door from the side of the building. The"
+    ],
+    [
+     "ins",
+     "police"
+    ],
+    [
+     "eq",
+     "chief called the person who appeared to take the shooter out with"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0071,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9986,
+ "adjudicated_by": "rules"
+}
