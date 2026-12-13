@@ -1,0 +1,64 @@
+{
+ "id": "65e2a83ebbf35e5a-d966f6d7-a87c0441",
+ "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-13T21:17:10Z",
+ "date": "2026-12-13",
+ "old_title": "Premier League highlights: Fulham 0-2 Brentford",
+ "new_title": "Premier League highlights: Fulham 0-2 Brentford",
+ "old_text": "Brentford move into top four after comfortable win against Fulham\nThere was an error\nJaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.\nMATCH REPORT: Premier League - Fulham 0-2 Brentford\nAvailable to UK users only.",
+ "new_text": "Brentford move into top four with comfortable win at Fulham\nThere was an error\nJaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.\nMATCH REPORT: Premier League - Fulham 0-2 Brentford\nAvailable to UK users only.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Brentford move into top four"
+    ],
+    [
+     "del",
+     "after"
+    ],
+    [
+     "ins",
+     "with"
+    ],
+    [
+     "eq",
+     "comfortable win"
+    ],
+    [
+     "del",
+     "against"
+    ],
+    [
+     "ins",
+     "at"
+    ],
+    [
+     "eq",
+     "Fulham There was an error Jaidon Anthony and Keane Lewis-Potter score early"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0645,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9867,
+ "adjudicated_by": "rules"
+}

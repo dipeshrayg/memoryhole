@@ -1,0 +1,64 @@
+{
+ "id": "ede981871599fcbe-1650cee8-3c87af4b",
+ "url": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-13T21:17:06Z",
+ "date": "2026-12-13",
+ "old_title": "Premier League highlights: Ipswich Town 0-3 Newcastle United",
+ "new_title": "Premier League highlights: Ipswich Town 0-3 Newcastle United",
+ "old_text": "Ipswich drop into relegation zone as Newcastle ease to victory\nThere was an error\nMatias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.\nMATCH REPORT: Premier League - Ipswich Town 0-3 Newcastle United\nAvailable to UK users only.",
+ "new_text": "Ipswich drop into relegation zone as Newcastle cruise to victory\nThere was an error\nMatias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side cruise past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.\nMATCH REPORT: Premier League - Ipswich Town 0-3 Newcastle United\nAvailable to UK users only.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Ipswich drop into relegation zone as Newcastle"
+    ],
+    [
+     "del",
+     "ease"
+    ],
+    [
+     "ins",
+     "cruise"
+    ],
+    [
+     "eq",
+     "to victory There was an error Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side"
+    ],
+    [
+     "del",
+     "ease"
+    ],
+    [
+     "ins",
+     "cruise"
+    ],
+    [
+     "eq",
+     "past Ipswich Town 3-0 at Portman Road - a defeat which sees"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0625,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9704,
+ "adjudicated_by": "rules"
+}

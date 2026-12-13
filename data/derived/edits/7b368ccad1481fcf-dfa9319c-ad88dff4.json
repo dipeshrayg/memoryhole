@@ -1,0 +1,112 @@
+{
+ "id": "7b368ccad1481fcf-dfa9319c-ad88dff4",
+ "url": "https://www.abc.net.au/news/2026-12-13/sa-ambulance-backup-defibrillators-roll-out-begins/107488552",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-13T21:11:36Z",
+ "date": "2026-12-13",
+ "old_title": "Backup ambulance defibrillators rolled out as paused model investigated",
+ "new_title": "SA government plans to pursue defibrillator maker for compensation",
+ "old_text": "In short:\nHundreds of newly acquired Zoll AED Plus defibrillators are being rolled out to ambulances across SA.\nThe Therapeutic Goods Administration has suspended the supply of new Corpuls 3 defibrillators while it investigates potential safety risks.\nSA Ambulance Service has previously warned staff about the Corpuls devices not delivering a shock.\nThe first backup defibrillators are being rolled out to SA's fleet of ambulances as the Therapeutic Goods Administration (TGA) extends its investigation into potential safety risks of the current Corpuls models.\nThe SA government has secured 366 Zoll AED Plus devices at a cost of about $500,000 to supply every ambulance across the state with a secondary defibrillator following advice from the TGA.\nThe TGA has extended the suspension of new Corpuls 3 and 3T defibrillators for another six months, while it continues to address concerns about the devices reported in SA and interstate.\nIn the meantime, the TGA advised existing monitors are safe to use.\nAn internal safety alert sent to SA Ambulance Service (SAAS) staff last month outlined the potential risks, including a planned shock not being delivered, the unit unexpectedly rebooting without warning, a blank screen disrupting access to patient information and an inability to defibrillate a patient lasting up to 15 seconds.\nSAAS chief executive Paul Lemmer said paramedics had reported instances to the TGA where Corpuls devices had been problematic, including powering the monitors on and off.\n\"We've seen that happen at a case and we've been fortunate that the monitor has repowered,\" he said.\n\"But there are reports interstate where the monitor hasn't repowered on and someone hasn't been able to use it and we don't want to be in that situation.\n\"Whilst the incidence of them not doing what they're meant to do is very, very rare, it doesn't matter how small that risk is, we don't want a clinician walking into a job worried that the equipment they've got won't do what it's meant to do.\"\nMr Lemmer said the option of a backup defibrillator would provide paramedics with greater confidence.\n\"They [Zoll AED Plus] are a device though that is used across the emergency services sector already and they're familiar to our workforce,\" Mr Lemmer said.\nHealth Minister Blair Boyer said South Australia was the first state to accept the TGA's advice to provide a substitute defibrillator and it was expected they would be fitted in all ambulances before the end of the year.\n\"We were very quick to be making our order as fast as we could because of the TGA advice and knowing that other states and territories might accept that advice too,\" Mr Boyer said.\n\"It's a risk that I don't want to take and a risk South Australia doesn't want to take.\"\nThe TGA's final extension of the suspension on new Corpuls devices will end in May, before a decision will be made about whether the devices will resume being supplied in Australia.\nMr Boyer said the government had plans to pursue the manufacturers of Corpuls for compensation, with one device costing about $30,000.\n\"They might want to be offering some kind of compensation for states because we are bearing the costs ... of something they produce that hasn't worked in all cases,\" he said.",
+ "new_text": "In short:\nHundreds of newly acquired Zoll AED Plus defibrillators are being rolled out to ambulances across SA.\nThe Therapeutic Goods Administration has suspended the supply of new Corpuls 3 defibrillators while it investigates potential safety risks.\nSA Ambulance Service has previously warned staff about the Corpuls devices not delivering a shock.\nThe South Australian health minister is planning to pursue defibrillator maker Corpuls for compensation as plans to roll out backup systems to state ambulances get underway.\nIt comes as the Therapeutic Goods Administration (TGA) extends its investigation into potential safety risks of the current Corpuls models.\nThe SA government has secured 366 Zoll AED Plus devices at a cost of about $500,000 to supply every ambulance across the state with a secondary defibrillator following advice from the TGA.\nThe TGA has extended the suspension of new Corpuls 3 and 3T defibrillators for another six months, while it continues to address concerns about the devices reported in SA and interstate.\nIn the meantime, the TGA advised existing monitors are safe to use.\nAn internal safety alert sent to SA Ambulance Service (SAAS) staff last month outlined the potential risks, including a planned shock not being delivered, the unit unexpectedly rebooting without warning, a blank screen disrupting access to patient information and an inability to defibrillate a patient lasting up to 15 seconds.\nSAAS chief executive Paul Lemmer said paramedics had reported instances to the TGA where Corpuls devices had been problematic, including powering the monitors on and off.\n\"We've seen that happen at a case and we've been fortunate that the monitor has repowered,\" he said.\n\"But there are reports interstate where the monitor hasn't repowered on and someone hasn't been able to use it and we don't want to be in that situation.\n\"Whilst the incidence of them not doing what they're meant to do is very, very rare, it doesn't matter how small that risk is, we don't want a clinician walking into a job worried that the equipment they've got won't do what it's meant to do.\"\nMr Lemmer said the option of a backup defibrillator would provide paramedics with greater confidence.\n\"They [Zoll AED Plus] are a device though that is used across the emergency services sector already and they're familiar to our workforce,\" Mr Lemmer said.\nPlans to pursue compensation as Corpuls defends devices\nHealth Minister Blair Boyer said South Australia was the first state to accept the TGA's advice to provide a substitute defibrillator and it was expected they would be fitted in all ambulances before the end of the year.\n\"We were very quick to be making our order as fast as we could because of the TGA advice and knowing that other states and territories might accept that advice too,\" Mr Boyer said.\n\"It's a risk that I don't want to take and a risk South Australia doesn't want to take.\"\nThe TGA's final extension of the suspension on new Corpuls devices will end in May, before a decision will be made about whether the devices will resume being supplied in Australia.\nMr Boyer said the government had plans to pursue the manufacturers of Corpuls for compensation, with one device costing about $30,000.\n\"They might want to be offering some kind of compensation for states because we are bearing the costs ... of something they produce that hasn't worked in all cases,\" he said.\nA Corpuls spokesperson said the company acknowledged the TGA's temporary suspension and that it continued to work with it to \"resolve outstanding regulatory matters while maintaining clinical and technical support for Australian customers\".\n\"This is not a product recall. Devices currently in service are still appropriate for their intended use,\" they said.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "previously warned staff about the Corpuls devices not delivering a shock. The"
+    ],
+    [
+     "del",
+     "first"
+    ],
+    [
+     "ins",
+     "South Australian health minister is planning to pursue defibrillator maker Corpuls for compensation as plans to roll out"
+    ],
+    [
+     "eq",
+     "backup"
+    ],
+    [
+     "del",
+     "defibrillators are being rolled out"
+    ],
+    [
+     "ins",
+     "systems"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "SA's fleet of"
+    ],
+    [
+     "ins",
+     "state"
+    ],
+    [
+     "eq",
+     "ambulances"
+    ],
+    [
+     "ins",
+     "get underway. It comes"
+    ],
+    [
+     "eq",
+     "as the Therapeutic Goods Administration (TGA) extends its investigation into potential safety"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "services sector already and they're familiar to our workforce,\" Mr Lemmer said."
+    ],
+    [
+     "ins",
+     "Plans to pursue compensation as Corpuls defends devices"
+    ],
+    [
+     "eq",
+     "Health Minister Blair Boyer said South Australia was the first state to"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "of something they produce that hasn't worked in all cases,\" he said."
+    ],
+    [
+     "ins",
+     "A Corpuls spokesperson said the company acknowledged the TGA's temporary suspension and that it continued to work with it to \"resolve outstanding regulatory matters while maintaining clinical and technical support for Australian customers\". \"This is not a product recall. Devices currently in service are still appropriate for their intended use,\" they said."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1722,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.15,
+ "similarity": 0.9766,
+ "adjudicated_by": "rules"
+}
