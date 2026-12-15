@@ -1,0 +1,222 @@
+{
+ "id": "6596d97163bd986f-d98b32f8-c45be01a",
+ "url": "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-15T01:07:25Z",
+ "date": "2026-12-15",
+ "old_title": "Another 40C day for parts of Sydney as heatwave rolls on",
+ "new_title": "Another 40C day for residents in western NSW and inland Hunter",
+ "old_text": "In short:\nSome suburbs in Sydney's west are set to reach 40 degrees Celsius on Monday after experiencing similar temperatures on Sunday.\nThe heatwave sweeping across NSW is set to abate on Monday evening with a cool change that could also bring thunderstorms.\nWestern NSW is not forecast to cool down until the end of the week.\nNew South Wales will swelter through another day of high temperatures today amid the ongoing heatwave.\nPenrith and Richmond are among the Greater Sydney suburbs forecast to hit 40 degrees Celsius after similar temperatures on Sunday that persisted into the evening.\nA maximum of 32C is expected for Sydney on Monday, while further inland, Griffith could reach 42.2C and Hay touch 43C.\nA much-anticipated cool change will move up the coast in the afternoon.\n\"So we start to see things cooling down across the South Coast and Canberra through the afternoon,\"\nBureau of Meteorology senior meteorologist Jonathan How said.\n\"Reaching the Illawarra by the evening, and Sydney will see that cool change heading into ... night before gradually moving up into northern New South Wales.\"\nThe relief, Mr How added, could also bring the risk of thunderstorms.\n\"We could see severe thunderstorms all the way from Wollongong up towards the Hunter, including Sydney, which could bring damaging winds, large hail and heavy rainfall.\"\nWestern NSW, however, will not reap the benefits, with hot days expected until the end of the week.\n\"We'll really only see temperatures dropping about 2 to 3 degrees through the week, so remaining in the high 30s to low 40s,\" Mr How said.\n\"And we will need to wait until Friday. That's when we do see a bigger, more stronger cool change moving through much of eastern Australia to finally flush out some of that heat.\"\n'Incredibly humid' conditions to continue\nSome parts of the state had a chillier start to the day.\n\"One place worth noting has been Bega on the South Coast,\" Mr How said.\n\"It was 16 degrees there [on Sunday] but climbed to 39 degrees in the space of just a few hours.\"\nCampbelltown also experienced a significant rise throughout the day, going from 35.6C at midday to 40C by 3:30pm.\nA high dew point, which measures how much moisture is in the atmosphere, had been recorded in the state's north-east, Mr How said.\n\"We did see the dew points across north-east New South Wales and south-east Queensland reaching 25 to 27 degrees.\n\"Anything above 24, 25 you typically only expect in Darwin and Far North Queensland.\n\"So to be seeing that humid air mass across eastern Australia is quite incredible.\"\nThe \"incredibly humid\" conditions are expected to persist.\n\"Unfortunately, those very humid conditions [will be] continuing for the next few days before that cooler, drier air pushes up late Wednesday into Thursday.\n\"So very uncomfortable days and nights for many of us right across the country.\"",
+ "new_text": "In short:\nTemperatures on Monday climbed to 42 degrees Celsius in the state's west and inland Hunter\nThe heatwave sweeping across NSW is set to abate on Monday evening with a cool change that could also bring thunderstorms.\nWestern NSW is not forecast to cool down until the end of the week.\nNew South Wales is sweltering through another day of high temperatures amid the ongoing heatwave.\nBy mid-afternoon today, temperatures had climbed to 42 degrees Celsius in the state's west and inland Hunter, following highs up to 45C on Sunday.\nSydney's forecast was revised down thanks to an early southerly change and cloud. However, by 2pm Penrith still hit 37C and Richmond 38C.\nThe initial coastal southerly was weak, but a much-anticipated and stronger cool southerly change is now sweeping up the south coast.\n\"So we start to see things cooling down across the South Coast and Canberra through the afternoon,\" Bureau of Meteorology senior meteorologist Jonathan How said.\n\"Reaching the Illawarra by the evening, and Sydney will see that cool change heading into ... night before gradually moving up into northern New South Wales.\"\nThe relief, Mr How added, could also bring the risk of thunderstorms.\n\"We could see severe thunderstorms all the way from Wollongong up towards the Hunter, including Sydney, which could bring damaging winds, large hail and heavy rainfall.\"\nA warnings was already in place for parts of the Hunter and Central Coast by 2pm as thunderstorms moved in off the ranges, while a small storm cell was west of the Royal National Park\nWestern NSW, however, will not reap the benefits, with hot days expected until the end of the week.\n\"We'll really only see temperatures dropping about 2 to 3 degrees through the week, so remaining in the high 30s to low 40s,\" Mr How said.\n\"And we will need to wait until Friday. That's when we do see a bigger, more stronger cool change moving through much of eastern Australia to finally flush out some of that heat.\"\n'Incredibly humid' conditions to continue\nSome parts of the state had a chillier start to the day on Sunday.\n\"One place worth noting has been Bega on the South Coast,\" Mr How said.\n\"It was 16 degrees there [on Sunday] but climbed to 39 degrees in the space of just a few hours.\"\nCampbelltown also experienced a significant rise throughout Sunday, going from 35.6C at midday to 40C by 3:30pm.\nA high dew point, which measures how much moisture is in the atmosphere, had been recorded in the state's north-east, Mr How said.\n\"We did see the dew points across north-east New South Wales and south-east Queensland reaching 25 to 27 degrees.\n\"Anything above 24, 25 you typically only expect in Darwin and Far North Queensland.\n\"So to be seeing that humid air mass across eastern Australia is quite incredible.\"\nThe \"incredibly humid\" conditions are expected to persist.\n\"Unfortunately, those very humid conditions [will be] continuing for the next few days before that cooler, drier air pushes up late Wednesday into Thursday.\n\"So very uncomfortable days and nights for many of us right across the country.\"",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "In short:"
+    ],
+    [
+     "del",
+     "Some suburbs in Sydney's west are set"
+    ],
+    [
+     "ins",
+     "Temperatures on Monday climbed"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "reach 40"
+    ],
+    [
+     "ins",
+     "42"
+    ],
+    [
+     "eq",
+     "degrees Celsius"
+    ],
+    [
+     "del",
+     "on Monday after experiencing similar temperatures on Sunday."
+    ],
+    [
+     "ins",
+     "in the state's west and inland Hunter"
+    ],
+    [
+     "eq",
+     "The heatwave sweeping across NSW is set to abate on Monday evening"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "to cool down until the end of the week. New South Wales"
+    ],
+    [
+     "del",
+     "will swelter"
+    ],
+    [
+     "ins",
+     "is sweltering"
+    ],
+    [
+     "eq",
+     "through another day of high temperatures"
+    ],
+    [
+     "del",
+     "today"
+    ],
+    [
+     "eq",
+     "amid the ongoing heatwave."
+    ],
+    [
+     "ins",
+     "By mid-afternoon today, temperatures had climbed to 42 degrees Celsius in the state's west and inland Hunter, following highs up to 45C on Sunday. Sydney's forecast was revised down thanks to an early southerly change and cloud. However, by 2pm"
+    ],
+    [
+     "eq",
+     "Penrith"
+    ],
+    [
+     "ins",
+     "still hit 37C"
+    ],
+    [
+     "eq",
+     "and Richmond"
+    ],
+    [
+     "del",
+     "are among the Greater Sydney suburbs forecast to hit 40 degrees Celsius after similar temperatures on Sunday that persisted into the evening. A maximum of 32C"
+    ],
+    [
+     "ins",
+     "38C. The initial coastal southerly was weak, but a much-anticipated and stronger cool southerly change"
+    ],
+    [
+     "eq",
+     "is"
+    ],
+    [
+     "del",
+     "expected for Sydney on Monday, while further inland, Griffith could reach 42.2C and Hay touch 43C. A much-anticipated cool change will move"
+    ],
+    [
+     "ins",
+     "now sweeping"
+    ],
+    [
+     "eq",
+     "up the"
+    ],
+    [
+     "del",
+     "coast in the afternoon."
+    ],
+    [
+     "ins",
+     "south coast."
+    ],
+    [
+     "eq",
+     "\"So we start to see things cooling down across the South Coast"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "including Sydney, which could bring damaging winds, large hail and heavy rainfall.\""
+    ],
+    [
+     "ins",
+     "A warnings was already in place for parts of the Hunter and Central Coast by 2pm as thunderstorms moved in off the ranges, while a small storm cell was west of the Royal National Park"
+    ],
+    [
+     "eq",
+     "Western NSW, however, will not reap the benefits, with hot days expected"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "continue Some parts of the state had a chillier start to the"
+    ],
+    [
+     "del",
+     "day."
+    ],
+    [
+     "ins",
+     "day on Sunday."
+    ],
+    [
+     "eq",
+     "\"One place worth noting has been Bega on the South Coast,\" Mr"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "of just a few hours.\" Campbelltown also experienced a significant rise throughout"
+    ],
+    [
+     "del",
+     "the day,"
+    ],
+    [
+     "ins",
+     "Sunday,"
+    ],
+    [
+     "eq",
+     "going from 35.6C at midday to 40C by 3:30pm. A high dew"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.3942,
+  "numbers_changed": [
+   "2",
+   "32",
+   "37",
+   "38",
+   "40",
+   "42",
+   "42.2",
+   "43",
+   "45"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 2,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.928,
+ "similarity": 0.9154,
+ "adjudicated_by": "rules"
+}

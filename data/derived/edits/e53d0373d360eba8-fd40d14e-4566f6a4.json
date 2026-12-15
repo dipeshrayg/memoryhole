@@ -1,0 +1,360 @@
+{
+ "id": "e53d0373d360eba8-fd40d14e-4566f6a4",
+ "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261211-the-growing-might-of-the-radical-right-putin-s-blinkers-the-eisenkot-era",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-15T01:06:37Z",
+ "date": "2026-12-15",
+ "old_title": "The growing might of the radical right, Putin's \"Blinkers\" & The Eisenkot Era.",
+ "new_title": "The growing might of the radical right, Putin's 'Blinkers' & the Eisenkot era",
+ "old_text": "The growing might of the radical right, Putin's \"Blinkers\" & The Eisenkot Era.\nIssued on:\nOn the penultimate The World This Week of the Year, we examine:\nUkraine, the Megabill & Putin's \"blinkers\":\nWashington threatens to shut off intelligence sharing with Ukraine and withdraw US troops from Europe this weekend if the government spending bill fails to pass in Congress, triggering a US shutdown.\nMeanwhile, CIA Director John Ratcliffe revealed this week that he had recently visited Putin, believing the Russian leader was being given \"rosier assessments\" of the battlefield situation than the reality.\nThis comes in a week where Putin used his end-of-year meet the press appearance to make further unsubstantiated claims of battlefield success.\nPopulists Inc:\nIt's been a week that has seen the first far-right government form in a German state since the Second World War, while in Rome, a gathering of Europe's right-wing nationalist leaders, and where Marine Le Pen met Italy's Prime Minister Giorgia Meloni for the first time in a decade. According to Le Pen the meeting included discussions about her ideas for changing Europe if she wins the Presidency. We examine the power shifts.\nIsrael, The Era of Eisenkot:\nBibi out. Gadi in. We'll discuss the \"emergency administration\"\ncoalition, and the significant changes we could see, the limitations, and the implications for Trump's Gaza peace plan, plus the possible consequences for Benjamin Netanyahu.\nThe World This Week is written and presented by Gavin Lee\nProduced by Théo Vareille & Daniel Whittington, Laura Burloux\nEditor in Chief: Alessandro Xenos",
+ "new_text": "The growing might of the radical right, Putin's 'Blinkers' & the Eisenkot era\nIssued on:\nOn the penultimate The World This Week of the Year, we examine the latest developments in the war in Ukraine, the rise of populists in Europe and a new era in Israel with Gadi Eisenkot as prime minister.\nUkraine, the megabill and Putin's 'blinkers'\nWashington is threatening to shut off intelligence sharing with Ukraine and withdraw US troops from Europe this weekend if the government spending bill fails to pass in Congress, triggering a US shutdown.\nMeanwhile, CIA Director John Ratcliffe revealed this week that he had recently visited President Vladimir Putin, believing the Russian leader was being given \"rosier assessments\" of the battlefield situation than the reality.\nThis comes in a week where Putin used his end-of-year \"meet the press\" appearance to make further unsubstantiated claims of battlefield success.\nPopulists, Inc\nIt's been a week that has seen the first far-right government form in a German state since World War II. Meanwhile in Rome, a gathering of Europe's right-wing nationalist leaders has taken place, where Marine Le Pen met Italy's Prime Minister Giorgia Meloni for the first time in a decade. According to Le Pen, the meeting included discussions about her ideas for changing Europe if she wins the French presidency. We examine the power shifts.\nIsrael: The era of Eisenkot\nBibi is out, Gadi is in. We discuss the \"emergency administration\" coalition in Israel, the significant changes we could see, the limitations and the implications for Donald Trump's Gaza peace plan, plus the possible consequences for former prime minister Benjamin Netanyahu.\nThe World This Week is written and presented by Gavin Lee\nProduced by Théo Vareille & Daniel Whittington, Laura Burloux\nEditor-in-chief: Alessandro Xenos",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "The growing might of the radical right, Putin's"
+    ],
+    [
+     "del",
+     "\"Blinkers\""
+    ],
+    [
+     "ins",
+     "'Blinkers'"
+    ],
+    [
+     "eq",
+     "&"
+    ],
+    [
+     "del",
+     "The"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "Eisenkot"
+    ],
+    [
+     "del",
+     "Era."
+    ],
+    [
+     "ins",
+     "era"
+    ],
+    [
+     "eq",
+     "Issued on: On the penultimate The World This Week of the Year, we"
+    ],
+    [
+     "del",
+     "examine:"
+    ],
+    [
+     "ins",
+     "examine the latest developments in the war in"
+    ],
+    [
+     "eq",
+     "Ukraine, the"
+    ],
+    [
+     "del",
+     "Megabill &"
+    ],
+    [
+     "ins",
+     "rise of populists in Europe and a new era in Israel with Gadi Eisenkot as prime minister. Ukraine, the megabill and"
+    ],
+    [
+     "eq",
+     "Putin's"
+    ],
+    [
+     "del",
+     "\"blinkers\":"
+    ],
+    [
+     "ins",
+     "'blinkers'"
+    ],
+    [
+     "eq",
+     "Washington"
+    ],
+    [
+     "del",
+     "threatens"
+    ],
+    [
+     "ins",
+     "is threatening"
+    ],
+    [
+     "eq",
+     "to shut off intelligence sharing with Ukraine and withdraw US troops from"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "CIA Director John Ratcliffe revealed this week that he had recently visited"
+    ],
+    [
+     "ins",
+     "President Vladimir"
+    ],
+    [
+     "eq",
+     "Putin, believing the Russian leader was being given \"rosier assessments\" of the"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "the reality. This comes in a week where Putin used his end-of-year"
+    ],
+    [
+     "del",
+     "meet"
+    ],
+    [
+     "ins",
+     "\"meet"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "press"
+    ],
+    [
+     "ins",
+     "press\""
+    ],
+    [
+     "eq",
+     "appearance to make further unsubstantiated claims of battlefield success."
+    ],
+    [
+     "del",
+     "Populists Inc:"
+    ],
+    [
+     "ins",
+     "Populists, Inc"
+    ],
+    [
+     "eq",
+     "It's been a week that has seen the first far-right government form in a German state since"
+    ],
+    [
+     "del",
+     "the Second"
+    ],
+    [
+     "eq",
+     "World"
+    ],
+    [
+     "del",
+     "War, while"
+    ],
+    [
+     "ins",
+     "War II. Meanwhile"
+    ],
+    [
+     "eq",
+     "in Rome, a gathering of Europe's right-wing nationalist"
+    ],
+    [
+     "del",
+     "leaders, and"
+    ],
+    [
+     "ins",
+     "leaders has taken place,"
+    ],
+    [
+     "eq",
+     "where Marine Le Pen met Italy's Prime Minister Giorgia Meloni for the first time in a decade. According to Le"
+    ],
+    [
+     "del",
+     "Pen"
+    ],
+    [
+     "ins",
+     "Pen,"
+    ],
+    [
+     "eq",
+     "the meeting included discussions about her ideas for changing Europe if she wins the"
+    ],
+    [
+     "del",
+     "Presidency."
+    ],
+    [
+     "ins",
+     "French presidency."
+    ],
+    [
+     "eq",
+     "We examine the power shifts."
+    ],
+    [
+     "del",
+     "Israel,"
+    ],
+    [
+     "ins",
+     "Israel:"
+    ],
+    [
+     "eq",
+     "The"
+    ],
+    [
+     "del",
+     "Era"
+    ],
+    [
+     "ins",
+     "era"
+    ],
+    [
+     "eq",
+     "of"
+    ],
+    [
+     "del",
+     "Eisenkot:"
+    ],
+    [
+     "ins",
+     "Eisenkot"
+    ],
+    [
+     "eq",
+     "Bibi"
+    ],
+    [
+     "del",
+     "out."
+    ],
+    [
+     "ins",
+     "is out,"
+    ],
+    [
+     "eq",
+     "Gadi"
+    ],
+    [
+     "ins",
+     "is"
+    ],
+    [
+     "eq",
+     "in."
+    ],
+    [
+     "del",
+     "We'll"
+    ],
+    [
+     "ins",
+     "We"
+    ],
+    [
+     "eq",
+     "discuss the \"emergency administration\""
+    ],
+    [
+     "del",
+     "coalition, and"
+    ],
+    [
+     "ins",
+     "coalition in Israel,"
+    ],
+    [
+     "eq",
+     "the significant changes we could see, the"
+    ],
+    [
+     "del",
+     "limitations,"
+    ],
+    [
+     "ins",
+     "limitations"
+    ],
+    [
+     "eq",
+     "and the implications for"
+    ],
+    [
+     "ins",
+     "Donald"
+    ],
+    [
+     "eq",
+     "Trump's Gaza peace plan, plus the possible consequences for"
+    ],
+    [
+     "ins",
+     "former prime minister"
+    ],
+    [
+     "eq",
+     "Benjamin Netanyahu. The World This Week is written and presented by Gavin Lee Produced by Théo Vareille & Daniel Whittington, Laura Burloux"
+    ],
+    [
+     "del",
+     "Editor in Chief:"
+    ],
+    [
+     "ins",
+     "Editor-in-chief:"
+    ],
+    [
+     "eq",
+     "Alessandro Xenos"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.3843,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 1,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.519,
+ "similarity": 0.9668,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "47e0046b73ad2a14-e61a568f-19b36b70",
+ "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-15T01:06:33Z",
+ "date": "2026-12-15",
+ "old_title": "HRW urges probe into alleged war crimes in Tigray",
+ "new_title": "HRW urges probe into alleged war crimes in Ethiopia's Tigray",
+ "old_text": "HRW urges probe into alleged war crimes in Tigray\nIssued on:\nFirst, the shelling of two towns in Tigray by the Ethiopian army in September left at least 62 civilians dead or wounded. Then, Nairobian residents urged to reduce water consumption or risk seeing the Kenyan capital run dry by April 2027. And, Malawi's foreign currency crisis is pushing the country's healthcare system to the brink. A major concern in a country that imports more than 80% of its medical and surgical supplies.",
+ "new_text": "HRW urges probe into alleged war crimes in Ethiopia's Tigray\nIssued on:\nFirst, Human Rights Watch is calling for an investigation into possible war crimes in Ethiopia's Tigray region. Next, Nairobi residents are urged to reduce water consumption or risk seeing the Kenyan capital run dry by April 2027. Plus Malawi's foreign currency crisis is pushing the country's healthcare system to the brink. It's a major concern in a country that imports more than 80 percent of its medical and surgical supplies.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "HRW urges probe into alleged war crimes in"
+    ],
+    [
+     "ins",
+     "Ethiopia's"
+    ],
+    [
+     "eq",
+     "Tigray Issued on: First,"
+    ],
+    [
+     "del",
+     "the shelling of two towns"
+    ],
+    [
+     "ins",
+     "Human Rights Watch is calling for an investigation into possible war crimes"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "ins",
+     "Ethiopia's"
+    ],
+    [
+     "eq",
+     "Tigray"
+    ],
+    [
+     "del",
+     "by the Ethiopian army in September left at least 62 civilians dead or wounded. Then, Nairobian"
+    ],
+    [
+     "ins",
+     "region. Next, Nairobi"
+    ],
+    [
+     "eq",
+     "residents"
+    ],
+    [
+     "ins",
+     "are"
+    ],
+    [
+     "eq",
+     "urged to reduce water consumption or risk seeing the Kenyan capital run dry by April 2027."
+    ],
+    [
+     "del",
+     "And,"
+    ],
+    [
+     "ins",
+     "Plus"
+    ],
+    [
+     "eq",
+     "Malawi's foreign currency crisis is pushing the country's healthcare system to the brink."
+    ],
+    [
+     "del",
+     "A"
+    ],
+    [
+     "ins",
+     "It's a"
+    ],
+    [
+     "eq",
+     "major concern in a country that imports more than"
+    ],
+    [
+     "del",
+     "80%"
+    ],
+    [
+     "ins",
+     "80 percent"
+    ],
+    [
+     "eq",
+     "of its medical and surgical supplies."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.5663,
+  "numbers_changed": [
+   "62"
+  ],
+  "market_figures_changed": [
+   "80%"
+  ],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "FACTUAL",
+ "score": 1.1,
+ "similarity": 0.9277,
+ "adjudicated_by": "rules"
+}

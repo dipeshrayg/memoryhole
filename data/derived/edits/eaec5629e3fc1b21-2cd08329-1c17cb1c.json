@@ -1,0 +1,50 @@
+{
+ "id": "eaec5629e3fc1b21-2cd08329-1c17cb1c",
+ "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+ "domain": "arstechnica.com",
+ "source": "Ars Technica",
+ "country": "United States",
+ "category": "technology",
+ "lang": "en",
+ "detected_at": "2026-12-15T01:15:48Z",
+ "date": "2026-12-15",
+ "old_title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+ "new_title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+ "old_text": "From hefty hospital bills to pricey prescription drugs and skyrocketing insurance premiums, Americans struggled to afford healthcare this year-and CEOs of healthcare companies continued to amass stunning wealth.\nAn analysis published by Stat on Friday found that in fiscal year 2025, CEOs of 237 top health care companies made an average of $17 million, up from an average of $14.3 million in 2024, marking a 19 percent increase in their compensation. Among the CEOs, 96 made at least $10 million and six made $100 million or more.\nLeonard Schleifer, the CEO and co-founder of Regeneron Pharmaceuticals, topped the list, making a whopping $514 million. Nearly all the money came from vested stock awards and options.\nOverall, more than 350 healthcare CEOs in the US took home a collective $4.3 billion.\nOther standouts in the top 10 earners include David Ricks, CEO of Eli Lilly, maker of blockbuster GLP-1 drugs GLP-1s Mounjaro and Zepbound. Ricks made $104 million, and Stat noted that his stock ownership is worth nearly $1.2 billion. Last year, Eli Lilly's valuation topped $1 trillion, and it's expected to make $60 billion in sales from its GLP-1 drugs. That's despite many US employer insurance programs pulling back coverage of the drugs due to stratospheric costs.",
+ "new_text": "From hefty hospital bills to pricey prescription drugs and skyrocketing insurance premiums, Americans struggled to afford healthcare this year-and CEOs of healthcare companies continued to amass stunning wealth.\nAn analysis published by Stat on Friday found that in fiscal year 2025, CEOs of 237 top health care companies made an average of $17 million, up from an average of $14.3 million in 2024, marking a 19 percent increase in their compensation. Among the CEOs, 96 made at least $10 million and six made $100 million or more.\nLeonard Schleifer, the CEO and co-founder of Regeneron Pharmaceuticals, topped the list, making a whopping $514 million. Nearly all the money came from vested stock awards and options.\nOverall, more than 350 healthcare CEOs in the US took home a collective $4.3 billion.\nOther standouts in the top 10 earners include David Ricks, CEO of Eli Lilly, maker of blockbuster GLP-1 drugs Mounjaro and Zepbound. Ricks made $104 million, and Stat noted that his stock ownership is worth nearly $1.2 billion. Last year, Eli Lilly's valuation topped $1 trillion, and it's expected to make $60 billion in sales from its GLP-1 drugs. That's despite many US employer insurance programs pulling back coverage of the drugs due to stratospheric costs.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "include David Ricks, CEO of Eli Lilly, maker of blockbuster GLP-1 drugs"
+    ],
+    [
+     "del",
+     "GLP-1s"
+    ],
+    [
+     "eq",
+     "Mounjaro and Zepbound. Ricks made $104 million, and Stat noted that his"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0048,
+  "numbers_changed": [
+   "1"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9982,
+ "adjudicated_by": "rules"
+}

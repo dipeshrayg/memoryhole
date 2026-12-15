@@ -1,0 +1,52 @@
+{
+ "id": "148d18e70ad419b6-4704105f-d65154f0",
+ "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+ "domain": "arstechnica.com",
+ "source": "Ars Technica",
+ "country": "United States",
+ "category": "technology",
+ "lang": "en",
+ "detected_at": "2026-12-15T01:15:50Z",
+ "date": "2026-12-15",
+ "old_title": "Discord is ditching Electron for a new Rust-based client",
+ "new_title": "Discord is ditching Electron for a new Rust-based client",
+ "old_text": "Discord has begun a gradual early-access rollout of its new Rust-based build, Discord Phoenix, to Nitro subscribers. The company promises that Phoenix will offer faster startup, improved parity across different operating systems, and reduced RAM and CPU usage. While the rollout is limited to premium subscribers for now, the client will eventually replace the existing Discord application as a free update across desktop and mobile landscapes. The company has not yet released any dates for general availability.\nDiscord says that new test users will be able to switch back and forth between the old and new clients without impacting any settings or messages on their accounts. Phoenix is now available for Nitro members on Windows, macOS, iOS, Android, and Linux (which was not included in the announcement initially). Nitro Basic subscribers will not be included in the tests at this time, though the company says it will \"also be rolling it out to a small percentage of non-Nitro users as part of our usual A/B testing process.\"\nBack to the bleeding edge\nThe idea of Discord heading to Rust isn't new. A 2020 blog post discussed the engineering advantages of Rust over Go for the Read States service and how Go's garbage collector was periodically scanning the entire cache every few minutes, causing latency and CPU spikes. At the time, Discord was already implementing Rust for Go Live video capture, its own game SDK, backend services, and more. The blog goes on to share an ethos of cutting-edge development that looks like it is still applicable today. \"Discord has never been afraid of embracing new technologies that look promising... If a piece of technology is promising and gives us an advantage, we do not mind dealing with the inherent difficulties and instability of the bleeding edge. This is one of the ways we've quickly reached 250+ million users with less than 50 engineers.\" The migration eventually increased Discord's cache capacity.",
+ "new_text": "Discord has begun a gradual early access rollout of its new Rust-based build, Discord Phoenix, to Nitro subscribers. The company promises that Phoenix will offer faster startup, improved parity across different operating systems, and reduced RAM and CPU usage. While the rollout is limited to premium subscribers for now, the client will eventually replace the existing Discord application as a free update across desktop and mobile landscapes. The company has not yet released any dates for general availability.\nDiscord says that new test users will be able to switch back and forth between the old and new clients without impacting any settings or messages on their accounts. Phoenix is now available for Nitro members on Windows, macOS, iOS, Android, and Linux (which was not included in the announcement initially). Nitro Basic subscribers will not be included in the tests at this time, though the company says it will \"also be rolling it out to a small percentage of non-Nitro users as part of our usual A/B testing process.\"\nBack to the bleeding edge\nThe idea of Discord heading to Rust isn't new. A 2020 blog post discussed the engineering advantages of Rust over Go for the Read States service and how Go's garbage collector was periodically scanning the entire cache every few minutes, causing latency and CPU spikes. At the time, Discord was already implementing Rust for Go Live video capture, its own game SDK, backend services, and more. The blog goes on to share an ethos of cutting-edge development that looks like it is still applicable today. \"Discord has never been afraid of embracing new technologies that look promising... If a piece of technology is promising and gives us an advantage, we do not mind dealing with the inherent difficulties and instability of the bleeding edge. This is one of the ways we've quickly reached 250+ million users with less than 50 engineers.\" The migration eventually increased Discord's cache capacity.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Discord has begun a gradual"
+    ],
+    [
+     "del",
+     "early-access"
+    ],
+    [
+     "ins",
+     "early access"
+    ],
+    [
+     "eq",
+     "rollout of its new Rust-based build, Discord Phoenix, to Nitro subscribers. The"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": true,
+  "change_ratio": 0.0094,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "COSMETIC",
+ "score": 0.0,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

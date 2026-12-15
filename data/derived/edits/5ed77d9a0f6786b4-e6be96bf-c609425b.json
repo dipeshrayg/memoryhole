@@ -1,0 +1,152 @@
+{
+ "id": "5ed77d9a0f6786b4-e6be96bf-c609425b",
+ "url": "https://www.france24.com/en/tv-shows/spotlight/20261213-a-leg-acy-digging-up-william-the-conqueror",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-15T01:06:43Z",
+ "date": "2026-12-15",
+ "old_title": "A leg-acy: Digging up William the Conqueror",
+ "new_title": "A leg-acy: Digging up William the Conqueror",
+ "old_text": "A leg-acy: Digging up William the Conqueror\nIssued on:\nName a famous date in British history and chances are you might say 1066: the Battle of Hastings. William the Conqueror, Guillaume le Conquérant! A story taught in classrooms for generations in the UK: the king who changed England forever.\nWhat remains of him is about to be exhumed to uncover a little more of his legacy through a little of his leg. There is just his thigh bone in the tomb at the Abbaye-aux-Hommes in Caen, Normandy, and this weekend officials have confirmed that it is to be opened in 2027, alongside the separate tomb of his wife, Matilda of Flanders, across town.\nPhilippe Charlier is the forensic pathologist and archaeo-anthropologist leading the project.\nPhoto credit: Berkhamstead Castle",
+ "new_text": "A leg-acy: Digging up William the Conqueror\nIssued on: Modified:\nName a famous date in British history and the chances are you might say 1066: the Battle of Hastings. The story of William the Conqueror, or Guillaume le Conquérant, has been taught in classrooms for generations in the UK - as the king who changed England forever.\nWhat remains of William the Conqueror is about to be exhumed to uncover a little more of his legacy through a little of his leg. There is only his thigh bone in the tomb at the Abbaye-aux-Hommes in Caen, Normandy, and this weekend officials have confirmed that it is to be opened in 2027, alongside the separate tomb of his wife, Matilda of Flanders, across town.\nFor more, we speak to Philippe Charlier, the forensic pathologist and archaeo-anthropologist leading the project.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "A leg-acy: Digging up William the Conqueror Issued on:"
+    ],
+    [
+     "ins",
+     "Modified:"
+    ],
+    [
+     "eq",
+     "Name a famous date in British history and"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "chances are you might say 1066: the Battle of Hastings."
+    ],
+    [
+     "ins",
+     "The story of"
+    ],
+    [
+     "eq",
+     "William the Conqueror,"
+    ],
+    [
+     "ins",
+     "or"
+    ],
+    [
+     "eq",
+     "Guillaume le"
+    ],
+    [
+     "del",
+     "Conquérant! A story"
+    ],
+    [
+     "ins",
+     "Conquérant, has been"
+    ],
+    [
+     "eq",
+     "taught in classrooms for generations in the"
+    ],
+    [
+     "del",
+     "UK:"
+    ],
+    [
+     "ins",
+     "UK - as"
+    ],
+    [
+     "eq",
+     "the king who changed England forever. What remains of"
+    ],
+    [
+     "del",
+     "him"
+    ],
+    [
+     "ins",
+     "William the Conqueror"
+    ],
+    [
+     "eq",
+     "is about to be exhumed to uncover a little more of his legacy through a little of his leg. There is"
+    ],
+    [
+     "del",
+     "just"
+    ],
+    [
+     "ins",
+     "only"
+    ],
+    [
+     "eq",
+     "his thigh bone in the tomb at the Abbaye-aux-Hommes in Caen, Normandy,"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "alongside the separate tomb of his wife, Matilda of Flanders, across town."
+    ],
+    [
+     "ins",
+     "For more, we speak to"
+    ],
+    [
+     "eq",
+     "Philippe"
+    ],
+    [
+     "del",
+     "Charlier is"
+    ],
+    [
+     "ins",
+     "Charlier,"
+    ],
+    [
+     "eq",
+     "the forensic pathologist and archaeo-anthropologist leading the project."
+    ],
+    [
+     "del",
+     "Photo credit: Berkhamstead Castle"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2656,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.197,
+ "similarity": 0.9371,
+ "adjudicated_by": "rules"
+}

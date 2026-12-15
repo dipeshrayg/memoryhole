@@ -1,0 +1,116 @@
+{
+ "id": "a3e8fe76a1e3c10b-cc940056-b1efd2b6",
+ "url": "https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-15T01:06:40Z",
+ "date": "2026-12-15",
+ "old_title": "Silence after the disaster: Looking for clues",
+ "new_title": "Silence after the disaster: Looking for clues in Serbia",
+ "old_text": "Silence after the disaster: Looking for clues\nIssued on: Modified:\nDetails cannot be disclosed. The response of Serbia's interim president when asked whether security services were warned of any threat before the blast at an explosive munitions factory, which has killed 13 people and injured 1,700.\nThousands of people across the nation have been giving blood and sending aid and bedding to displacement shelters, after the entire town of Baric was evacuated.\nVuk Vuksanovic is a Serbian international relations scholar, former diplomat and foreign policy analyst based in Belgrade.",
+ "new_text": "Silence after the disaster: Looking for clues in Serbia\nIssued on: Modified:\n\"Details cannot be disclosed.\" That was the response of Serbia's interim president when asked whether security services were warned of any threat before the blast at an explosive munitions factory, which has killed at least 13 people and injured 1,700.\nThousands of people across the nation have been giving blood and sending aid and bedding to displacement shelters, after the entire town of Baric was evacuated.\nFor more, we speak to Vuk Vuksanovic, a Serbian international relations scholar, former diplomat and foreign policy analyst based in Belgrade.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Silence after the disaster: Looking for clues"
+    ],
+    [
+     "ins",
+     "in Serbia"
+    ],
+    [
+     "eq",
+     "Issued on: Modified:"
+    ],
+    [
+     "del",
+     "Details"
+    ],
+    [
+     "ins",
+     "\"Details"
+    ],
+    [
+     "eq",
+     "cannot be"
+    ],
+    [
+     "del",
+     "disclosed. The"
+    ],
+    [
+     "ins",
+     "disclosed.\" That was the"
+    ],
+    [
+     "eq",
+     "response of Serbia's interim president when asked whether security services were warned"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "threat before the blast at an explosive munitions factory, which has killed"
+    ],
+    [
+     "ins",
+     "at least"
+    ],
+    [
+     "eq",
+     "13 people and injured 1,700. Thousands of people across the nation have"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "bedding to displacement shelters, after the entire town of Baric was evacuated."
+    ],
+    [
+     "ins",
+     "For more, we speak to"
+    ],
+    [
+     "eq",
+     "Vuk"
+    ],
+    [
+     "del",
+     "Vuksanovic is"
+    ],
+    [
+     "ins",
+     "Vuksanovic,"
+    ],
+    [
+     "eq",
+     "a Serbian international relations scholar, former diplomat and foreign policy analyst based in Belgrade."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2247,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9823,
+ "adjudicated_by": "rules"
+}
