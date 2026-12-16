@@ -1,0 +1,163 @@
+{
+ "id": "064d46d616efdcc5-fa499be7-cfd5c791",
+ "url": "https://www.abc.net.au/news/2026-12-16/qld-afp-400kg-cocaine-bust-gladstone/107506094",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-16T17:00:58Z",
+ "date": "2026-12-16",
+ "old_title": "Breaking: Police seize 400kg of cocaine found stowed in walls of a cargo ship",
+ "new_title": "More than 400kg of cocaine with $50m street value seized from cargo ship",
+ "old_text": "Police have seized 400 kilograms of cocaine hidden in a ship's walls off the coast of Queensland.\nAgents were led to the bulk carrier after a tip-off about four people \"looking out of place\" near a Gladstone boat ramp, police said.\nPolice boarded the ship on December 3 off the coast near Gladstone. Fourteen bales, with a street value of more than $50 million, were found stowed in the ship's cavities.\nThree people have been arrested, including a Sunshine Coast woman and Philippines national, and police have not ruled out more arrests.\nThey have been charged with conspiracy to import a commercial quantity of cocaine, which carries a possible penalty of life in prison.\nPublic tip-off\nDetails of the import of the drugs on a cargo ship came from a separate investigation at a Gladstone boat ramp.\nThe 25-year-old woman, along with three others, was arrested at a boat ramp on December 1, after they were reported to officers investigating a boat theft from a home south-west of Gladstone.\nPolice allege the woman attempted to destroy her phone, but it was recovered by police who say they found plans to allegedly import illicit drugs into Australia.\nAustralian Federal Police Acting Commander Ben Moses thanked the members of the public who made the report.\n\"Your willingness to speak up has been invaluable in helping police protect the community from the devastating impacts of illicit drugs,\" he said.\nAsked what had drawn the onlookers' suspicion to the group, Queensland Police Service Detective Acting Superintendent David Briese said it had been \"small\".\n\"They were checking out different boats, they looked out of place, it didn't look like four people out for a day at a fishing ramp about to go fishing,\"\nhe said.\nThe four were charged over the alleged theft of a boat. Two of them, including the 25-year-old woman, are in custody.\nPolice were unable to say if they knew about the bulk carrier's illicit activities before the boat ramp tip-off.\nLoading",
+ "new_text": "Police have seized 400 kilograms of cocaine hidden in a ship's walls off the coast of Queensland.\nAgents were led to the bulk carrier after a tip-off about four people \"looking out of place\" near a Gladstone boat ramp, police said.\nPolice boarded the ship on December 3 off the coast near Gladstone. Fourteen bales, with a street value of more than $50 million, were found stowed in the ship's walls.\nThree people have been arrested, including a Sunshine Coast woman and the ship's third officer, a Philippines national.\nThey have been charged with conspiracy to import a commercial quantity of cocaine, which carries a possible penalty of life in prison.\nPublic tip-off\nA tip-off on a Gladstone boat ramp led police to the carrier.\nA 25-year-old woman from the Sunshine Coast, along with three others, was arrested at a boat ramp on December 1, after they were reported to officers investigating a boat theft from a home south-west of Gladstone.\nPolice allege the woman attempted to destroy her phone, but it was recovered by police who say they found plans to allegedly import illicit drugs into Australia.\nThe third person arrested over the bust, a 32-year-old Brisbane man, allegedly had been \"directing some\" of the woman's activities.\nAustralian Federal Police Acting Commander Ben Moses thanked the members of the public who made the report.\n\"Your willingness to speak up has been invaluable in helping police protect the community from the devastating impacts of illicit drugs,\" he said.\nAsked what had drawn the onlookers' suspicion to the group, Queensland Police Service Detective Acting Superintendent David Briese said it had been \"small\".\n\"They were checking out different boats, they looked out of place, it didn't look like four people out for a day at a fishing ramp about to go fishing,\"\nhe said.\nThe four were charged over the alleged theft of a boat. Two of them, including the 25-year-old woman, are in custody.\nPolice were unable to say if they knew about the bulk carrier's illicit cargo before the boat ramp tip-off.\nA phone later seized onboard the ship allegedly contained communication with a criminal syndicate, including a planned meeting point at sea. The phone belonged to the Philippines national.\nAustralian Border Force (ABF) officers had to be flown by helicopter 23 nautical miles off the coast for the search.\nOne of the two lots of drugs was found in the ship's crawl space.\n\"These vessel searches are extremely complex. There's so many different areas that the drugs can be concealed in,\" ABF Commander Troy Sokoloff said.\n\"Searching confined areas and even searching under the vessel.\"\nThe trio charged over the alleged conspiracy are due to face court early next year.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "value of more than $50 million, were found stowed in the ship's"
+    ],
+    [
+     "del",
+     "cavities."
+    ],
+    [
+     "ins",
+     "walls."
+    ],
+    [
+     "eq",
+     "Three people have been arrested, including a Sunshine Coast woman and"
+    ],
+    [
+     "ins",
+     "the ship's third officer, a"
+    ],
+    [
+     "eq",
+     "Philippines"
+    ],
+    [
+     "del",
+     "national, and police have not ruled out more arrests."
+    ],
+    [
+     "ins",
+     "national."
+    ],
+    [
+     "eq",
+     "They have been charged with conspiracy to import a commercial quantity of cocaine, which carries a possible penalty of life in prison. Public tip-off"
+    ],
+    [
+     "del",
+     "Details of the import of the drugs"
+    ],
+    [
+     "ins",
+     "A tip-off"
+    ],
+    [
+     "eq",
+     "on"
+    ],
+    [
+     "del",
+     "a cargo ship came from a separate investigation at"
+    ],
+    [
+     "eq",
+     "a Gladstone boat"
+    ],
+    [
+     "del",
+     "ramp. The"
+    ],
+    [
+     "ins",
+     "ramp led police to the carrier. A"
+    ],
+    [
+     "eq",
+     "25-year-old"
+    ],
+    [
+     "del",
+     "woman,"
+    ],
+    [
+     "ins",
+     "woman from the Sunshine Coast,"
+    ],
+    [
+     "eq",
+     "along with three others, was arrested at a boat ramp on December"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "who say they found plans to allegedly import illicit drugs into Australia."
+    ],
+    [
+     "ins",
+     "The third person arrested over the bust, a 32-year-old Brisbane man, allegedly had been \"directing some\" of the woman's activities."
+    ],
+    [
+     "eq",
+     "Australian Federal Police Acting Commander Ben Moses thanked the members of the"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "were unable to say if they knew about the bulk carrier's illicit"
+    ],
+    [
+     "del",
+     "activities"
+    ],
+    [
+     "ins",
+     "cargo"
+    ],
+    [
+     "eq",
+     "before the boat ramp tip-off."
+    ],
+    [
+     "del",
+     "Loading"
+    ],
+    [
+     "ins",
+     "A phone later seized onboard the ship allegedly contained communication with a criminal syndicate, including a planned meeting point at sea. The phone belonged to the Philippines national. Australian Border Force (ABF) officers had to be flown by helicopter 23 nautical miles off the coast for the search. One of the two lots of drugs was found in the ship's crawl space. \"These vessel searches are extremely complex. There's so many different areas that the drugs can be concealed in,\" ABF Commander Troy Sokoloff said. \"Searching confined areas and even searching under the vessel.\" The trio charged over the alleged conspiracy are due to face court early next year."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.5498,
+  "numbers_changed": [
+   "23",
+   "32"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.15,
+ "similarity": 0.9751,
+ "adjudicated_by": "rules"
+}

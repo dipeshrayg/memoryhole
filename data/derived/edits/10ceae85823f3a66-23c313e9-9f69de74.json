@@ -1,0 +1,72 @@
+{
+ "id": "10ceae85823f3a66-23c313e9-9f69de74",
+ "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-16T16:59:49Z",
+ "date": "2026-12-16",
+ "old_title": "Trump 'totally rejects' global AI rules, favours US-China approach",
+ "new_title": "Trump 'totally rejects' global AI rules, favours US-China approach",
+ "old_text": "Trump 'totally rejects' global AI rules, favours US-China approach\nUS President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards. His position puts him at odds with other G20 leaders, who are warning that the technology is advancing faster than efforts to control its risks.\nUS President Donald Trump on Tuesday rebuffed any attempts to create a \"globalist regime\" to regulate AI, as G20 leaders wrestled with the potential dangers of the fast-accelerating technology.\n\"The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence,\" Trump told his counterparts during discussions on artificial intelligence and energy.\nThe US leader favours a light-touch approach to regulating AI, which he has dubbed \"superintelligence\".\nBut his stance runs up against worries among other leaders from the Group of 20 major economies, AI industry experts and everyday people that the technology is growing more quickly than humanity's ability to control it.\nRead moreG20 leaders to tackle AI risks ahead of Trump-Xi dinner\nOther countries have urged a collaborative approach to tackling AI risks.\nTrump, however, signalled Tuesday that he was leaning towards having the world's two biggest economies, the United States and China, play a leading role.\nBritish Prime Minister Andy Burnham, whose country takes over the G20 presidency next year, said Monday that the UK will make forging global rules on AI an urgent priority.\nBut Trump told G20 leaders: \"We can do it ourselves, or we can do it as a group. We can do it with one or two other countries that are really leaders.\"\nFor a start, Trump said, he expected that it would be China and the United States \"talking as to whether or not we want to put on some guardrails.\"\nRead moreLive: Trump says he is not 'corrupt' at G20 summit press conference\n'People-centred'\nChinese President Xi Jinping urged in remarks Tuesday for the development of AI to remain \"people-centred\".\nHe also called for continued advances in the technology and said it must \"be used for good\".\nBurnham warned Monday that the world could potentially be \"weeks away\" from a dangerous incident involving AI.\nOther leaders echoed Burnham's views, with Brazilian President Luiz Inacio Lula da Silva cautioning that the current lack of regulation was a \"recipe for disaster\".\nFrench President Emmanuel Macron said it was important to have \"a safe AI that we can trust,\" which calls for international regulatory standards.\nBurnham earlier acknowledged that getting Trump to agree to any guardrails will \"be a challenge, definitely\".\nThe US president has linked himself closely to the AI investment boom that has boosted the world's biggest economy.\nHe personally called Nvidia's board to urge it to reinstate CEO Jensen Huang after the top executive was embroiled in a spying scandal and resigned.\nAccording to his financial disclosures, Trump also holds millions of dollars in investments in AI-linked tech companies.\n(FRANCE 24 with AFP)",
+ "new_text": "Trump 'totally rejects' global AI rules, favours US-China approach\nUS President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards. His position puts him at odds with other G20 leaders, who are warning that the technology is advancing faster than efforts to control its risks.\nUS President Donald Trump on Tuesday rebuffed any attempts to create a \"globalist regime\" to regulate AI, as G20 leaders wrestled with the potential dangers of the fast-accelerating technology.\n\"The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence,\" Trump told his counterparts during discussions on artificial intelligence and energy.\nThe US leader favours a light-touch approach to regulating AI, which he has dubbed \"superintelligence\".\nBut his stance runs up against worries among other leaders from the Group of 20 major economies, AI industry experts and everyday people that the technology is growing more quickly than humanity's ability to control it.\nRead moreG20 leaders to tackle AI risks ahead of Trump-Xi dinner\nOther countries have urged a collaborative approach to tackling AI risks.\nTrump, however, signalled Tuesday that he was leaning towards having the world's two biggest economies, the United States and China, play a leading role.\nBritish Prime Minister Andy Burnham, whose country takes over the G20 presidency next year, said Monday that the UK will make forging global rules on AI an urgent priority.\nBut Trump told G20 leaders: \"We can do it ourselves, or we can do it as a group. We can do it with one or two other countries that are really leaders.\"\nFor a start, Trump said, he expected that it would be China and the US \"talking as to whether or not we want to put on some guardrails.\"\nRead moreLive: Trump says he is not 'corrupt' at G20 summit press conference\n'People-centred'\nChinese President Xi Jinping urged in remarks Tuesday for the development of AI to remain \"people-centred\".\nHe also called for continued advances in the technology and said it must \"be used for good\".\nBurnham warned Monday that the world could potentially be \"weeks away\" from a dangerous incident involving AI.\nOther leaders echoed Burnham's views, with Brazilian President Luiz Inacio Lula da Silva cautioning that the current lack of regulation was a \"recipe for disaster\".\nFrench President Emmanuel Macron said it was important to have \"a safe AI that we can trust\", which calls for international regulatory standards.\nBurnham earlier acknowledged that getting Trump to agree to any guardrails will \"be a challenge, definitely\".\nThe US president has linked himself closely to the AI investment boom that has boosted the world's biggest economy.\nHe personally called Nvidia's board to urge it to reinstate CEO Jensen Huang after the top executive was embroiled in a spying scandal and resigned.\nAccording to his financial disclosures, Trump also holds millions of dollars in investments in AI-linked tech companies.\n(FRANCE 24 with AFP)",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "start, Trump said, he expected that it would be China and the"
+    ],
+    [
+     "del",
+     "United States"
+    ],
+    [
+     "ins",
+     "US"
+    ],
+    [
+     "eq",
+     "\"talking as to whether or not we want to put on some"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "said it was important to have \"a safe AI that we can"
+    ],
+    [
+     "del",
+     "trust,\""
+    ],
+    [
+     "ins",
+     "trust\","
+    ],
+    [
+     "eq",
+     "which calls for international regulatory standards. Burnham earlier acknowledged that getting Trump"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.01,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "999da460559995c4-39e70322-a772aa92",
+ "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-16T16:59:55Z",
+ "date": "2026-12-16",
+ "old_title": "Live: Trump says he is not 'corrupt' at G20 summit press conference",
+ "new_title": "Trump says he is not 'corrupt' at G20 summit press conference",
+ "old_text": "Live: Trump says he is not 'corrupt' at G20 summit press conference\nThe G20 organized by Donald Trump ended with the publication of a declaration, signed by almost all member countries, which does not mention the war in Ukraine. The American president defended himself in a press conference as not being \"corrupt\", in response to a question about the concerns of American voters. Follow our liveblog for the latest updates.\nYesterday's key developments:\n- US President Donald Trump urged world leaders at the G20 summit to be \"respectful\" to Russian President Vladimir Putin, who made an appearance remotely through a rare video address.\n- The US and India signed a trade deal on Monday, with Trump describing it as \"one of the biggest\" pacts ever, although the final tariffs on Indian goods remained unclear.\n- Ukrainian President Volodymyr Zelensky was not present at the summit.\n- French President Emmanuel Macron told Putin a \"simple\" way to see sanctions eased is to end the war in Ukraine.\n(FRANCE 24 with AFP, AP and Reuters)",
+ "new_text": "Trump says he is not 'corrupt' at G20 summit press conference\nThe G20 organized by Donald Trump ended with the publication of a declaration, signed by almost all member countries, which does not mention the war in Ukraine. The American president defended himself in a press conference as not being \"corrupt\", in response to a question about the concerns of American voters. Follow our liveblog to see how the day's events unfolded.\nThis liveblog is no longer being updated.\nYesterday's key developments:\n- US President Donald Trump urged world leaders at the G20 summit to be \"respectful\" to Russian President Vladimir Putin, who made an appearance remotely through a rare video address.\n- The US and India signed a trade deal on Monday, with Trump describing it as \"one of the biggest\" pacts ever, although the final tariffs on Indian goods remained unclear.\n- Ukrainian President Volodymyr Zelensky was not present at the summit.\n- French President Emmanuel Macron told Putin a \"simple\" way to see sanctions eased is to end the war in Ukraine.\n(FRANCE 24 with AFP, AP and Reuters)",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "del",
+     "Live:"
+    ],
+    [
+     "eq",
+     "Trump says he is not 'corrupt' at G20 summit press conference The"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "to a question about the concerns of American voters. Follow our liveblog"
+    ],
+    [
+     "del",
+     "for"
+    ],
+    [
+     "ins",
+     "to see how"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "latest updates."
+    ],
+    [
+     "ins",
+     "day's events unfolded. This liveblog is no longer being updated."
+    ],
+    [
+     "eq",
+     "Yesterday's key developments: - US President Donald Trump urged world leaders at"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0983,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9776,
+ "adjudicated_by": "rules"
+}
