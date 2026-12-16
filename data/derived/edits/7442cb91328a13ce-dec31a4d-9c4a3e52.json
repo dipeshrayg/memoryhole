@@ -1,0 +1,80 @@
+{
+ "id": "7442cb91328a13ce-dec31a4d-9c4a3e52",
+ "url": "https://www.abc.net.au/news/2026-12-15/apprentice-bakers-butchers-cooks-age-subsidy-cut-hospitality-/107500488",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-16T02:10:16Z",
+ "date": "2026-12-16",
+ "old_title": "Apprentice bakers and butchers face wage subsidy cuts",
+ "new_title": "Apprentice bakers and butchers face wage subsidy cuts",
+ "old_text": "In short:\nThe federal government is removing bakers, butchers and cooks from the list of apprenticeships eligible for wage subsidies.\nThe scheme is designed to support apprentices training in areas of identified skills shortages.\nWhat's next?\nApprenticeships in occupations including spa and pool building and landscape design will be added to the priority list.\nTrainee bakers, butchers and cooks are on the chopping block as the federal government prepares to overhaul its apprenticeship wage subsidy scheme, in a move the hospitality industry has labelled an act of \"war\".\nSkills and Training Minister Andrew Giles is expected to announce the changes before the end of the year as the government looks to rein in spending and improve the budget bottom line.\nUnder the proposed changes, apprenticeships in occupations including landscape design, electronic equipment trades and spa and pool building will become eligible for taxpayer-funded support, according to sources consulted on the overhaul.\nMeanwhile, apprenticeships for horse trainers, gardeners, boat builders, swim coaches and tour guides are set to lose access to the subsidies.\nThe Australian Restaurant & Café Association (ARCA) said the cuts threatened the future pipeline of Australian cooks, describing the move as \"another devastating attack\" on the industry.\n\"First, they strangled skilled migration through visa processing slowdowns and de-prioritisation,\" CEO Wes Lambert said.\n\"Then they tightened working holiday maker settings and restricted international student numbers.\n\"Now they are pulling the rug out from underneath businesses trying to train Australian workers.\"\nSubsidy to stay the same for those who make the list\nWhile the occupations eligible for subsidies are changing, the payment amounts will remain the same.\nApprentices in housing construction and energy sectors will continue to receive $10,000, with employers receiving $4,000, while apprentices and employers in all other eligible occupations will each receive $2,500.\nApprentices who begin their training before their occupation is removed from the list will remain eligible for the wage subsidy.\nThe overhaul also introduces two new categories of priority occupations, designed to encourage more apprentices into roles supporting First Nations communities and women's participation in the workforce.\nUnder the changes, apprentices training for roles including youth and family services could qualify for wage subsidies even where no skills shortage has been identified.\nOccupations prioritised under the women's participation category will be determined by the proportion of women working in those fields.\nEarly childhood education and hairdressing are among the top three occupations for female apprenticeship commencements.\nIn a statement, a government spokesperson said next year's priority list had not yet been released, but that any changes \"must reflect national priorities, and the need to be responsible and targeted in government spending\".",
+ "new_text": "In short:\nThe federal government is removing bakers, butchers and cooks from the list of apprenticeships eligible for wage subsidies.\nThe scheme is designed to support apprentices training in areas of identified skills shortages.\nWhat's next?\nApprenticeships in occupations including spa and pool building and landscape design will be added to the priority list.\nTrainee bakers, butchers and cooks are on the chopping block as the federal government prepares to overhaul its apprenticeship wage subsidy scheme, in a move the hospitality industry has labelled an act of \"war\".\nSkills and Training Minister Andrew Giles is expected to announce the changes before the end of the year as the government looks to rein in spending and improve the budget bottom line.\nUnder the proposed changes, apprenticeships in occupations including landscape design, electronic equipment trades and spa and pool building will become eligible for taxpayer-funded support, according to sources consulted on the overhaul.\nMeanwhile, apprenticeships for horse trainers, gardeners, boat builders, swim coaches and tour guides are set to lose access to the subsidies.\nThe Australian Restaurant & Café Association (ARCA) said the cuts threatened the future pipeline of Australian cooks, describing the move as \"another devastating attack\" on the industry.\n\"First, they strangled skilled migration through visa processing slowdowns and deprioritisation,\" CEO Wes Lambert said.\n\"Then they tightened working holiday-maker settings and restricted international student numbers.\n\"Now they are pulling the rug out from underneath businesses trying to train Australian workers.\"\nSubsidy to stay the same for those who make the list\nWhile the occupations eligible for subsidies are changing, the payment amounts will remain the same.\nApprentices in housing construction and energy sectors will continue to receive $10,000, with employers receiving $4,000, while apprentices and employers in all other eligible occupations will each receive $2,500.\nApprentices who begin their training before their occupation is removed from the list will remain eligible for the wage subsidy.\nThe overhaul also introduces two new categories of priority occupations, designed to encourage more apprentices into roles supporting First Nations communities and women's participation in the workforce.\nUnder the changes, apprentices training for roles including youth and family services could qualify for wage subsidies even where no skills shortage has been identified.\nOccupations prioritised under the women's participation category will be determined by the proportion of women working in those fields.\nEarly childhood education and hairdressing are among the top three occupations for female apprenticeship commencements.\nOpposition leader Angus Taylor labelled the overhaul \"extraordinary\".\n\"Butchers, cooks, bakers ... these are the people who feed this nation, and the government has decided to starve them of apprentices,\" he said.\n\"Only this government could be so insensitive and so hard of hearing when it comes to small business people as to think that was a smart idea\".\nIn a statement, a government spokesperson said next year's priority list had not yet been released, but that any changes \"must reflect national priorities, and the need to be responsible and targeted in government spending\".",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "the industry. \"First, they strangled skilled migration through visa processing slowdowns and"
+    ],
+    [
+     "del",
+     "de-prioritisation,\""
+    ],
+    [
+     "ins",
+     "deprioritisation,\""
+    ],
+    [
+     "eq",
+     "CEO Wes Lambert said. \"Then they tightened working"
+    ],
+    [
+     "del",
+     "holiday maker"
+    ],
+    [
+     "ins",
+     "holiday-maker"
+    ],
+    [
+     "eq",
+     "settings and restricted international student numbers. \"Now they are pulling the rug"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "and hairdressing are among the top three occupations for female apprenticeship commencements."
+    ],
+    [
+     "ins",
+     "Opposition leader Angus Taylor labelled the overhaul \"extraordinary\". \"Butchers, cooks, bakers ... these are the people who feed this nation, and the government has decided to starve them of apprentices,\" he said. \"Only this government could be so insensitive and so hard of hearing when it comes to small business people as to think that was a smart idea\"."
+    ],
+    [
+     "eq",
+     "In a statement, a government spokesperson said next year's priority list had"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1465,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.45,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

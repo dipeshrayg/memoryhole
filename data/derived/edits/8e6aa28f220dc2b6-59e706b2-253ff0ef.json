@@ -1,0 +1,88 @@
+{
+ "id": "8e6aa28f220dc2b6-59e706b2-253ff0ef",
+ "url": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-16T02:09:29Z",
+ "date": "2026-12-16",
+ "old_title": "EU sanctions top Rwandan mining CEO over DRC mineral trafficking",
+ "new_title": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
+ "old_text": "EU sanctions top Rwandan mining CEO over DRC mineral trafficking\nIssued on:\nIn tonight's edition, the head of Rwanda's mines board is hit by EU sanctions over the trade in minerals trafficked from rebel-occupied areas of DRC. Also, UNESCO and Google have put out what they call the first toolkit to help creators use AI responsibly. And the Kivu Fashion Week took place this weekend, combining messages of peace with awareness-raising efforts regarding the fight against Ebola.",
+ "new_text": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking\nIssued on:\nIn tonight's edition: The head of Rwanda's mines board is hit by EU sanctions over the trade in minerals trafficked from rebel-occupied areas of DR Congo. Also, UNESCO and Google have put out what they call the first toolkit to help creators use AI responsibly. Plus Kivu Fashion Week took place this weekend, combining messages of peace with awareness-raising efforts regarding the fight against Ebola.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "EU sanctions top Rwandan mining CEO over"
+    ],
+    [
+     "del",
+     "DRC"
+    ],
+    [
+     "ins",
+     "DR Congo"
+    ],
+    [
+     "eq",
+     "mineral trafficking Issued on: In tonight's"
+    ],
+    [
+     "del",
+     "edition, the"
+    ],
+    [
+     "ins",
+     "edition: The"
+    ],
+    [
+     "eq",
+     "head of Rwanda's mines board is hit by EU sanctions over the trade in minerals trafficked from rebel-occupied areas of"
+    ],
+    [
+     "del",
+     "DRC."
+    ],
+    [
+     "ins",
+     "DR Congo."
+    ],
+    [
+     "eq",
+     "Also, UNESCO and Google have put out what they call the first toolkit to help creators use AI responsibly."
+    ],
+    [
+     "del",
+     "And the"
+    ],
+    [
+     "ins",
+     "Plus"
+    ],
+    [
+     "eq",
+     "Kivu Fashion Week took place this weekend, combining messages of peace with awareness-raising efforts regarding the fight against Ebola."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1688,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.723,
+ "similarity": 0.9661,
+ "adjudicated_by": "rules"
+}

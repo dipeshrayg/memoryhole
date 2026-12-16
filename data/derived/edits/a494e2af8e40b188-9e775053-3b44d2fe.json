@@ -1,0 +1,68 @@
+{
+ "id": "a494e2af8e40b188-9e775053-3b44d2fe",
+ "url": "https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-16T02:09:27Z",
+ "date": "2026-12-16",
+ "old_title": "BP inks $3.6 billion deal to exit North Sea production",
+ "new_title": "BP inks $3.6 billion deal to exit North Sea oil production",
+ "old_text": "BP inks $3.6 billion deal to exit North Sea production\nIssued on:\nEnergy giant BP has agreed to sell its North Sea business to British-based Serica Energy for up to $3.6 billion. Once completed, the sale will mark BP's historic exit from UK waters. The company spearheaded offshore development in the 1960s. Also in the segment, the EU has slapped new sanctions on Iran over cyberattacks on fridges and freezers that caused tonnes of food to spoil.",
+ "new_text": "BP inks $3.6 billion deal to exit North Sea oil production\nIssued on:\nBritish energy giant BP has agreed to sell its North Sea oil business to British-based Serica Energy for up to $3.6 billion. Once completed, the sale will mark BP's historic exit from UK waters. The company spearheaded offshore development in the 1960s. Also in the segment, the EU has slapped new sanctions on Iran over cyberattacks on fridges and freezers that caused tonnes of food to spoil.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "BP inks $3.6 billion deal to exit North Sea"
+    ],
+    [
+     "ins",
+     "oil"
+    ],
+    [
+     "eq",
+     "production Issued on:"
+    ],
+    [
+     "del",
+     "Energy"
+    ],
+    [
+     "ins",
+     "British energy"
+    ],
+    [
+     "eq",
+     "giant BP has agreed to sell its North Sea"
+    ],
+    [
+     "ins",
+     "oil"
+    ],
+    [
+     "eq",
+     "business to British-based Serica Energy for up to $3.6 billion. Once completed,"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0649,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9799,
+ "adjudicated_by": "rules"
+}

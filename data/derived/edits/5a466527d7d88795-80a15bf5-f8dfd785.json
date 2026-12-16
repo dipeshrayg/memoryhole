@@ -1,0 +1,100 @@
+{
+ "id": "5a466527d7d88795-80a15bf5-f8dfd785",
+ "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+ "domain": "www.theguardian.com",
+ "source": "The Guardian",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-16T02:06:12Z",
+ "date": "2026-12-16",
+ "old_title": "Morocco appoints first ambassador to Israel to deepen ties",
+ "new_title": "Morocco appoints first ambassador to Israel to deepen ties",
+ "old_text": "Morocco's King Mohammed VI appointed Zineb Bentahila as the country's first ambassador to Israel on Monday, the royal palace said, marking another step toward closer ties between the countries just days after Israel swore in a new government.\n\"This is an exciting event for all citizens of Israel, particularly for those with roots in Morocco,\" said Israeli prime minister Gadi Eisenkot, who took office on Thursday and is himself the son of Moroccan Jewish ‌immigrants.\nIsraelis of Moroccan ‌descent form one of Israel's largest communities with roots in ‌the Arab world.\nEisenkot thanked the Moroccan king for what he called a historic decision, saying it offered \"an opportunity to write a new chapter in relations between the countries\".\nIsrael and Morocco agreed months ago to upgrade diplomatic ties including ‌opening embassies and appointing ambassadors.\nAn Israeli foreign ministry spokesperson told Reuters that Bentahila was Morocco's first ambassador to Israel and that prior to her appointment diplomatic representation was conducted through liaison offices.\nMorocco was one of four Arab countries - along with the United Arab Emirates, Bahrain and Sudan - to move towards normalizing relations with Israel in 2020 under US-brokered accords.\nIsrael separately has peace treaties with Egypt and Jordan.\nThe deals raised concerns among Palestinians about the future ‌of a longstanding pan-Arab position that calls for Israeli withdrawal from occupied territory and acceptance of Palestinian statehood, in return for normal relations with Arab countries.\nOn Monday the Israeli military said it struck \"underground infrastructure\" it said was being used by the Lebanese militant group Hezbollah in ‌eastern Lebanon's ‌Bekaa.\nIt said the ‌strike was carried out after it identified \"activity\" by the ‌militant group at the sites.\nThe strike was the first on the area since Eisenkot took office on ‌Thursday.",
+ "new_text": "Morocco's King Mohammed VI appointed Zineb Bentahila as the country's first ambassador to Israel on Monday, the royal palace said, marking another step toward closer ties between the countries just days after Israel swore in a new government.\n\"This is an exciting event for all citizens of Israel, particularly for those with roots in Morocco,\" said the Israeli prime minister, Gadi Eisenkot, who took office on Thursday and is himself the son of Moroccan Jewish ‌immigrants.\nIsraelis of Moroccan ‌descent form one of Israel's largest communities with roots in ‌the Arab world.\nEisenkot thanked the Moroccan king for what he called a historic decision, saying it offered \"an opportunity to write a new chapter in relations between the countries\".\nIsrael and Morocco agreed months ago to upgrade diplomatic ties including ‌opening embassies and appointing ambassadors.\nAn Israeli foreign ministry spokesperson told Reuters that Bentahila was Morocco's first ambassador to Israel and that before her appointment diplomatic representation was conducted through liaison offices.\nMorocco was one of four Arab countries - along with the United Arab Emirates, Bahrain and Sudan - to move towards normalizing relations with Israel in 2020 under US-brokered accords.\nIsrael separately has peace treaties with Egypt and Jordan.\nThe deals raised concerns among Palestinians about the future ‌of a longstanding pan-Arab position that calls for Israeli withdrawal from occupied territory and acceptance of Palestinian statehood, in return for normal relations with Arab countries.\nOn Monday the Israeli military said it struck \"underground infrastructure\" it said was being used by the Lebanese militant group Hezbollah in ‌eastern Lebanon's ‌Bekaa valley.\nIt said the ‌strike was carried out after it identified \"activity\" by the ‌militant group at the sites.\nThe strike was the first on the area since Eisenkot took office on ‌Thursday.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "all citizens of Israel, particularly for those with roots in Morocco,\" said"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "Israeli prime"
+    ],
+    [
+     "del",
+     "minister"
+    ],
+    [
+     "ins",
+     "minister,"
+    ],
+    [
+     "eq",
+     "Gadi Eisenkot, who took office on Thursday and is himself the son"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "told Reuters that Bentahila was Morocco's first ambassador to Israel and that"
+    ],
+    [
+     "del",
+     "prior to"
+    ],
+    [
+     "ins",
+     "before"
+    ],
+    [
+     "eq",
+     "her appointment diplomatic representation was conducted through liaison offices. Morocco was one"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "was being used by the Lebanese militant group Hezbollah in ‌eastern Lebanon's"
+    ],
+    [
+     "del",
+     "‌Bekaa."
+    ],
+    [
+     "ins",
+     "‌Bekaa valley."
+    ],
+    [
+     "eq",
+     "It said the ‌strike was carried out after it identified \"activity\" by"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0307,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9984,
+ "adjudicated_by": "rules"
+}

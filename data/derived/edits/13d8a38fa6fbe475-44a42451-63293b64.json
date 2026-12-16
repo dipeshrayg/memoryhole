@@ -1,0 +1,68 @@
+{
+ "id": "13d8a38fa6fbe475-44a42451-63293b64",
+ "url": "https://www.abc.net.au/news/2026-12-15/man-allegedly-assaulted-officers-adelaide-city-watch-house/107500630",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-16T02:10:18Z",
+ "date": "2026-12-16",
+ "old_title": "Man charged after allegedly biting and spitting at SA Police officers",
+ "new_title": "Man charged after allegedly biting and spitting at SA Police officers",
+ "old_text": "A man has been charged after allegedly spitting at and biting nine police officers and security officers at the Adelaide City Watch House.\nThe 41-year-old man of no fixed address was arrested for disorderly behaviour and an outstanding warrant at 12:40pm on Friday.\nThe arrest took place on Gilbert Street in the CBD before the man was taken to the City Watch House.\nPolice will allege the man became aggressive and repeatedly spat at and bit officers at the custody facility.\nSeven police officers and two police security officers required medical treatment.\nThe man is expected to face the Adelaide Magistrates Court today, charged with nine counts of assaulting prescribed emergency workers.",
+ "new_text": "A man has been charged after allegedly spitting at and biting nine police officers and security officers at the Adelaide City Watch House.\nThe 41-year-old man of no fixed address was arrested for disorderly behaviour and an outstanding warrant at 12:40pm on Friday.\nThe arrest took place on Gilbert Street in the CBD before the man was taken to the City Watch House.\nPolice will allege the man became aggressive and repeatedly spat at and bit officers at the custody facility.\nSeven police officers and two police security officers required medical treatment.\nPolice said the man was charged with nine counts of assaulting prescribed emergency workers.\nThe man appeared in the Adelaide Magistrates Court today where it heard some of the counts may be dropped with two counts remaining.\nThe matter was adjourned until tomorrow to discuss bail.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "facility. Seven police officers and two police security officers required medical treatment."
+    ],
+    [
+     "del",
+     "The"
+    ],
+    [
+     "ins",
+     "Police said the"
+    ],
+    [
+     "eq",
+     "man"
+    ],
+    [
+     "del",
+     "is expected to face the Adelaide Magistrates Court today,"
+    ],
+    [
+     "ins",
+     "was"
+    ],
+    [
+     "eq",
+     "charged with nine counts of assaulting prescribed emergency workers."
+    ],
+    [
+     "ins",
+     "The man appeared in the Adelaide Magistrates Court today where it heard some of the counts may be dropped with two counts remaining. The matter was adjourned until tomorrow to discuss bail."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.4107,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.465,
+ "similarity": 0.9675,
+ "adjudicated_by": "rules"
+}
