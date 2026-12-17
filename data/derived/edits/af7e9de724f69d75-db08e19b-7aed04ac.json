@@ -1,0 +1,128 @@
+{
+ "id": "af7e9de724f69d75-db08e19b-7aed04ac",
+ "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+ "domain": "arstechnica.com",
+ "source": "Ars Technica",
+ "country": "United States",
+ "category": "technology",
+ "lang": "en",
+ "detected_at": "2026-12-17T13:01:44Z",
+ "date": "2026-12-17",
+ "old_title": "Everyone's pivoting to military space-except this deep space startup",
+ "new_title": "Everyone's pivoting to military space-except this deep space startup",
+ "old_text": "Lauren Lyons has worked for many of the space industry's best-known launch startups. She spent five years at SpaceX in the 2010s, becoming one of the first people to appear on the company's popular Falcon 9 webcasts. She also had stints at Blue Origin and Firefly Aerospace.\nDuring that time, she worked on rockets and spacecraft and thought a lot about the future she personally wanted to build. She watched much of the space industry pivot toward chasing national defense funding as the Pentagon sought increasingly larger budgets for the Space Force, dwarfing that of NASA. And she saw her country, the United States, becoming a more hostile, less friendly place.\n\"I got down about the state of the world,\" she said in an interview.\nThe best way to change her world, she decided, was to change the people around her. So in January of this year she founded a company, called Lore Space, to create a workplace where people can come into the office and feel a sense of dignity. As for the company's mission, she wanted to do something that was peaceful involving space. That meant science.\n\"Even when countries are beefing, the scientists are still talking to one another,\" she said.\nAnd so the purpose of Lore Space became to see whether commercial space could bring its revolution to deep space exploration and still make a profit.\nStarting out with a YOLO mission to Mars\nDuring the first few months of Lore Space, Lyons and a few friends worked on developing spacecraft concepts that would solve what she saw as two of the biggest bottlenecks preventing exploration of the Solar System: getting a spacecraft all the way to its destination safely, and getting valuable data back. With Lore Space, she wants to break the cycle of deep space missions: They're too expensive to fail, so every spacecraft is bespoke, which in turn makes them more expensive.",
+ "new_text": "Lauren Lyons has worked for many of the space industry's best-known launch startups. She spent five years at SpaceX in the 2010s, becoming one of the first people to appear on the company's popular Falcon 9 webcasts. She also had stints at Blue Origin and Firefly Aerospace.\nDuring that time, she worked on rockets and spacecraft and thought a lot about the future she personally wanted to build. She watched much of the space industry pivot toward chasing national defense funding as the Pentagon sought increasingly larger budgets for the Space Force, dwarfing NASA's. And she saw her country, the United States, becoming a more hostile, less friendly place.\n\"I got down about the state of the world,\" she said in an interview.\nThe best way to change her world, she decided, was to change the people around her. So in January of this year, she founded a company called Lore Space to create a workplace where people can come into the office and feel a sense of dignity. As for the company's mission, she wanted to do something that was peaceful involving space. That meant science.\n\"Even when countries are beefing, the scientists are still talking to one another,\" she said.\nAnd so the purpose of Lore Space became to see whether commercial space could bring its revolution to deep space exploration and still make a profit.\nStarting out with a YOLO mission to Mars\nDuring the first few months of Lore Space, Lyons and a few friends worked on developing spacecraft concepts that would solve what she saw as two of the biggest bottlenecks preventing exploration of the Solar System: getting a spacecraft all the way to its destination safely and bringing valuable data back. With Lore Space, she wants to break the cycle of deep space missions: They're too expensive to fail, so every spacecraft is bespoke, which in turn makes them more expensive.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "as the Pentagon sought increasingly larger budgets for the Space Force, dwarfing"
+    ],
+    [
+     "del",
+     "that of NASA."
+    ],
+    [
+     "ins",
+     "NASA's."
+    ],
+    [
+     "eq",
+     "And she saw her country, the United States, becoming a more hostile,"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "was to change the people around her. So in January of this"
+    ],
+    [
+     "del",
+     "year"
+    ],
+    [
+     "ins",
+     "year,"
+    ],
+    [
+     "eq",
+     "she founded a"
+    ],
+    [
+     "del",
+     "company,"
+    ],
+    [
+     "ins",
+     "company"
+    ],
+    [
+     "eq",
+     "called Lore"
+    ],
+    [
+     "del",
+     "Space,"
+    ],
+    [
+     "ins",
+     "Space"
+    ],
+    [
+     "eq",
+     "to create a workplace where people can come into the office and"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "the Solar System: getting a spacecraft all the way to its destination"
+    ],
+    [
+     "del",
+     "safely,"
+    ],
+    [
+     "ins",
+     "safely"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "getting"
+    ],
+    [
+     "ins",
+     "bringing"
+    ],
+    [
+     "eq",
+     "valuable data back. With Lore Space, she wants to break the cycle"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0439,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9949,
+ "adjudicated_by": "rules"
+}

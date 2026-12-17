@@ -1,0 +1,112 @@
+{
+ "id": "ae94c54a9f921d11-27116f53-87ff5d83",
+ "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Business",
+ "country": "United Kingdom",
+ "category": "finance",
+ "lang": "en",
+ "detected_at": "2026-12-17T12:55:23Z",
+ "date": "2026-12-17",
+ "old_title": "Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri",
+ "new_title": "Evri faces fraud investigation over alleged underpayment of drivers",
+ "old_text": "Senior staff at the courier firm Evri have been accused of ripping off hundreds of delivery drivers to boost the company's revenues, as a fraud investigation was launched and two staff arrested.\nTwo male staff members are claimed to have deliberately categorised parcels incorrectly, meaning drivers would have been paid less than they should have to deliver them.\nTwo men have been arrested and the Serious Fraud Office (SFO) has launched an investigation into whether Evri failed to prevent the alleged offences.\nIt is understood the company's revenues could have been inflated by hundreds of millions of pounds, while its drivers lost out.\nTwenty-five SFO staff, supported by the National Crime Agency and regional police forces, were involved in an operation at the company's headquarters in Leeds, West Yorkshire, on Wednesday morning, where Evri had to provide material relevant to the investigation.\nEvri drivers' pay depends partly on the size and weight of the parcels they deliver. It is alleged the two managers charged retailers the usual rate for sending parcels before deliberately categorising them by the wrong weight and size, meaning drivers were paid less while the company pocketed the margin.\nThe SFO is investigating whether Evri failed to prevent the alleged fraud, under the failure to prevent fraud offence in the Economic Crime and Corporate Transparency Act 2023. It is thought to be the first public example of an investigation into this offence.\nAn Evri spokesperson said: \"We take this matter extremely seriously and will engage fully with the Serious Fraud Office in relation to its inquiries. As this is an ongoing matter, we cannot comment further at this stage. Our priority remains delivering the service our clients and customers rely on.\"\nAccording to the company's website, an Evri courier can earn between £15 and £18 an hour, with pay driven by \"volume and efficiency\".\nDrivers are self-employed and can increase their earnings by taking on higher parcel volumes. Evri says its drivers deliver about 75 parcels each a day on average.\nThe SFO's director of operations, Emma Luxton, said: \"These are serious allegations that parcels have been fraudulently miscategorised on a large scale to boost revenue while hundreds of couriers lost out. Today's action marks a significant step forward for our investigation.\"\nThe investigation comes at one of the busiest times of year for delivery firms such as Evri, which promotes itself as the largest parcel courier company in the UK, delivering more than 1bn items every year. It employs about 12,000 people and relies on 30,000 self-employed couriers and drivers.\nFounded in Yorkshire in 1974, Evri has a network of more than 14,000 ParcelShops and lockers, as well as more than 500 delivery hubs, depots and units. More than 9,000 of its ParcelShops are based within local firms across the UK, while thousands of Post Offices also offer Evri services.\nThe group, previously part of the Hermes parcel group, was bought by the US private equity firm Apollo for about £2.7bn in 2024 and merged with DHL eCommerce UK in 2025.",
+ "new_text": "Senior staff at the courier firm Evri have been accused of ripping off hundreds of delivery drivers to boost the company's revenues as a fraud investigation was launched and two staff arrested.\nTwo male staff members are claimed to have deliberately categorised parcels incorrectly, meaning drivers would have been paid less than they should have to deliver them.\nTwo men have been arrested and the Serious Fraud Office (SFO) has launched an investigation into whether Evri failed to prevent the alleged offences.\nIt is understood the company's revenues could have been inflated by hundreds of millions of pounds, while its drivers lost out.\nTwenty-five SFO staff, supported by the National Crime Agency and regional police forces, were involved in an operation at Evri's headquarters in Leeds, West Yorkshire, on Wednesday, where the company had to provide material relevant to the investigation.\nEvri drivers' pay depends partly on the size and weight of the parcels they deliver. It is alleged the two managers charged retailers the usual rate for sending parcels before deliberately categorising them by the wrong weight and size, meaning drivers were paid less while the company pocketed the margin.\nThe SFO is investigating whether Evri failed to prevent the alleged fraud, under the failure to prevent fraud offence in the Economic Crime and Corporate Transparency Act 2023. It is thought to be the first public example of an investigation into this offence.\nAn Evri spokesperson said: \"We take this matter extremely seriously and will engage fully with the Serious Fraud Office in relation to its inquiries. As this is an ongoing matter, we cannot comment further at this stage. Our priority remains delivering the service our clients and customers rely on.\"\nAccording to the company's website, an Evri courier can earn between £15 and £18 an hour, with pay driven by \"volume and efficiency\".\nDrivers are self-employed and can increase their earnings by taking on higher parcel volumes. Evri says its drivers deliver about 75 parcels each a day on average.\nThe SFO's director of operations, Emma Luxton, said: \"These are serious allegations that parcels have been fraudulently miscategorised on a large scale to boost revenue while hundreds of couriers lost out. Today's action marks a significant step forward for our investigation.\"\nNicola Savage, the national officer at the GMB union, said: \"If these allegations are true, it's scandalous individuals are trying to line their own pockets at the expense of hard-up couriers.\"\nThe investigation comes at one of the busiest times of year for delivery firms such as Evri, which promotes itself as the largest parcel courier company in the UK, delivering more than 1bn items every year. It employs about 12,000 people and relies on 30,000 self-employed couriers and drivers.\nFounded in Yorkshire in 1974, Evri has a network of more than 14,000 ParcelShops and lockers, as well as more than 500 delivery hubs, depots and units. More than 9,000 of its ParcelShops are based within local firms across the UK, while thousands of Post Offices also offer Evri services.\nThe group, previously part of the Hermes parcel group, was bought by the US private equity firm Apollo for about £2.7bn in 2024 and merged with DHL eCommerce UK in 2025.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "accused of ripping off hundreds of delivery drivers to boost the company's"
+    ],
+    [
+     "del",
+     "revenues,"
+    ],
+    [
+     "ins",
+     "revenues"
+    ],
+    [
+     "eq",
+     "as a fraud investigation was launched and two staff arrested. Two male"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Crime Agency and regional police forces, were involved in an operation at"
+    ],
+    [
+     "del",
+     "the company's"
+    ],
+    [
+     "ins",
+     "Evri's"
+    ],
+    [
+     "eq",
+     "headquarters in Leeds, West Yorkshire, on"
+    ],
+    [
+     "del",
+     "Wednesday morning,"
+    ],
+    [
+     "ins",
+     "Wednesday,"
+    ],
+    [
+     "eq",
+     "where"
+    ],
+    [
+     "del",
+     "Evri"
+    ],
+    [
+     "ins",
+     "the company"
+    ],
+    [
+     "eq",
+     "had to provide material relevant to the investigation. Evri drivers' pay depends"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "lost out. Today's action marks a significant step forward for our investigation.\""
+    ],
+    [
+     "ins",
+     "Nicola Savage, the national officer at the GMB union, said: \"If these allegations are true, it's scandalous individuals are trying to line their own pockets at the expense of hard-up couriers.\""
+    ],
+    [
+     "eq",
+     "The investigation comes at one of the busiest times of year for"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0832,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.15,
+ "similarity": 0.9964,
+ "adjudicated_by": "rules"
+}

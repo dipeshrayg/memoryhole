@@ -1,0 +1,292 @@
+{
+ "id": "c3bc46386a981517-86f35f32-a6cf2cee",
+ "url": "https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-17T12:48:07Z",
+ "date": "2026-12-17",
+ "old_title": "Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'",
+ "new_title": "Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'",
+ "old_text": "In short:\nJensen Huang has told a classified US House hearing he had affairs with multiple women.\nThe disclosures come as he battles to remain as chief executive of Nvidia amid governance concerns and after allegations he had an affair with a Chinese spy.\nMr Huang's spokesperson says his testimony to a public committee earlier this month remains accurate.\nNvidia chief executive Jensen Huang admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week, multiple US news outlets are reporting.\nThe latest disclosures are likely to intensify scrutiny of Mr Huang's suitability to lead Nvidia, just weeks after the chipmaker reinstated him as chief executive following pressure from US President Donald Trump on its board.\nThe New York Attorney General is investigating what Nvidia's board and executives knew about Mr Huang's extramarital affairs and his dealings with a customer US officials suspected of smuggling AI chips to China, the Wall Street Journal has reported.\n\"After Huang's return, no news would have been good news,\" said Josh Gilbert, lead analyst at trading platform eToro.\n\"Right now, questions are arriving much faster than the answers, and I'd say it feels like the market is questioning whether bringing Jensen back was the right call, with the rally that followed Huang's return now wiped out completely.\"\nMr Huang's resignation in November followed revelations of extramarital affairs involving Alice Huang and Kimberly Powell, Nvidia's vice president of healthcare.\nReuters subsequently reported, citing two people familiar with the matter, that Mr Huang had also had an intimate relationship with another Nvidia employee.\nThe New York Times reported on Tuesday, citing people familiar with his classified testimony to the House Intelligence Committee, that Mr Huang acknowledged having sex with a woman in Taiwan and at least one other foreign woman.\nPeople briefed on the presentation did not offer a time frame for when those affairs occurred but said Mr Huang left the impression they were not long-term, and that he offered few details, according to the NYT report.\n\"Jensen Huang's HFAC testimony that he did not have other affairs with foreign nationals after 2023 is accurate. None of his congressional testimony contradicts that,\" a spokesperson for Mr Huang said, referring to the chief executive's testimony to the House Foreign Affairs Committee earlier this month.\nThe affair with Alice Huang drew scrutiny in Washington because she previously served as chief executive of Megaspeed, a Singapore-based Nvidia customer under investigation by US and Singaporean authorities over suspected smuggling of Nvidia chips to China.\nSome US officials have accused Alice Huang of having links to Chinese intelligence. Beijing has denied the allegations, while Reuters could not reach her for comment.\nMr Huang faced hours of questioning by members of the US House in early December about his relationship with Alice Huang and Nvidia's knowledge of advanced AI chips being diverted to China despite US export restrictions.\nRepublican lawmakers subsequently questioned his credibility on national security matters.\nLawmakers pressed Mr Huang in both open and closed-door settings about whether Alice Huang had access to his phone and laptop during their encounters and why he had not reported the relationship to authorities despite holding a security clearance.\nMr Huang said he had been advised against reporting the relationship but acknowledged making mistakes and pledged to take greater care to safeguard his devices.\nReuters",
+ "new_text": "In short:\nJensen Huang has told a classified US House hearing he had affairs with multiple women.\nHe is battling to remain as chief executive of Nvidia amid governance concerns and after allegations he had an affair with a Chinese spy.\nMr Huang's spokesperson says his testimony to a public committee earlier this month remains accurate.\nNvidia chief executive Jensen Huang has told a classified congressional hearing he had multiple affairs with foreign nationals, multiple US news outlets are reporting.\nThe latest disclosures are likely to intensify scrutiny of Mr Huang's suitability to lead Nvidia, just weeks after the chip maker reinstated him as chief executive following pressure from US President Donald Trump on its board.\nThe New York attorney-general is investigating what Nvidia's board and executives knew about Mr Huang's extramarital affairs and his dealings with a customer US officials suspected of smuggling AI chips to China, the Wall Street Journal has reported.\n\"After Huang's return, no news would have been good news,\" said Josh Gilbert, lead analyst at trading platform eToro.\n\"Right now, questions are arriving much faster than the answers, and I'd say it feels like the market is questioning whether bringing Jensen back was the right call, with the rally that followed Huang's return now wiped out completely.\"\nMr Huang's resignation in November followed revelations of extramarital affairs involving Alice Huang (no relation) and Kimberly Powell, Nvidia's vice-president of health care.\nReuters subsequently reported, citing two people familiar with the matter, that Mr Huang had also had an intimate relationship with another Nvidia employee.\nThe New York Times reported on Tuesday, citing people familiar with his classified testimony to the House Intelligence Committee last week, that Mr Huang acknowledged having sex with a woman in Taiwan and at least one other foreign woman.\nPeople briefed on the presentation did not offer a timeframe for when those affairs occurred but said Mr Huang left the impression they were not long-term, and that he offered few details, according to the NYT report.\n\"Jensen Huang's HFAC testimony that he did not have other affairs with foreign nationals after 2023 is accurate. None of his congressional testimony contradicts that,\" a spokesperson for Mr Huang said, referring to the chief executive's testimony to the House Foreign Affairs Committee earlier this month.\nThe affair with Ms Huang drew scrutiny in Washington because she previously served as chief executive of Megaspeed, a Singapore-based Nvidia customer under investigation by US and Singaporean authorities over suspected smuggling of Nvidia chips to China.\nSome US officials have accused Ms Huang of having links to Chinese intelligence. Beijing has denied the allegations, while Reuters could not reach her for comment.\nMr Huang faced hours of questioning by members of the US House in early December about his relationship with Ms Huang and Nvidia's knowledge of advanced AI chips being diverted to China despite US export restrictions.\nRepublicans subsequently questioned his credibility on national security matters.\nMembers of Congress pressed Mr Huang in both open and closed-door settings about whether Ms Huang had access to his phone and laptop during their encounters and why he had not reported the relationship to authorities despite holding a security clearance.\nMr Huang said he had been advised against reporting the relationship but acknowledged making mistakes and pledged to take greater care to safeguard his devices.\nReuters",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "told a classified US House hearing he had affairs with multiple women."
+    ],
+    [
+     "del",
+     "The disclosures come as he battles"
+    ],
+    [
+     "ins",
+     "He is battling"
+    ],
+    [
+     "eq",
+     "to remain as chief executive of Nvidia amid governance concerns and after"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "public committee earlier this month remains accurate. Nvidia chief executive Jensen Huang"
+    ],
+    [
+     "del",
+     "admitted to having"
+    ],
+    [
+     "ins",
+     "has told a classified congressional hearing he had"
+    ],
+    [
+     "eq",
+     "multiple affairs with foreign"
+    ],
+    [
+     "del",
+     "nationals during a classified congressional hearing last week,"
+    ],
+    [
+     "ins",
+     "nationals,"
+    ],
+    [
+     "eq",
+     "multiple US news outlets are reporting. The latest disclosures are likely to"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "scrutiny of Mr Huang's suitability to lead Nvidia, just weeks after the"
+    ],
+    [
+     "del",
+     "chipmaker"
+    ],
+    [
+     "ins",
+     "chip maker"
+    ],
+    [
+     "eq",
+     "reinstated him as chief executive following pressure from US President Donald Trump on its board. The New York"
+    ],
+    [
+     "del",
+     "Attorney General"
+    ],
+    [
+     "ins",
+     "attorney-general"
+    ],
+    [
+     "eq",
+     "is investigating what Nvidia's board and executives knew about Mr Huang's extramarital"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Huang's resignation in November followed revelations of extramarital affairs involving Alice Huang"
+    ],
+    [
+     "ins",
+     "(no relation)"
+    ],
+    [
+     "eq",
+     "and Kimberly Powell, Nvidia's"
+    ],
+    [
+     "del",
+     "vice president"
+    ],
+    [
+     "ins",
+     "vice-president"
+    ],
+    [
+     "eq",
+     "of"
+    ],
+    [
+     "del",
+     "healthcare."
+    ],
+    [
+     "ins",
+     "health care."
+    ],
+    [
+     "eq",
+     "Reuters subsequently reported, citing two people familiar with the matter, that Mr"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Tuesday, citing people familiar with his classified testimony to the House Intelligence"
+    ],
+    [
+     "del",
+     "Committee,"
+    ],
+    [
+     "ins",
+     "Committee last week,"
+    ],
+    [
+     "eq",
+     "that Mr Huang acknowledged having sex with a woman in Taiwan and"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "other foreign woman. People briefed on the presentation did not offer a"
+    ],
+    [
+     "del",
+     "time frame"
+    ],
+    [
+     "ins",
+     "timeframe"
+    ],
+    [
+     "eq",
+     "for when those affairs occurred but said Mr Huang left the impression"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "to the House Foreign Affairs Committee earlier this month. The affair with"
+    ],
+    [
+     "del",
+     "Alice"
+    ],
+    [
+     "ins",
+     "Ms"
+    ],
+    [
+     "eq",
+     "Huang drew scrutiny in Washington because she previously served as chief executive"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "suspected smuggling of Nvidia chips to China. Some US officials have accused"
+    ],
+    [
+     "del",
+     "Alice"
+    ],
+    [
+     "ins",
+     "Ms"
+    ],
+    [
+     "eq",
+     "Huang of having links to Chinese intelligence. Beijing has denied the allegations,"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "members of the US House in early December about his relationship with"
+    ],
+    [
+     "del",
+     "Alice"
+    ],
+    [
+     "ins",
+     "Ms"
+    ],
+    [
+     "eq",
+     "Huang and Nvidia's knowledge of advanced AI chips being diverted to China despite US export restrictions."
+    ],
+    [
+     "del",
+     "Republican lawmakers"
+    ],
+    [
+     "ins",
+     "Republicans"
+    ],
+    [
+     "eq",
+     "subsequently questioned his credibility on national security matters."
+    ],
+    [
+     "del",
+     "Lawmakers"
+    ],
+    [
+     "ins",
+     "Members of Congress"
+    ],
+    [
+     "eq",
+     "pressed Mr Huang in both open and closed-door settings about whether"
+    ],
+    [
+     "del",
+     "Alice"
+    ],
+    [
+     "ins",
+     "Ms"
+    ],
+    [
+     "eq",
+     "Huang had access to his phone and laptop during their encounters and"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1169,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.5,
+ "similarity": 0.9887,
+ "adjudicated_by": "rules"
+}

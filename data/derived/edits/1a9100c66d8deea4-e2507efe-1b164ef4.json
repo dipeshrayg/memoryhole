@@ -1,0 +1,52 @@
+{
+ "id": "1a9100c66d8deea4-e2507efe-1b164ef4",
+ "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+ "domain": "www.aljazeera.com",
+ "source": "Al Jazeera",
+ "country": "Qatar",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-17T12:45:24Z",
+ "date": "2026-12-17",
+ "old_title": "US states seek moratorium on AI development without safeguards",
+ "new_title": "US states seek moratorium on AI development without safeguards",
+ "old_text": "Four states have filed a lawsuit against top artificial intelligence (AI) companies in the United States and China, seeking a moratorium on further development of the transformative technology until safeguards are put in place.\nThe lawsuit was filed on Wednesday by the attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire and names US companies, including OpenAI, Anthropic, Alphabet's Google, Meta and SpaceX, as well as Chinese companies including Alibaba and DeepSeek.\nThe effort stands in opposition to US President Donald Trump, who has repeatedly spoken out against strict AI development regulations and efforts by states to establish their own guardrails.\n\"Through Defendants' training, reinforcement learning, and other fine-tuning methods, they have created and continue to create increasingly dangerous technologies they do not understand and cannot make safe,\" said the complaint, which cited statements from AI company CEOs, including OpenAI's Sam Altman, about the potential dangers of the technology.\nThe attorneys general said they were operating under their authority to protect the \"physical and economic well-being of our residents\", pointing to past state-level legal action related to tobacco, opioids and social media.\n\"Defendants are playing Russian roulette with the lives of every resident in each of our states,\" the complaint continued.\nThe filing comes just a day after Trump again decried efforts to restrict AI development, even as he acknowledged there \"could be some regulation that we're going to need to put\" on AI, which he refers to as \"super intelligence\".\nHe told world leaders gathered at the G20 meeting at his Trump National Doral resort in Florida that the US \"rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence\".\nLast year, Trump signed an executive order calling on his administration to take action to \"check the most onerous and excessive laws\" related to AI. That led the Department of Justice to establish a so-called AI Litigation Task Force to challenge such laws.\nThe order also called on agencies to identify instances in which they could withhold federal funds to pressure states over their AI laws.\nThe president's position that regulation would dangerously limit US AI development has been increasingly out of step with members of his own Republican Party.\nRepublican and Democratic lawmakers have increasingly supported AI safeguards amid mounting public concerns, particularly over data centres.\n'Immediate danger'\nThe states' lawsuit called for several measures targeting AI companies.\nIt requested that a federal judge \"halt continued training and release of new high-risk AI unless and until the companies establish that the models are reasonably safe, with independent verification\".\nIt also called for \"court-approved, company-funded\" monitors to be granted internal access to the companies to \"evaluate model safety and development practices\", while requiring public disclosure of \"safety incidents and near misses\", and holding companies \"strictly liable for harms caused by their development of high-risk AI\".\n\"The AI race poses immediate danger to our state and our society, and action cannot wait,\" Rhode Island Attorney General Peter Neronha said in a statement.\n\"Public safety must come first, and we will fight to ensure that the risks of AI development are checked before it's too late.\"\nThe companies named in the lawsuit did not immediately respond to Al Jazeera's request for comment.",
+ "new_text": "Four states have filed a lawsuit against top artificial intelligence (AI) companies in the United States and China, seeking a moratorium on further development of the transformative technology until safeguards are put in place.\nThe lawsuit was filed on Wednesday by the attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire and names US companies, including OpenAI, Anthropic, Alphabet's Google, Meta and SpaceX, as well as Chinese companies including Alibaba and DeepSeek.\nThe effort stands in opposition to US President Donald Trump, who has repeatedly spoken out against strict AI development regulations and efforts by states to establish their own guardrails.\n\"Through Defendants' training, reinforcement learning, and other fine-tuning methods, they have created and continue to create increasingly dangerous technologies they do not understand and cannot make safe,\" said the complaint, which cited statements from AI company CEOs, including OpenAI's Sam Altman, about the potential dangers of the technology.\nThe attorneys general said they were operating under their authority to protect the \"physical and economic well-being of our residents\", pointing to past state-level legal action related to tobacco, opioids and social media.\n\"Defendants are playing Russian roulette with the lives of every resident in each of our states,\" the complaint continued.\nThe filing comes just a day after Trump again decried efforts to restrict AI development, even as he acknowledged there \"could be some regulation that we're going to need to put\" on AI, which he refers to as \"super intelligence\".\nHe told world leaders gathered at the G20 meeting at his Trump National Doral resort in Florida that the US \"rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence\".\nLast year, Trump signed an executive order calling on his administration to take action to \"check the most onerous and excessive laws\" related to AI. That led the Department of Justice to establish a so-called AI Litigation Task Force to challenge such laws.\nThe order also called on agencies to identify instances in which they could withhold federal funds to pressure states over their AI laws.\nThe president's position that regulation would dangerously limit US AI development has been increasingly out of step with members of his own Republican Party.\nRepublican and Democratic lawmakers have increasingly supported AI safeguards amid mounting public concerns, particularly over data centres.\n'Immediate danger'\nThe states' lawsuit called for several measures targeting AI companies.\nIt requested that a federal judge \"halt continued training and release of new high-risk AI unless and until the companies establish that the models are reasonably safe, with independent verification\".\nIt also called for \"court-approved, company-funded\" monitors to be granted internal access to the companies to \"evaluate model safety and development practices\", while requiring public disclosure of \"safety incidents and near misses\", and holding companies \"strictly liable for harms caused by their development of high-risk AI\".\n\"The AI race poses immediate danger to our state and our society, and action cannot wait,\" Rhode Island Attorney General Peter Neronha said in a statement.\n\"Public safety must come first, and we will fight to ensure that the risks of AI development are checked before it's too late.\"\nThe majority of the companies named in the lawsuit did not immediately respond to Al Jazeera's request for comment.\nIn a statement to Al Jazeera, an Anthropic spokesman said \"we agree with the states that AI needs strong government oversight, and independent evaluation of the most advanced models should be required by law\".\n\"But we disagree with the claims in this lawsuit. Safety is central to how we build AI: we test our models for dangerous capabilities before release, publish what we find, and have brought in independent evaluators to check our own work,\" the spokesperson said. \"We'll keep working with the states and federal government to pass these protections into law.\"",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "the risks of AI development are checked before it's too late.\" The"
+    ],
+    [
+     "ins",
+     "majority of the"
+    ],
+    [
+     "eq",
+     "companies named in the lawsuit did not immediately respond to Al Jazeera's request for comment."
+    ],
+    [
+     "ins",
+     "In a statement to Al Jazeera, an Anthropic spokesman said \"we agree with the states that AI needs strong government oversight, and independent evaluation of the most advanced models should be required by law\". \"But we disagree with the claims in this lawsuit. Safety is central to how we build AI: we test our models for dangerous capabilities before release, publish what we find, and have brought in independent evaluators to check our own work,\" the spokesperson said. \"We'll keep working with the states and federal government to pass these protections into law.\""
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1788,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.45,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

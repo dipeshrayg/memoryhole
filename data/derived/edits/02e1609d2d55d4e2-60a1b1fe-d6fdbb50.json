@@ -1,0 +1,66 @@
+{
+ "id": "02e1609d2d55d4e2-60a1b1fe-d6fdbb50",
+ "url": "https://variety.com/2026/tv/news/miranda-cosgrove-charlie-martin-sheen-amc-happy-jack-1236976701/",
+ "domain": "variety.com",
+ "source": "Variety",
+ "country": "United States",
+ "category": "culture",
+ "lang": "en",
+ "detected_at": "2026-12-17T13:02:38Z",
+ "date": "2026-12-17",
+ "old_title": "Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in 'Happy Jack' at AMC",
+ "new_title": "Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in 'Happy Jack' at AMC",
+ "old_text": "Miranda Cosgrove has been cast in \"Happy Jack,\" AMC's upcoming multi-cam sitcom starring Charlie Sheen and Martin Sheen.\nCosgrove will play Kate Chambers, Jack's (Charlie) youngest daughter. According to the official character description, \"it's hard to tell who's the parent. Ivy League-educated and very type-A, Kate runs her father's hard seltzer company and firmly believes the world needs more buzzkills.\"\nThe full series description reads, \"Charlie Sheen plays Jack, a bit of a lifelong ne'er-do-well. He's got two great daughters (though his dad, played by Martin Sheen, deserves more credit for how they turned out). Kate runs Jack's company and keeps him on the rails while Sam is a wild child who is more like her dad. When Sam comes home to introduce everyone to her new boyfriend, Jack's shocked to learn Paul, a former investment banker turned van life guru, is the same age as he is. Shocked at first (hypocrisy be damned), Jack soon realizes he's got a choice to make. Will he keep looking out for number one, or embrace this last chance to be a real part of his daughters' lives?\"\nMore to come...",
+ "new_text": "Miranda Cosgrove has been cast in \"Happy Jack,\" AMC's upcoming multi-cam sitcom starring Charlie Sheen and Martin Sheen.\nCosgrove will play Kate Chambers, Jack's (Charlie) youngest daughter. According to the official character description, \"it's hard to tell who's the parent. Ivy League-educated and very type-A, Kate runs her father's hard seltzer company and firmly believes the world needs more buzzkills.\"\nThe full series description reads, \"Charlie Sheen plays Jack, a bit of a lifelong ne'er-do-well. He's got two great daughters (though his dad, played by Martin Sheen, deserves more credit for how they turned out). Kate runs Jack's company and keeps him on the rails while Sam is a wild child who is more like her dad. When Sam comes home to introduce everyone to her new boyfriend, Jack's shocked to learn Paul, a former investment banker turned van life guru, is the same age as he is. Shocked at first (hypocrisy be damned), Jack soon realizes he's got a choice to make. Will he keep looking out for number one, or embrace this last chance to be a real part of his daughters' lives?\"\nCosgrove is best known for starring in the Nickelodeon teen sitcom \"iCarly,\" which ran for six seasons from 2007 to 2012, as well as its Paramount+ revival for three seasons from 2021 to 2023. Her other credits include the \"Despicable Me\" movies, the Netflix romcom \"The Wrong Paris\" and \"Abbott Elementary.\"\nJim Patterson and Matt Ross serve as co-showrunners of \"Happy Jack,\" which is produced by AMC Studios. Patterson and Ross executive produce alongside Charlie; Todd Christopher, Eric Tannenbaum, Kim Tannenbaum and Jason Wang of The Tannenbaum Company; and 20th Television. AMC Studios produces.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "this last chance to be a real part of his daughters' lives?\""
+    ],
+    [
+     "del",
+     "More"
+    ],
+    [
+     "ins",
+     "Cosgrove is best known for starring in the Nickelodeon teen sitcom \"iCarly,\" which ran for six seasons from 2007"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "come..."
+    ],
+    [
+     "ins",
+     "2012, as well as its Paramount+ revival for three seasons from 2021 to 2023. Her other credits include the \"Despicable Me\" movies, the Netflix romcom \"The Wrong Paris\" and \"Abbott Elementary.\" Jim Patterson and Matt Ross serve as co-showrunners of \"Happy Jack,\" which is produced by AMC Studios. Patterson and Ross executive produce alongside Charlie; Todd Christopher, Eric Tannenbaum, Kim Tannenbaum and Jason Wang of The Tannenbaum Company; and 20th Television. AMC Studios produces."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.5053,
+  "numbers_changed": [
+   "20",
+   "2007",
+   "2012",
+   "2021",
+   "2023"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

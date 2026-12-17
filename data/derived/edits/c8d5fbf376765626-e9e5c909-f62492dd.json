@@ -1,0 +1,274 @@
+{
+ "id": "c8d5fbf376765626-e9e5c909-f62492dd",
+ "url": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-17T12:59:08Z",
+ "date": "2026-12-17",
+ "old_title": "'Create real drama': Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
+ "new_title": "'Create real drama': Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
+ "old_text": "Rory McIlroy will help design the course for the 2031 Ryder Cup in Spain. The six-time major champion will collaborate with renowned golf architect, Gil Hanse, and his design partner, Jim Wagner, on the new championship course at Camiral in Catalonia.\nWork has begun on the course that is scheduled to open late in 2029. It will be the first time Spain has hosted the event since 1997 when Seve Ballesteros famously led Europe to victory at Valderrama.\nMcIlroy told europeantour.com: \"The Ryder Cup has given me some of the greatest moments of my career, and Spain holds a special place in its history because of what Seve did for European golf.\n\"It's an incredible honour to help design the course that will bring the Ryder Cup back to Spain and I look forward to working with Gil and Jim, who are two of the finest golf course architects in the world.\n\"Our ambition is to design a course that will create real drama for the Ryder Cup and which golfers from around the world will want to enjoy for years to come.\"\nMcIlroy will also help design a short course, a putting course and practice facilities at Camiral, previously known as PGA Catalunya. His production company, Firethorn Productions, will film a documentary on the design process.\nNext year's Ryder Cup will be at Adare Manor in Ireland, followed by the 2029 event at Hazeltine in Minnesota, which hosted the 2016 Ryder Cup.\nGuy Kinnings, DP World Tour chief executive, the managing partner of Ryder Cup Europe, said: \"Rory is one of the greatest players Europe has ever produced, and few have meant more to the Ryder Cup in the modern era.\n\"Designing the course that will host the matches in 2031 is another chapter in Rory's remarkable relationship with the Ryder Cup.\"\nMeanwhile, Scottie Scheffler has been voted PGA Tour player of the year for the fifth consecutive time, matching Tiger Woods for the longest streak since the Jack Nicklaus award was established in 1990.\nScheffler won three times on the PGA Tour, starting the year with a five-shot victory in The American Express and ending with a three-shot victory at the Tour Championship to capture the FedEx Cup for the second time.\nHe won six times in 2025, including the PGA Championship and the Open. Scheffler also had a streak he carried into 2026 of 18 consecutive top 10 finishes.",
+ "new_text": "Rory McIlroy will help to design the course for the 2031 Ryder Cup in Spain. The six-time major champion will collaborate with the renowned golf architect Gil Hanse and his design partner Jim Wagner on the new championship course at Camiral in Catalonia.\nWork has begun on the course that is scheduled to open late in 2029. It will be the first time Spain has hosted the event since 1997 when Seve Ballesteros famously led Europe to victory at Valderrama.\nMcIlroy told europeantour.com: \"The Ryder Cup has given me some of the greatest moments of my career, and Spain holds a special place in its history because of what Seve did for European golf.\n\"It's an incredible honour to help design the course that will bring the Ryder Cup back to Spain and I look forward to working with Gil and Jim, who are two of the finest golf course architects in the world.\n\"Our ambition is to design a course that will create real drama for the Ryder Cup and which golfers from around the world will want to enjoy for years to come.\"\nMcIlroy will also help to design a short course, a putting course and practice facilities at Camiral, known previously as PGA Catalunya. His production company, Firethorn Productions, will film a documentary on the design process.\nThe 2027 Ryder Cup will be played at Adare Manor in Ireland, followed by the 2029 event at Hazeltine in Minnesota, which hosted the 2016 Ryder Cup.\nGuy Kinnings, the DP World Tour chief executive officer, the managing partner of Ryder Cup Europe, said: \"Rory is one of the greatest players Europe has ever produced, and few have meant more to the Ryder Cup in the modern era.\n\"Designing the course that will host the matches in 2031 is another chapter in Rory's remarkable relationship with the Ryder Cup.\"\nScottie Scheffler, meanwhile, has been voted PGA Tour player of the year for the fifth consecutive time, matching Tiger Woods for the longest sequence since the Jack Nicklaus award was established in 1990.\nScheffler won three times on the PGA Tour, starting the year with a five‐shot victory in the American Express and ending with a three‐shot victory at the Tour Championship to capture the FedEx Cup for the second time.\nHe won six times in 2025, including the PGA Championship and the Open. Scheffler also had a run he carried into 2026 of 18 consecutive top 10 finishes.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Rory McIlroy will help"
+    ],
+    [
+     "ins",
+     "to"
+    ],
+    [
+     "eq",
+     "design the course for the 2031 Ryder Cup in Spain. The six-time major champion will collaborate with"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "renowned golf"
+    ],
+    [
+     "del",
+     "architect,"
+    ],
+    [
+     "ins",
+     "architect"
+    ],
+    [
+     "eq",
+     "Gil"
+    ],
+    [
+     "del",
+     "Hanse,"
+    ],
+    [
+     "ins",
+     "Hanse"
+    ],
+    [
+     "eq",
+     "and his design"
+    ],
+    [
+     "del",
+     "partner,"
+    ],
+    [
+     "ins",
+     "partner"
+    ],
+    [
+     "eq",
+     "Jim"
+    ],
+    [
+     "del",
+     "Wagner,"
+    ],
+    [
+     "ins",
+     "Wagner"
+    ],
+    [
+     "eq",
+     "on the new championship course at Camiral in Catalonia. Work has begun"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "will want to enjoy for years to come.\" McIlroy will also help"
+    ],
+    [
+     "ins",
+     "to"
+    ],
+    [
+     "eq",
+     "design a short course, a putting course and practice facilities at Camiral,"
+    ],
+    [
+     "ins",
+     "known"
+    ],
+    [
+     "eq",
+     "previously"
+    ],
+    [
+     "del",
+     "known"
+    ],
+    [
+     "eq",
+     "as PGA Catalunya. His production company, Firethorn Productions, will film a documentary on the design process."
+    ],
+    [
+     "del",
+     "Next year's"
+    ],
+    [
+     "ins",
+     "The 2027"
+    ],
+    [
+     "eq",
+     "Ryder Cup will be"
+    ],
+    [
+     "ins",
+     "played"
+    ],
+    [
+     "eq",
+     "at Adare Manor in Ireland, followed by the 2029 event at Hazeltine in Minnesota, which hosted the 2016 Ryder Cup. Guy Kinnings,"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "DP World Tour chief"
+    ],
+    [
+     "del",
+     "executive,"
+    ],
+    [
+     "ins",
+     "executive officer,"
+    ],
+    [
+     "eq",
+     "the managing partner of Ryder Cup Europe, said: \"Rory is one of"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "2031 is another chapter in Rory's remarkable relationship with the Ryder Cup.\""
+    ],
+    [
+     "del",
+     "Meanwhile,"
+    ],
+    [
+     "eq",
+     "Scottie"
+    ],
+    [
+     "del",
+     "Scheffler"
+    ],
+    [
+     "ins",
+     "Scheffler, meanwhile,"
+    ],
+    [
+     "eq",
+     "has been voted PGA Tour player of the year for the fifth consecutive time, matching Tiger Woods for the longest"
+    ],
+    [
+     "del",
+     "streak"
+    ],
+    [
+     "ins",
+     "sequence"
+    ],
+    [
+     "eq",
+     "since the Jack Nicklaus award was established in 1990. Scheffler won three times on the PGA Tour, starting the year with a"
+    ],
+    [
+     "del",
+     "five-shot"
+    ],
+    [
+     "ins",
+     "five‐shot"
+    ],
+    [
+     "eq",
+     "victory in"
+    ],
+    [
+     "del",
+     "The"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "American Express and ending with a"
+    ],
+    [
+     "del",
+     "three-shot"
+    ],
+    [
+     "ins",
+     "three‐shot"
+    ],
+    [
+     "eq",
+     "victory at the Tour Championship to capture the FedEx Cup for the"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "2025, including the PGA Championship and the Open. Scheffler also had a"
+    ],
+    [
+     "del",
+     "streak"
+    ],
+    [
+     "ins",
+     "run"
+    ],
+    [
+     "eq",
+     "he carried into 2026 of 18 consecutive top 10 finishes."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0896,
+  "numbers_changed": [
+   "2027"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9947,
+ "adjudicated_by": "rules"
+}

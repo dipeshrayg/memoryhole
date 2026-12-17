@@ -1,0 +1,70 @@
+{
+ "id": "c9269260a4bbc03a-a8a6625a-ad72671a",
+ "url": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
+ "domain": "www.npr.org",
+ "source": "NPR Science",
+ "country": "United States",
+ "category": "science",
+ "lang": "en",
+ "detected_at": "2026-12-17T13:00:07Z",
+ "date": "2026-12-17",
+ "old_title": "Science has debunked the so-called 'curse of the drummer'",
+ "new_title": "Science has debunked the so-called 'curse of the drummer'",
+ "old_text": "Science has debunked the so-called 'curse of the drummer'\nAudio will be available later today.\nIn the 1984 movie This Is Spinal Tap, the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
+ "new_text": "Science has debunked the so-called 'curse of the drummer' In the 1984 movie This Is Spinal Tap, the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.\n- <iframe src=\"https://www.npr.org/player/embed/nx-s1-6075936/nx-s1-10046512\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">\nIn the 1984 movie This Is Spinal Tap, the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Science has debunked the so-called 'curse of the drummer'"
+    ],
+    [
+     "del",
+     "Audio will be available later today."
+    ],
+    [
+     "eq",
+     "In the 1984 movie This Is Spinal Tap, the band's drummers die"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "whether the \"curse of the drummer\" holds up in real-world metal bands."
+    ],
+    [
+     "ins",
+     "- <iframe src=\"https://www.npr.org/player/embed/nx-s1-6075936/nx-s1-10046512\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"> In the 1984 movie This Is Spinal Tap, the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands. NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 1.6596,
+  "numbers_changed": [
+   "0",
+   "1",
+   "100",
+   "10046512",
+   "1984",
+   "290",
+   "6075936"
+  ],
+  "market_figures_changed": [
+   "100%"
+  ],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.911,
+ "similarity": 0.8931,
+ "adjudicated_by": "rules"
+}
