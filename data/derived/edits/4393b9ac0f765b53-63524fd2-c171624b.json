@@ -1,0 +1,144 @@
+{
+ "id": "4393b9ac0f765b53-63524fd2-c171624b",
+ "url": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
+ "domain": "www.npr.org",
+ "source": "NPR Health",
+ "country": "United States",
+ "category": "health",
+ "lang": "en",
+ "detected_at": "2026-12-18T12:37:32Z",
+ "date": "2026-12-18",
+ "old_title": "U.S. life expectancy hits another all-time high",
+ "new_title": "U.S. life expectancy hits another all-time high",
+ "old_text": "U.S. life expectancy hits another all-time high After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.\n- <iframe src=\"https://www.npr.org/player/embed/nx-s1-6078156/nx-s1-10047428\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">\nAfter falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+ "new_text": "U.S. life expectancy hits another all-time high\nAfter falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.\nSTEVE INSKEEP, HOST:\nWe have news this morning about the nation's health. The latest federal data show the average life expectancy in the United States hit a new high. Statistically speaking, you have more time to appreciate this story by NPR health correspondent Rob Stein.\nROB STEIN, BYLINE: During the pandemic, the average American's life expectancy dropped, mostly because of the double whammy of COVID-19 and the drug overdose epidemic. But since then, the average life expectancy has been creeping back up, and in 2025, it set a new record. Elizabeth Arias is at the National Center for Health Statistics.\nELIZABETH ARIAS: Life expectancy increased by point three years, from 79 years to 79.3 years. It's the highest it's ever been. It's good news. It means that we're back on track to where we were before the pandemic.\nSTEIN: Point three years may not sound like much, but it's a pretty significant increase historically. The gain was driven by drops in all the leading causes of death, but most notably, another fall in deaths from drug overdoses. Robert Anderson is also at the National Center for Health Statistics.\nROBERT ANDERSON: The decline in drug overdose mortality is significant driver of the shift.\nSTEIN: Life expectancy increased for almost all groups, but women still live longer than men, white people still live longer than Black people and the U.S. still lags many other countries. Dr. Steven Woolf at Virginia Commonwealth University says the U.S. doesn't just trail other rich countries anymore.\nSTEVEN WOOLF: There are nine or 10 countries that have had higher life expectancy than the United States for 50 years. But now we're at a point where countries in the Middle East, Latin America, Eastern Europe now have higher life expectancy than the United States.\nSTEIN: Like Kuwait, Panama, Albania. Woolf and others worry that despite the Trump administration's campaign to Make America Healthy Again, many administration policies will end up having the opposite effect, like cuts to Medicaid and to Obamacare. Dr. Georges Benjamin leads the American Public Health Association.\nGEORGES BENJAMIN: The fact that they have been very much fighting against sound science around vaccines and actually even cutting some of the lifesaving research that we do, I think that will have a negative impact on the health of Americans.\nSTEIN: For example, bad flu seasons and low vaccination rates put the flu back on the list of 10 leading causes of death in 2025.\nRob Stein, NPR News.\n(SOUNDBITE OF SONG, \"TIME IS ON MY SIDE\")\nIRMA THOMAS: (Singing) Yeah. Time...\nCopyright © 2026 NPR. All rights reserved. Visit our website terms of use and permissions pages at www.npr.org for further information.\nAccuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR's programming is the audio record.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "has now reached an all-time high, according to the latest federal statistics."
+    ],
+    [
+     "del",
+     "- <iframe src=\"https://www.npr.org/player/embed/nx-s1-6078156/nx-s1-10047428\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\"> After falling during"
+    ],
+    [
+     "ins",
+     "STEVE INSKEEP, HOST: We have news this morning about"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "COVID pandemic,"
+    ],
+    [
+     "ins",
+     "nation's health. The latest federal data show the average"
+    ],
+    [
+     "eq",
+     "life expectancy"
+    ],
+    [
+     "ins",
+     "in the United States hit a new high. Statistically speaking, you have more time to appreciate this story by NPR health correspondent Rob Stein. ROB STEIN, BYLINE: During the pandemic, the average American's life expectancy dropped, mostly because"
+    ],
+    [
+     "eq",
+     "of the"
+    ],
+    [
+     "ins",
+     "double whammy of COVID-19 and the drug overdose epidemic. But since then, the"
+    ],
+    [
+     "eq",
+     "average"
+    ],
+    [
+     "ins",
+     "life expectancy has been creeping back up, and in 2025, it set a new record. Elizabeth Arias is at the National Center for Health Statistics. ELIZABETH ARIAS: Life expectancy increased by point three years, from 79 years to 79.3 years. It's the highest it's ever been. It's good news. It means that we're back on track to where we were before the pandemic. STEIN: Point three years may not sound like much, but it's a pretty significant increase historically. The gain was driven by drops in all the leading causes of death, but most notably, another fall in deaths from drug overdoses. Robert Anderson is also at the National Center for Health Statistics. ROBERT ANDERSON: The decline in drug overdose mortality is significant driver of the shift. STEIN: Life expectancy increased for almost all groups, but women still live longer than men, white people still live longer than Black people and the U.S. still lags many other countries. Dr. Steven Woolf at Virginia Commonwealth University says the U.S. doesn't just trail other rich countries anymore. STEVEN WOOLF: There are nine or 10 countries that have had higher life expectancy than the United States for 50 years. But now we're at a point where countries in the Middle East, Latin America, Eastern Europe now have higher life expectancy than the United States. STEIN: Like Kuwait, Panama, Albania. Woolf and others worry that despite the Trump administration's campaign to Make America Healthy Again, many administration policies will end up having the opposite effect, like cuts to Medicaid and to Obamacare. Dr. Georges Benjamin leads the"
+    ],
+    [
+     "eq",
+     "American"
+    ],
+    [
+     "del",
+     "has continued"
+    ],
+    [
+     "ins",
+     "Public Health Association. GEORGES BENJAMIN: The fact that they have been very much fighting against sound science around vaccines and actually even cutting some of the lifesaving research that we do, I think that will have a negative impact on the health of Americans. STEIN: For example, bad flu seasons and low vaccination rates put the flu back on the list of 10 leading causes of death in 2025. Rob Stein, NPR News. (SOUNDBITE OF SONG, \"TIME IS ON MY SIDE\") IRMA THOMAS: (Singing) Yeah. Time... Copyright © 2026 NPR. All rights reserved. Visit our website terms of use and permissions pages at www.npr.org for further information. Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "rebound and has now reached an all-time high, according"
+    ],
+    [
+     "ins",
+     "correct errors or match updates"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "ins",
+     "audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR's programming is"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "latest federal statistics. NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
+    ],
+    [
+     "ins",
+     "audio record."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 5.1333,
+  "numbers_changed": [
+   "0",
+   "1",
+   "10",
+   "100",
+   "10047428",
+   "19",
+   "2025",
+   "2026",
+   "290",
+   "50",
+   "6078156",
+   "79",
+   "79.3"
+  ],
+  "market_figures_changed": [
+   "100%"
+  ],
+  "entities_swapped": false,
+  "quotes_deleted": 2,
+  "blocks_added": 3,
+  "blocks_removed": 1,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 2.9,
+ "similarity": 0.7554,
+ "adjudicated_by": "rules"
+}

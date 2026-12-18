@@ -1,0 +1,128 @@
+{
+ "id": "1549d9d05310f961-616ac7b0-6d178d53",
+ "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-18T12:36:12Z",
+ "date": "2026-12-18",
+ "old_title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
+ "new_title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
+ "old_text": "Arsène Wenger has agreed to stay on as Fifa's chief of global development, despite a break clause in his contract at the end of this month, after making strong criticisms of Gianni Infantino's World Cup sell-off plan last summer.\nThe Frenchman was targeted by Uefa as a potential candidate to challenge Infantino in March for the presidency after condemning the Fifa Forward Enterprise scheme but declined their invitation and has yet to comment on the election or Infantino's future.\nWenger has a 12-month rolling contract at Fifa with a break clause at the end of this month, but has indicated to colleagues he is willing to stay in the short-term at least, although he may review his position after the election.\nThe 77-year-old was appointed by Infantino seven years ago and his departure before the March congress in Rabat would be regarded as a blow to the president, who is facing challenges from French Football Federation president, Philippe Diallo, and Japan's Kozo Tashima.\nFifa is eager for Wenger to stay, and sources close to him emphasised how much he enjoys his development role, as opposed to navigating the politics of world football governance.\nThe Frenchman travels all over the world attending youth tournaments and training sessions, and was at the under-17 World Cup in Doha last week.\nHe is also an influential adviser on the laws of the game as a member of the International Football Association Board's football advisory panel and technical advisory panel.\nWenger was one of few senior figures at Fifa to criticise FFE last summer. Another was his compatriot Kevin Lamour, who was sacked as the chief operating officer after speaking out against Infantino's plans to sell off a 20% stake in the world governing body's commercial rights.\nWenger opted not to resign, after concluding that Fifa's governance crisis did not compromise his role in promoting the growth of the sport, but issued a strong statement condemning FFE.\n\"I was not involved in this strategic plan and first became aware of the project through media reports,\" he said. \"The decision to withdraw the project was absolutely necessary and beyond question, because I firmly believe in an independent Fifa that serves our game with commitment, transparency, and integrity.\"\nFifa declined to comment.",
+ "new_text": "Arsène Wenger has agreed to stay on as Fifa's chief of global development, despite a break clause in his contract at the end of this month, after making strong criticisms of Gianni Infantino's World Cup sell-off plan last summer.\nThe Frenchman was targeted by Uefa as a potential candidate to challenge Infantino in March for the presidency after condemning the Fifa Forward Enterprise (FFE) scheme but declined their invitation and has yet to comment on the election or Infantino's future.\nWenger has a 12-month rolling contract at Fifa with a break clause at the end of this month, but has indicated to colleagues he is willing to stay in the short term at least, although he may review his position after the election.\nThe 77-year-old was appointed by Infantino seven years ago and his departure before the March congress in Rabat would be regarded as a blow to the president, who is facing challenges from the French Football Federation president, Philippe Diallo, and Japan's Kozo Tashima.\nFifa is eager for Wenger to stay and sources close to him emphasised how much he enjoys his development role, as opposed to navigating the politics of world football governance. The Frenchman travels all over the world attending youth tournaments and training sessions, and was at the Under-17 World Cup in Qatar last week.\nHe is also an influential adviser on the laws of the game as a member of the International Football Association Board's football advisory panel and technical advisory panel.\nWenger was one of few senior figures at Fifa to criticise FFE last summer. Another was his compatriot Kevin Lamour, who was sacked as the chief operating officer after speaking out against Infantino's plans to sell off a 20% stake in the world governing body's commercial rights.\nWenger opted not to resign, after concluding that Fifa's governance crisis did not compromise his role in promoting the growth of the sport, but issued a strong statement condemning FFE.\n\"I was not involved in this strategic plan and first became aware of the project through media reports,\" he said. \"The decision to withdraw the project was absolutely necessary and beyond question, because I firmly believe in an independent Fifa that serves our game with commitment, transparency, and integrity.\"\nFifa declined to comment.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Infantino in March for the presidency after condemning the Fifa Forward Enterprise"
+    ],
+    [
+     "ins",
+     "(FFE)"
+    ],
+    [
+     "eq",
+     "scheme but declined their invitation and has yet to comment on the"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "but has indicated to colleagues he is willing to stay in the"
+    ],
+    [
+     "del",
+     "short-term"
+    ],
+    [
+     "ins",
+     "short term"
+    ],
+    [
+     "eq",
+     "at least, although he may review his position after the election. The"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "regarded as a blow to the president, who is facing challenges from"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "French Football Federation president, Philippe Diallo, and Japan's Kozo Tashima. Fifa is eager for Wenger to"
+    ],
+    [
+     "del",
+     "stay,"
+    ],
+    [
+     "ins",
+     "stay"
+    ],
+    [
+     "eq",
+     "and sources close to him emphasised how much he enjoys his development"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "the world attending youth tournaments and training sessions, and was at the"
+    ],
+    [
+     "del",
+     "under-17"
+    ],
+    [
+     "ins",
+     "Under-17"
+    ],
+    [
+     "eq",
+     "World Cup in"
+    ],
+    [
+     "del",
+     "Doha"
+    ],
+    [
+     "ins",
+     "Qatar"
+    ],
+    [
+     "eq",
+     "last week. He is also an influential adviser on the laws of"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0293,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9914,
+ "adjudicated_by": "rules"
+}

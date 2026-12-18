@@ -1,0 +1,48 @@
+{
+ "id": "5c1ff31509bca33b-daf594f8-39290b34",
+ "url": "https://www.france24.com/en/video/20261217-france-s-macron-hits-out-at-le-pen-s-father-over-holocaust-remarks-at-survivor-tribute",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-18T12:23:01Z",
+ "date": "2026-12-18",
+ "old_title": "France's Macron hits out at Le Pen's father over Holocaust remarks at survivor tribute",
+ "new_title": "France's Macron hits out at Le Pen's father over Holocaust remarks at survivor tribute",
+ "old_text": "Video content Video\nFrance's Macron hits out at Le Pen's father over Holocaust remarks at survivor tribute\nIssued on:\nShare\nFrench President Emmanuel Macron Thursday took aim at the father of far-right frontrunner Marine Le Pen over remarks describing the Nazi gas chambers as a \"detail of history\" during a tribute to late Holocaust survivor Ginette Kolinka. Macron presided over the ceremony in Paris honouring Kolinka, one of the last survivors of the Auschwitz-Birkenau death camp living in France, who died last week aged 101.",
+ "new_text": "Video content Video\nFrance's Macron hits out at Le Pen's father over Holocaust remarks at survivor tribute\nIssued on: Modified:\nShare\nFrench President Emmanuel Macron Thursday took aim at the father of far-right frontrunner Marine Le Pen over remarks describing the Nazi gas chambers as a \"detail of history\" during a tribute to late Holocaust survivor Ginette Kolinka. Macron presided over the ceremony in Paris honouring Kolinka, one of the last survivors of the Auschwitz-Birkenau death camp living in France, who died last week aged 101.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "at Le Pen's father over Holocaust remarks at survivor tribute Issued on:"
+    ],
+    [
+     "ins",
+     "Modified:"
+    ],
+    [
+     "eq",
+     "Share French President Emmanuel Macron Thursday took aim at the father of"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0118,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9988,
+ "adjudicated_by": "rules"
+}

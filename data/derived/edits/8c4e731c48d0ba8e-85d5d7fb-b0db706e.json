@@ -1,0 +1,96 @@
+{
+ "id": "8c4e731c48d0ba8e-85d5d7fb-b0db706e",
+ "url": "https://www.abc.net.au/news/2026-12-17/pfas-forever-chemicals-fish-warning-townsville-queensland/107510224",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-18T12:24:03Z",
+ "date": "2026-12-18",
+ "old_title": "Seafood from popular fishing spots too contaminated to eat, doctors warn",
+ "new_title": "Seafood from popular fishing spots too contaminated to eat, doctors warn",
+ "old_text": "Queensland Health says seafood caught at popular fishing spots around Townsville's Air Force base is too contaminated to eat.\nHigh levels of perfluoroalkyl and polyfluoroalkyl substances (PFAS) were detected at the Bohle River downstream of the Bruce Highway, Louisa Creek, Mundy Creek and the Town Common.\nQueensland Health said the results were from tests conducted by the Department of Defence, which is responsible for monitoring PFAS contamination around its bases.\nDefence historically used fire-fighting foams containing PFAS on its bases, but they have been phased out due to risks.\nThe Queensland Health Department said PFAS, often referred to as 'forever chemicals', were manufactured chemicals that persisted in the environment and built up in the body over years.\nTownsville Public Health Unit director Steven Donohue said to find such contamination at popular recreational fishing spots was disturbing.\n\"We have come to a firm conclusion that this is a do-not-eat scenario,\" Dr Donohue said.\nHe said PFAS had been associated with a range of adverse health outcomes including reproductive and cardiovascular issues.\n\"These are absolutely synthetic chemicals; they do not exist in nature, and they are waterproof, greaseproof [and] fireproof,\" he said.\n\"Unfortunately, they can be taken up by living things and accumulate through the food chain and into humans.\"\nDr Donohue said anglers who had been regularly eating from the affected waterways should not expect acute illness but could contact Queensland Health if concerned.\n\"This is about long-term cumulative exposure that might increase your risk, but it is not like we are seeing anybody who is acutely ill entirely due to this source,\" he said.\nThe Department of Defence did not respond to questions from the ABC.\nA James Cook University associate professor specialising in chemical engineering, Elsa Antunes, said Defence land, such as the Townsville RAAF base, continued to be a source of PFAS contamination.\nShe said PFAS implications for the human body were not yet fully understood.\n\"We know from other countries that PFAS has been detected in blood of humans and even in babies,\" she said.\n\"PFAS accumulate in fish, accumulate in plants, and of course we are ingesting all of them, and that means that they accumulate in our body.\"\nShe said the Townsville health warning was an opportunity for public education.\n\"What we need to do is innovate and find solutions to mitigate these problems,\" Dr Antunes said.\nQueensland Health said commercial seafood would not be affected by the PFAS contamination because the do-not-eat advice was only issued for areas popular among recreational fishers.\nTownsville angler David Hodge works for a local fishing supply store and said the Bohle River, covered by the public health alert, was the most popular local fishing spot.\n\"We have customers here who fish the Bohle two, three, four times a week,\" he said.\n\"So, it is great that they have released the [warning] because it gives people an idea of the potential of that cumulative effect.\"\nMr Hodge said he expected to be speaking with customers about the public health advice.\n\"You can still go and catch fish and release them, but it is that prolonged ingestion that is the problem,\" he said.",
+ "new_text": "Queensland Health says seafood caught at popular fishing spots around Townsville's Air Force base is too contaminated to eat.\nHigh levels of perfluoroalkyl and polyfluoroalkyl substances (PFAS) were detected at the Bohle River downstream of the Bruce Highway, Louisa Creek, Mundy Creek and the Town Common.\nQueensland Health said the results were from tests conducted by the Department of Defence, which is responsible for monitoring PFAS contamination around its bases.\nDefence historically used fire-fighting foams containing PFAS on its bases, but they have been phased out due to risks.\nThe Queensland Health Department said PFAS, often referred to as \"forever chemicals\", were manufactured chemicals that persisted in the environment and built up in the body over years.\nTownsville Public Health Unit director Steven Donohue said to find such contamination at popular recreational fishing spots was disturbing.\n\"We have come to a firm conclusion that this is a do-not-eat scenario,\" Dr Donohue said.\nHe said PFAS had been associated with a range of adverse health outcomes including reproductive and cardiovascular issues.\n\"These are absolutely synthetic chemicals; they do not exist in nature, and they are waterproof, greaseproof [and] fireproof,\" he said.\n\"Unfortunately, they can be taken up by living things and accumulate through the food chain and into humans.\"\nDr Donohue said anglers who had been regularly eating from the affected waterways should not expect acute illness but could contact Queensland Health if concerned.\n\"This is about long-term cumulative exposure that might increase your risk, but it is not like we are seeing anybody who is acutely ill entirely due to this source,\" he said.\nThe Department of Defence did not respond to questions from the ABC.\nA James Cook University associate professor specialising in chemical engineering, Elsa Antunes, said PFAS contamination could have originated from the nearby defence base, but it could also can come from various sources including industrial manufacturing, landfills and from firefighting foam.\nShe said PFAS implications for the human body were not yet fully understood.\n\"We know from other countries that PFAS has been detected in blood of humans and even in babies,\" she said.\n\"PFAS accumulate in fish, accumulate in plants, and of course we are ingesting all of them, and that means that they accumulate in our body.\"\nShe said the Townsville health warning was an opportunity for public education.\n\"What we need to do is innovate and find solutions to mitigate these problems,\" Dr Antunes said.\nQueensland Health said commercial seafood would not be affected by the PFAS contamination because the do-not-eat advice was only issued for areas popular among recreational fishers.\nTownsville angler David Hodge works for a local fishing supply store and said the Bohle River, covered by the public health alert, was the most popular local fishing spot.\n\"We have customers here who fish the Bohle two, three, four times a week,\" he said.\n\"So, it is great that they have released the [warning] because it gives people an idea of the potential of that cumulative effect.\"\nMr Hodge said he expected to be speaking with customers about the public health advice.\n\"You can still go and catch fish and release them, but it is that prolonged ingestion that is the problem,\" he said.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "to risks. The Queensland Health Department said PFAS, often referred to as"
+    ],
+    [
+     "del",
+     "'forever chemicals',"
+    ],
+    [
+     "ins",
+     "\"forever chemicals\","
+    ],
+    [
+     "eq",
+     "were manufactured chemicals that persisted in the environment and built up in"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "James Cook University associate professor specialising in chemical engineering, Elsa Antunes, said"
+    ],
+    [
+     "del",
+     "Defence land, such as"
+    ],
+    [
+     "ins",
+     "PFAS contamination could have originated from"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "Townsville RAAF"
+    ],
+    [
+     "ins",
+     "nearby defence"
+    ],
+    [
+     "eq",
+     "base,"
+    ],
+    [
+     "del",
+     "continued to be a source of PFAS contamination."
+    ],
+    [
+     "ins",
+     "but it could also can come from various sources including industrial manufacturing, landfills and from firefighting foam."
+    ],
+    [
+     "eq",
+     "She said PFAS implications for the human body were not yet fully"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0822,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9999,
+ "adjudicated_by": "rules"
+}
