@@ -1,0 +1,52 @@
+{
+ "id": "0fd02264ebcda385-9980d6cf-8f0db493",
+ "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
+ "domain": "www.dw.com",
+ "source": "Deutsche Welle",
+ "country": "Germany",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-19T11:48:07Z",
+ "date": "2026-12-19",
+ "old_title": "Ukraine reportedly strikes Kerch Bridge linking occupied Crimea with Russia",
+ "new_title": "Ukraine reportedly strikes Kerch Bridge linking occupied Crimea with Russia",
+ "old_text": "Ukraine has again attacked the bridge linking Russia to occupied Crimea, Russia-appointed officials said early on Friday.\nThe Russian-appointed head of Crimea, Sergei Aksyonov, said emergency services were at the scene and that traffic across the bridge was suspended. He did not specify the nature of the damage.\nUkraine did not immediately comment on Friday's reports\nThe 19-kilometer (12-mile) long Kerch Bridge, which became a symbol of Russia's illegal annexation of Crimea in 2014, has repeatedly been targeted by Ukraine since Moscow's full-scale invasion of Ukraine in 2022.\nThe bridge carries both road and rail traffic, with the road section collapsing following a Ukrainian attack last month.\nIt also became an important link for the Russian military and civilian supplies from Russia to Crimea. Russian officials claim the bridge is no longer in use by the military for its supplies.\nBack in July 2023, Russian authorities said two people were killed as maritime drones hit the bridge.\nHoliday ceasefires loom\nElsewhere, a Ukrainian strike on the occupied city of Luhansk resulted in three people killed and eight other injured, local Russia-appointed authorities said.\nThis comes as both Russia and Ukraine meant to temporarily stop the fighting due to a holiday ceasefire brokered by the US. The three ceasefire days should take place on Christmas Day on December 25, the Orthodox Christmas in January and the New Year.\nThe two countries also swapped hundreds of prisoners of war this week in a deal that will see Kyiv and Moscow exchanging more than 3,400 soldiers.\nThe swap was called the \"largest\" of its kind by US envoys Steve Witkoff and Jared Kushner.\nDespite the deal, chances of peace appear slim, said Ukraine President Volodymyr Zelenskyy.\n\"Russia is not ready for genuine de-escalation or a lasting ceasefire,\" he said Thursday.\nAlmost five years after Moscow's full-scale offensive on Ukraine, hundreds of thousands of people have been killed and millions have been forced to flee their homes.",
+ "new_text": "Ukraine has again attacked the bridge linking Russia to occupied Crimea, Russia-appointed officials said early on Friday.\nThe Russian-appointed head of Crimea, Sergei Aksyonov, said emergency services were at the scene and that traffic across the bridge was suspended. He did not specify the nature of the damage.\nUkraine did not immediately comment on Friday's reports.\nThe 19-kilometer (12-mile) long Kerch Bridge, which became a symbol of Russia's illegal annexation of Crimea in 2014, has repeatedly been targeted by Ukraine since Moscow's full-scale invasion of Ukraine in 2022.\nThe bridge carries both road and rail traffic, with the road section collapsing following a Ukrainian attack last month.\nIt also became an important link for the Russian military and civilian supplies from Russia to Crimea. Russian officials claim the bridge is no longer in use by the military for its supplies.\nBack in July 2023, Russian authorities said two people were killed as maritime drones hit the bridge.\nHoliday ceasefires loom\nElsewhere, a Ukrainian strike on the occupied city of Luhansk resulted in three people killed and eight other injured, local Russia-appointed authorities said.\nThis comes as both Russia and Ukraine meant to temporarily stop the fighting due to a holiday ceasefire brokered by the US. The three ceasefire days should take place on Christmas Day on December 25, the Orthodox Christmas in January and the New Year.\nThe two countries also swapped hundreds of prisoners of war this week in a deal that will see Kyiv and Moscow exchanging more than 3,400 soldiers.\nThe swap was called the \"largest\" of its kind by US envoys Steve Witkoff and Jared Kushner.\nDespite the deal, chances of peace appear slim, said Ukraine President Volodymyr Zelenskyy.\n\"Russia is not ready for genuine de-escalation or a lasting ceasefire,\" he said Thursday.\nAlmost five years after Moscow's full-scale offensive on Ukraine, hundreds of thousands of people have been killed and millions have been forced to flee their homes.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "the nature of the damage. Ukraine did not immediately comment on Friday's"
+    ],
+    [
+     "del",
+     "reports"
+    ],
+    [
+     "ins",
+     "reports."
+    ],
+    [
+     "eq",
+     "The 19-kilometer (12-mile) long Kerch Bridge, which became a symbol of Russia's"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": true,
+  "change_ratio": 0.0062,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "COSMETIC",
+ "score": 0.0,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

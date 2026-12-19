@@ -1,0 +1,64 @@
+{
+ "id": "da7edd1271b4ae52-78fa5224-072798c8",
+ "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Business",
+ "country": "United Kingdom",
+ "category": "finance",
+ "lang": "en",
+ "detected_at": "2026-12-19T11:57:45Z",
+ "date": "2026-12-19",
+ "old_title": "Flood of console sales for GTA 6 drives up UK retail activity",
+ "new_title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+ "old_text": "- Published\nThe release of Grand Theft Auto VI (GTA) last month helped to drive UK retail sales higher, according to the latest official figures.\nBlack Friday discounts also helped to boost demand, and sales volumes rose by a better than expected 0.3% in November from the previous month, the Office for National Statistics (ONS) said.\nONS senior statistician Hannah Finselbach said feedback from retailers had indicated they had done well from \"games and gaming consoles, following recent releases\".\nGrand Theft Auto VI saw record retail sales in its first full-day of release, hitting $3.8bn (Â£2.9bn), making it the biggest entertainment launch in history.\nThe remake of The Legend of Zelda: Ocarina of Time was also released in November, which the ONS said also contributed to last month's sales boost.\nJacqui Baker, partner and head of retail at RSM UK, said: \"The release of Grand Theft Auto VI saw electronic sales soar 35% year-on-year, with consumers also spending on new consoles, controllers and headsets to make the most of the long-awaited launch.\"\nThe ONS added that fuel sales also rose by 0.1% in November as petrol prices fell, encouraging more people to fill up at the pump.\nKien Tan, retail analyst at PwC, said: \"With many of us leaving our Christmas shopping until closer to the date, November's trading momentum is a good omen for the final critical month of the year.\"\nHowever, he added that retailers were likely to face a challenge in January, with cost-of-living pressures \"likely to increase further as a result of the higher energy price cap, and when consumers are also likely to face a 'credit card hangover' from their spending this Christmas\".\nDanni Hewson, head of financial analysis at AJ Bell, also said that \"the picture is far less cheerful\" when you look at the longer term pattern.\n\"Sales edged up just 0.1% over the three months to November and when you strip out fuel sales, volumes actually fell 0.1% in that period,\" she said.\nThe three-month figure is seen as giving a better underlying picture than the monthly change, which can be volatile.\nCorrection 18 December: An earlier version of this story said Nintendo's original 1998 release of The Legend of Zelda: Ocarina of Time had held \"top spot\" since its release before being overtaken by GTA. However, this was based on ratings from critics rather than sales.",
+ "new_text": "- Published\nThe release of Grand Theft Auto VI (GTA) last month helped to drive British retail sales higher last month, according to the latest official figures.\nBlack Friday discounts also helped to boost demand, and sales volumes rose by a better than expected 0.3% in November from the previous month, the Office for National Statistics (ONS) said.\nONS senior statistician Hannah Finselbach said feedback from retailers had indicated they had done well from \"games and gaming consoles, following recent releases\".\nGrand Theft Auto VI saw record retail sales in its first full-day of release, hitting $3.8bn (Â£2.9bn), making it the biggest entertainment launch in history.\nThe remake of The Legend of Zelda: Ocarina of Time was also released in November, which the ONS said also contributed to last month's sales boost.\nJacqui Baker, partner and head of retail at RSM UK, said: \"The release of Grand Theft Auto VI saw electronic sales soar 35% year-on-year, with consumers also spending on new consoles, controllers and headsets to make the most of the long-awaited launch.\"\nThe ONS added that fuel sales also rose by 0.1% in November as petrol prices fell, encouraging more people to fill up at the pump.\nKien Tan, retail analyst at PwC, said: \"With many of us leaving our Christmas shopping until closer to the date, November's trading momentum is a good omen for the final critical month of the year.\"\nHowever, he added that retailers were likely to face a challenge in January, with cost-of-living pressures \"likely to increase further as a result of the higher energy price cap, and when consumers are also likely to face a 'credit card hangover' from their spending this Christmas\".\nDanni Hewson, head of financial analysis at AJ Bell, also said that \"the picture is far less cheerful\" when you look at the longer term pattern.\n\"Sales edged up just 0.1% over the three months to November and when you strip out fuel sales, volumes actually fell 0.1% in that period,\" she said.\nThe three-month figure is seen as giving a better underlying picture than the monthly change, which can be volatile.\nCorrection 18 December: An earlier version of this story said Nintendo's original 1998 release of The Legend of Zelda: Ocarina of Time had held \"top spot\" since its release before being overtaken by GTA. However, this was based on ratings from critics rather than sales.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "release of Grand Theft Auto VI (GTA) last month helped to drive"
+    ],
+    [
+     "del",
+     "UK"
+    ],
+    [
+     "ins",
+     "British"
+    ],
+    [
+     "eq",
+     "retail sales"
+    ],
+    [
+     "del",
+     "higher,"
+    ],
+    [
+     "ins",
+     "higher last month,"
+    ],
+    [
+     "eq",
+     "according to the latest official figures. Black Friday discounts also helped to"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0152,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9941,
+ "adjudicated_by": "rules"
+}

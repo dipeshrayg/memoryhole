@@ -1,0 +1,72 @@
+{
+ "id": "2f01357e3554e103-20fd70aa-a70a59f9",
+ "url": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-19T11:50:05Z",
+ "date": "2026-12-19",
+ "old_title": "Ukraine targets Crimean bridge, one week before Christmas ceasefire",
+ "new_title": "Ukraine targets Crimean bridge one week before Christmas ceasefire",
+ "old_text": "Ukraine targets Crimean bridge, one week before Christmas ceasefire\nIn short:\nCrimea's Moscow-installed governor says Ukraine has attacked the Kerch Bridge.\nTraffic on the bridge which links the Crimean Peninsula to Russia has been suspended.\nWhat's next?\nUkraine yet to claim the attack, which comes six days ahead of a ceasefire period which both powers agreed upon.",
+ "new_text": "Ukraine targets Crimean bridge one week before Christmas ceasefire\nIn short:\nCrimea's Moscow-installed governor says Ukraine has attacked the Kerch Bridge.\nTraffic on the bridge linking the Crimean Peninsula to Russia has been suspended.\nWhat's next?\nUkraine is yet to claim the attack, which comes six days ahead of a ceasefire period which both powers agreed upon.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Ukraine targets Crimean"
+    ],
+    [
+     "del",
+     "bridge,"
+    ],
+    [
+     "ins",
+     "bridge"
+    ],
+    [
+     "eq",
+     "one week before Christmas ceasefire In short: Crimea's Moscow-installed governor says Ukraine has attacked the Kerch Bridge. Traffic on the bridge"
+    ],
+    [
+     "del",
+     "which links"
+    ],
+    [
+     "ins",
+     "linking"
+    ],
+    [
+     "eq",
+     "the Crimean Peninsula to Russia has been suspended. What's next? Ukraine"
+    ],
+    [
+     "ins",
+     "is"
+    ],
+    [
+     "eq",
+     "yet to claim the attack, which comes six days ahead of a ceasefire period which both powers agreed upon."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1053,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9959,
+ "adjudicated_by": "rules"
+}

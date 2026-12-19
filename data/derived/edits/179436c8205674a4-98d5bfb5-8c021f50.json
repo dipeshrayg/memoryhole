@@ -1,0 +1,72 @@
+{
+ "id": "179436c8205674a4-98d5bfb5-8c021f50",
+ "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-19T12:01:23Z",
+ "date": "2026-12-19",
+ "old_title": "Tekashi 6ix9ine visit to locker room regrettable, say San Jose Sharks",
+ "new_title": "Tekashi 6ix9ine visit to locker room regrettable, say San Jose Sharks",
+ "old_text": "- Published\nThe San Jose Sharks said it was \"regrettable\" that rapper Tekashi 6ix9ine visited their locker room after a game, while forward Barclay Goodrow said the team were not aware of his criminal history.\nTekashi 6ix9ine, whose real name is Daniel Hernandez, served 20 months of a two-year prison sentence after pleading guilty to a series of gang-related offences in 2019.\nIn 2015 the American pleaded guilty to the sexual exploitation of a child when he was 18 and admitted several acts of domestic violence, external between 2011 and 2018 as part of a plea deal in 2019.\nHernandez attended the Sharks' NHL game at the Vegas Golden Knights on Wednesday and joined the team's celebrations after a 4-3 shootout win.\nOn Thursday the Sharks issued a statement to US media outlets that read: \"We are aware of the regrettable event that took place in the team dressing room following last night's game in Las Vegas, and the incident is being addressed internally.\"\nSpeaking after practice on Thursday, Goodrow explained that the team sometimes plays Tekashi 6ix9ine's music and during the game they \"realised he was sitting literally right beside our bench. You could tell he was cheering for us.\"\nCanadian Goodrow said the team invited Hernandez to visit their locker room, and he later left with two autographed hockey sticks., external\n\"Without any knowledge of previous issues he had, we said 'come say hi',\" said Goodrow., external\n\"He came, said hi and left. In hindsight, maybe not [the] best play, but that's exactly what happened.\n\"We had no idea [about his past], and yeah, unfortunate situation.\"",
+ "new_text": "- Published\nThe San Jose Sharks said it was \"regrettable\" that rapper Tekashi 6ix9ine visited their locker room after a game, while forward Barclay Goodrow said the team were not aware of his criminal history.\nTekashi 6ix9ine, whose real name is Daniel Hernandez, served 20 months of a two-year prison sentence after pleading guilty to a series of gang-related offences in 2019.\nIn 2015 the American pleaded guilty to the use of a child in a sexual performance when he was 18 and admitted several acts of domestic violence, external between 2011 and 2018 as part of a plea deal in 2019.\nHernandez attended the Sharks' NHL game at the Vegas Golden Knights on Wednesday and joined the team's celebrations after a 4-3 shootout win.\nOn Thursday the Sharks issued a statement to US media outlets that read: \"We are aware of the regrettable event that took place in the team dressing room following last night's game in Las Vegas, and the incident is being addressed internally.\"\nSpeaking after practice on Thursday, Goodrow explained that the team sometimes plays Tekashi 6ix9ine's music and during the game they \"realised he was sitting literally right beside our bench. You could tell he was cheering for us.\"\nCanadian Goodrow said the team invited Hernandez to visit their locker room, and he later left with two autographed hockey sticks., external\n\"Without any knowledge of previous issues he had, we said 'come say hi',\" said Goodrow., external\n\"He came, said hi and left. In hindsight, maybe not [the] best play, but that's exactly what happened.\n\"We had no idea [about his past], and yeah, unfortunate situation.\"\nThe Sharks have been approached for a comment.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "gang-related offences in 2019. In 2015 the American pleaded guilty to the"
+    ],
+    [
+     "del",
+     "sexual exploitation"
+    ],
+    [
+     "ins",
+     "use"
+    ],
+    [
+     "eq",
+     "of a child"
+    ],
+    [
+     "ins",
+     "in a sexual performance"
+    ],
+    [
+     "eq",
+     "when he was 18 and admitted several acts of domestic violence, external"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "happened. \"We had no idea [about his past], and yeah, unfortunate situation.\""
+    ],
+    [
+     "ins",
+     "The Sharks have been approached for a comment."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.056,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9861,
+ "adjudicated_by": "rules"
+}

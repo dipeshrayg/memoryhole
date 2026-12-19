@@ -1,0 +1,122 @@
+{
+ "id": "f952caf515021297-bffa2e49-3de7781d",
+ "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+ "domain": "www.npr.org",
+ "source": "NPR",
+ "country": "United States",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-19T11:46:07Z",
+ "date": "2026-12-19",
+ "old_title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+ "new_title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+ "old_text": "From AI to Afghanistan: Our top global health stories of 2026 Our readers are curious about all kinds of topics - take a look at the list of most viewed stories.\nClockwise from top left: Mark Shaheel Lal is the founder of Living Positive Fiji and a reconciliation officer for the Fiji Truth and Reconciliation Commission. He says: \"The majority of my friends, they got HIV through crystal meth.\" He was photographed at the AIDS conference in Rio de Janeiro, Brazil. The illustration for \"Why young girls are disguised as boys in Afghanistan.\" Bottom right: Rajeshwari, 44, is a chile pepper framer in India, grading the chiles she has picked in the fields.\" The farmers are mainly female - they say the work is too demanding for men. Illustration for the story \"These workers help train robots who could one day steal their jobs.\"\nClockwise from top left: Ian Cheibub for NPR; Hokyoung Kim for NPR; Viraj Nayar for NPR; and Faven Mulugeta for NPR.\nhide caption\nClockwise from top left: Ian Cheibub for NPR; Hokyoung Kim for NPR; Viraj Nayar for NPR; and Faven Mulugeta for NPR.\nWhat topics were top of mind for our readers in 2026?\nTo answer that question, we reviewed the most-read stories in our global health and development category.\nTopics in the headlines brought in many hundreds of thousands of views - measles, Ebola, the cataclysmic changes in U.S. foreign aid.\nBut our readers also had an eye for stories about obscure and inspiring subjects - like the lives of women red pepper farmers in India (they say men don't take on the crop because it's just too hard) and the flying docs of a tiny mountainous African nation.\nHere's what our dear readers flocked to this year.\nThe latest twists and turns for all-too-familiar diseases.\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+ "new_text": "From AI to Afghanistan: Our top global health stories of 2026 Our readers are curious about all kinds of topics - take a look at the list of most viewed stories.\nTop from left: Mark Shaheel Lal is an HIV activist in Fiji. He is HIV positive. Art for the story on why some Afghan girls disguise themselves as boys. Bottom from left: Art for the story on workers in India wearing headsets to record their work so AI robots can one day take over. Rajeshwari is a chile pepper framer in India.\nClockwise from top left: Ian Cheibub for NPR; Hokyoung Kim for NPR; Viraj Nayar for NPR; and Faven Mulugeta for NPR.\nhide caption\nClockwise from top left: Ian Cheibub for NPR; Hokyoung Kim for NPR; Viraj Nayar for NPR; and Faven Mulugeta for NPR.\nWhat topics were top of mind for our readers in 2026?\nTo answer that question, we reviewed the most-read stories in our global health and development category.\nTopics in the headlines brought in many hundreds of thousands of views - measles, Ebola, the cataclysmic changes in U.S. foreign aid.\nBut our readers also had an eye for stories about obscure and inspiring subjects - like the lives of women red pepper farmers in India (they say men don't take on the crop because it's just too hard) and the flying docs of a tiny mountainous African nation.\nHere's what our dear readers flocked to this year.\nThe latest twists and turns for all-too-familiar diseases.\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "topics - take a look at the list of most viewed stories."
+    ],
+    [
+     "del",
+     "Clockwise"
+    ],
+    [
+     "ins",
+     "Top"
+    ],
+    [
+     "eq",
+     "from"
+    ],
+    [
+     "del",
+     "top"
+    ],
+    [
+     "eq",
+     "left: Mark Shaheel Lal is"
+    ],
+    [
+     "del",
+     "the founder of Living Positive Fiji and a reconciliation officer"
+    ],
+    [
+     "ins",
+     "an HIV activist in Fiji. He is HIV positive. Art"
+    ],
+    [
+     "eq",
+     "for the"
+    ],
+    [
+     "del",
+     "Fiji Truth and Reconciliation Commission. He says: \"The majority of my friends, they got HIV through crystal meth.\" He was photographed at"
+    ],
+    [
+     "ins",
+     "story on why some Afghan girls disguise themselves as boys. Bottom from left: Art for"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "AIDS conference"
+    ],
+    [
+     "ins",
+     "story on workers"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "Rio de Janeiro, Brazil. The illustration for \"Why young girls are disguised as boys in Afghanistan.\" Bottom right: Rajeshwari, 44,"
+    ],
+    [
+     "ins",
+     "India wearing headsets to record their work so AI robots can one day take over. Rajeshwari"
+    ],
+    [
+     "eq",
+     "is a chile pepper framer in"
+    ],
+    [
+     "del",
+     "India, grading the chiles she has picked in the fields.\" The farmers are mainly female - they say the work is too demanding for men. Illustration for the story \"These workers help train robots who could one day steal their jobs.\""
+    ],
+    [
+     "ins",
+     "India."
+    ],
+    [
+     "eq",
+     "Clockwise from top left: Ian Cheibub for NPR; Hokyoung Kim for NPR;"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.432,
+  "numbers_changed": [
+   "44"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 3,
+  "blocks_added": 0,
+  "blocks_removed": 1,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 2.45,
+ "similarity": 0.7584,
+ "adjudicated_by": "rules"
+}
