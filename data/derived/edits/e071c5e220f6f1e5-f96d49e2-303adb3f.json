@@ -1,0 +1,172 @@
+{
+ "id": "e071c5e220f6f1e5-f96d49e2-303adb3f",
+ "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-20T11:52:42Z",
+ "date": "2026-12-20",
+ "old_title": "Derry: Three dead in house fire",
+ "new_title": "Derry: Three dead in house fire in Londonderry",
+ "old_text": "- Published\nThree people have died following a house fire in Londonderry.\nThe incident happened in a property on Marlborough Avenue shortly after 01:55 GMT on Saturday morning.\nPolice said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.\nAt the peak of the blaze, there were six fire appliances and a command support unit, including 37 firefighters at scene.\nThe operation has been scaled back, but part of the road remains closed with a cordon in place.\n\"We are working in partnership with Fire Service to establish the cause of the fire, and our officers remain at the scene, alongside NIFRS colleagues as our investigation continues,\" PSNI Det Insp Ballentine said.",
+ "new_text": "- Published\nEmergency services are continuing to investigate a fire in Londonderry in which three people died.\nThe incident happened in a property on Marlborough Avenue shortly after 01:55 GMT on Saturday morning.\nPolice said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.\nPeter Anderson, who lives on the street, described the loss as an \"absolute tragedy\", adding that the community would \"pull together to try to help as best we can\".\nSeÃ¡n Dolan GAA club said that it will be opening its doors to offer \"support to anyone who needs it during this difficult time\".\nIn a statement the Bishop of Derry Michael Router expressed his \"deep shock and sadness\".\n\"Such a sudden and devastating loss is heartbreaking at any time, but particularly so in the days leading up to Christmas.\n\"I ask for prayers for those who have died, for their grieving families and loved ones, and for the speedy recovery of those who have been hospitalised,\" he said. Adding that his thoughts are with the wider community and emergency crews who responded to the incident.\nAt the peak of the blaze, there were six fire appliances and a command support unit, including 37 firefighters at scene.\nThe Police Service of Northern Ireland (PSNI) said it is working with the fire service to establish the cause of the fire.\nIn a statement, the Northern Ireland Fire and Rescue Service (NIFRS) said they were \"faced with a well-developed fire on the ground floor of the property\" when they arrived at the scene.\nWestern area commander David Doherty said the fire service's \"thoughts and sympathies\" are with the families and friends of those who died.\nHe added that the crew provided medical care until the ambulance service took over but the three casualties were pronounced dead at the scene.\nOne of the people who was taken to hospital is in an intensive care unit.\nHe added that when \"tragedies like this happen we deal with trauma and we have to support our crews in that\".\nThe Social Democratic and Labour Party (SDLP) councillor John Boyle said the community had woken up to \"devastating news\".\nHe said there are \"no words really to describe just the level of shock\" in the community.\n\"Our hearts are going out to the families who have been impacted.\"\nSinn FÃ©in councillor Aisling Hutton said she feels \"absolutely devastated\".\n\"I don't even have any words, the whole city is grieving this morning at the news of the loss of life.\"\nShe described the deaths as \"tragic,\" adding that \"everyone's thoughts are with the families at this really, really devastating time and with the people who are in hospital\".\n\"This city is close-knit so the families will be well-known to lots of people, so there will be a lot of sore, sore hearts today.\"\nFoyle DUP MLA Julie Middleton said: \"This is absolutely devastating news and it will cause shock right across our city.\"\nShe added that the \"focus should be on the families of those who have lost their life and also with neighbours and others in the area dealing with such a tragic incident\".",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published"
+    ],
+    [
+     "del",
+     "Three people have died following"
+    ],
+    [
+     "ins",
+     "Emergency services are continuing to investigate"
+    ],
+    [
+     "eq",
+     "a"
+    ],
+    [
+     "del",
+     "house"
+    ],
+    [
+     "eq",
+     "fire in"
+    ],
+    [
+     "del",
+     "Londonderry."
+    ],
+    [
+     "ins",
+     "Londonderry in which three people died."
+    ],
+    [
+     "eq",
+     "The incident happened in a property on Marlborough Avenue shortly after 01:55"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "more taken to hospital for treatment for the effects of smoke inhalation."
+    ],
+    [
+     "ins",
+     "Peter Anderson, who lives on the street, described the loss as an \"absolute tragedy\", adding that the community would \"pull together to try to help as best we can\". SeÃ¡n Dolan GAA club said that it will be opening its doors to offer \"support to anyone who needs it during this difficult time\". In a statement the Bishop of Derry Michael Router expressed his \"deep shock and sadness\". \"Such a sudden and devastating loss is heartbreaking at any time, but particularly so in the days leading up to Christmas. \"I ask for prayers for those who have died, for their grieving families and loved ones, and for the speedy recovery of those who have been hospitalised,\" he said. Adding that his thoughts are with the wider community and emergency crews who responded to the incident."
+    ],
+    [
+     "eq",
+     "At the peak of the blaze, there were six fire appliances and a command support unit, including 37 firefighters at scene. The"
+    ],
+    [
+     "del",
+     "operation has been scaled back, but part"
+    ],
+    [
+     "ins",
+     "Police Service"
+    ],
+    [
+     "eq",
+     "of"
+    ],
+    [
+     "ins",
+     "Northern Ireland (PSNI) said it is working with"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "road remains closed with a cordon in place. \"We are working in partnership with Fire Service"
+    ],
+    [
+     "ins",
+     "fire service"
+    ],
+    [
+     "eq",
+     "to establish the cause of the"
+    ],
+    [
+     "del",
+     "fire,"
+    ],
+    [
+     "ins",
+     "fire. In a statement, the Northern Ireland Fire"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "our officers remain"
+    ],
+    [
+     "ins",
+     "Rescue Service (NIFRS) said they were \"faced with a well-developed fire on the ground floor of the property\" when they arrived"
+    ],
+    [
+     "eq",
+     "at the"
+    ],
+    [
+     "del",
+     "scene, alongside NIFRS colleagues"
+    ],
+    [
+     "ins",
+     "scene. Western area commander David Doherty said the fire service's \"thoughts and sympathies\" are with the families and friends of those who died. He added that the crew provided medical care until the ambulance service took over but the three casualties were pronounced dead at the scene. One of the people who was taken to hospital is in an intensive care unit. He added that when \"tragedies like this happen we deal with trauma and we have to support our crews in that\". The Social Democratic and Labour Party (SDLP) councillor John Boyle said the community had woken up to \"devastating news\". He said there are \"no words really to describe just the level of shock\" in the community. \"Our hearts are going out to the families who have been impacted.\" Sinn FÃ©in councillor Aisling Hutton said she feels \"absolutely devastated\". \"I don't even have any words, the whole city is grieving this morning at the news of the loss of life.\" She described the deaths"
+    ],
+    [
+     "eq",
+     "as"
+    ],
+    [
+     "ins",
+     "\"tragic,\" adding that \"everyone's thoughts are with the families at this really, really devastating time and with the people who are in hospital\". \"This city is close-knit so the families will be well-known to lots of people, so there will be a lot of sore, sore hearts today.\" Foyle DUP MLA Julie Middleton said: \"This is absolutely devastating news and it will cause shock right across"
+    ],
+    [
+     "eq",
+     "our"
+    ],
+    [
+     "del",
+     "investigation continues,\" PSNI Det Insp Ballentine said."
+    ],
+    [
+     "ins",
+     "city.\" She added that the \"focus should be on the families of those who have lost their life and also with neighbours and others in the area dealing with such a tragic incident\"."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 4.0488,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 1,
+  "blocks_added": 4,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 3.1,
+ "similarity": 0.7514,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "0d99cb50e5cb5f80-b51f9647-195c45f3",
+ "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf",
+ "domain": "www.dw.com",
+ "source": "Deutsche Welle",
+ "country": "Germany",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-20T11:58:16Z",
+ "date": "2026-12-20",
+ "old_title": "China 'Dune' premiere canceled amid rumored costume furore",
+ "new_title": "China 'Dune' premiere canceled amid rumored costume furor",
+ "old_text": "The Chinese premiere of the movie \"Dune: Part Three\" scheduled for Monday and Tuesday next week has been cancelled, according to a post by the film's official account on Chinese social media platform Weibo on Saturday.\nAlthough the post gave no details on the reason for the cancellation, saying it was \"due to changes in event arrangements,\" reports have been circulating that the Chinese government has been angered by news that one of star Timothee Chalamet's costumes was inspired by the Dalai Lama, Tibet's spiritual leader, whom Beijing views as a separatist.\nSeveral cinemas later released statements confirming they would not be screening the film as scheduled.\nWhat do we know about the 'Dune' costume furore?\nThe US cinema magazine The Hollywood Reporter cited Beijing regulators as saying that a \"red line\" had been crossed in having Chalamet, who plays the film's protagonist, Paul Atreides, wear a robe whose designer has said the costume was modeled on one worn by the Dalai Lama.\n\"It was inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy,\" Jacqueline West told W magazine in an interview published earlier this month.\nWest said that Chamalet had \"loved it\" and had even spoken of sinking \"like an ascetic in a yoga position on the floor\" when he put it on.\nThe director of the film, Denis Villeneuve, had been due to attend the Chinese premiere in Beijing on December 21-22, according to an earlier statement on the film's official Weibo account.\n\"Dune: Part Three\" is the final instalment in Villeneuve's adaptation of Frank Herbert's classic science-fiction books. It had its world premiere in Los Angeles on Wednesday.\nThe films and books recount the story of Atreides, a young scion of a noble family who ends up as the leader of a people inhabiting a desert planet that fights a powerful galactic empire in a holy war.\nBeijing has condemned any contacts between foreign governments and the Dalai Lama, 91, who won the Nobel Peace Prize in 1989 partly for his efforts to bring about reconciliation and compromise in relations between China and Tibet, which China considers an unalienable part of its territory and has ruled since 1951, forcing the Dalai Lama into exile.",
+ "new_text": "The Chinese premiere of the movie \"Dune: Part Three\" scheduled for Monday and Tuesday next week has been cancelled, according to a post by the film's official account on Chinese social media platform Weibo on Saturday.\nAlthough the post gave no details on the reason for the cancellation, saying it was \"due to changes in event arrangements,\" reports have been circulating that the Chinese government has been angered by news that one of star Timothee Chalamet's costumes was inspired by the Dalai Lama, Tibet's spiritual leader, whom Beijing views as a separatist.\nSeveral cinemas later released statements confirming they would not be screening the film as scheduled.\nWhat do we know about the 'Dune' costume furor?\nThe US cinema magazine The Hollywood Reporter cited Beijing regulators as saying that a \"red line\" had been crossed in having Chalamet, who plays the film's protagonist, Paul Atreides, wear a robe whose designer has said the costume was modeled on one worn by the Dalai Lama.\n\"It was inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy,\" Jacqueline West told W magazine in an interview published earlier this month.\nWest said that Chamalet had \"loved it\" and had even spoken of sinking \"like an ascetic in a yoga position on the floor\" when he put it on.\nThe director of the film, Denis Villeneuve, had been due to attend the Chinese premiere in Beijing on December 21-22, according to an earlier statement on the film's official Weibo account.\n\"Dune: Part Three\" is the final instalment in Villeneuve's adaptation of Frank Herbert's classic science-fiction books. It had its world premiere in Los Angeles on Wednesday.\nThe films and books recount the story of Atreides, a young scion of a noble family who ends up as the leader of a people inhabiting a desert planet that fights a powerful galactic empire in a holy war.\nBeijing has condemned any contacts between foreign governments and the Dalai Lama, 91, who won the Nobel Peace Prize in 1989 partly for his efforts to bring about reconciliation and compromise in relations between China and Tibet, which China considers an unalienable part of its territory and has ruled since 1951, forcing the Dalai Lama into exile.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "the film as scheduled. What do we know about the 'Dune' costume"
+    ],
+    [
+     "del",
+     "furore?"
+    ],
+    [
+     "ins",
+     "furor?"
+    ],
+    [
+     "eq",
+     "The US cinema magazine The Hollywood Reporter cited Beijing regulators as saying"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0053,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9945,
+ "adjudicated_by": "rules"
+}
