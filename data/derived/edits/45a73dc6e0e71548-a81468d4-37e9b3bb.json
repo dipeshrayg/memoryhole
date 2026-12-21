@@ -1,0 +1,73 @@
+{
+ "id": "45a73dc6e0e71548-a81468d4-37e9b3bb",
+ "url": "https://www.npr.org/2026/12/20/nx-s1-6068276/pricey-parkinsons-drug-is-a-stretch-for-some-patients",
+ "domain": "www.npr.org",
+ "source": "NPR Health",
+ "country": "United States",
+ "category": "health",
+ "lang": "en",
+ "detected_at": "2026-12-21T14:59:03Z",
+ "date": "2026-12-21",
+ "old_title": "Pricey Parkinson's drug is a stretch for some patients",
+ "new_title": "Pricey Parkinson's drug is a stretch for some patients",
+ "old_text": "Pricey Parkinson's drug is a stretch for some patients\nAudio will be available later today.\nA new kind of Parkinson's drug can be taken just once a day, but it costs nearly $59,000 a year. Insurance coverage has been hit or miss since the drug was approved by the FDA in September.",
+ "new_text": "Pricey Parkinson's drug is a stretch for some patients\nA new kind of Parkinson's drug can be taken just once a day, but it costs nearly $59,000 a year. Insurance coverage has been hit or miss since the drug was approved by the FDA in September.\nAYESHA RASCOE, HOST:\nSome generic medicines that treat Parkinson's disease need to be taken every few hours. A new drug approved by the Food and Drug Administration only has to be taken once a day, but it costs nearly $59,000 a year. Here's NPR pharmaceuticals correspondent Sydney Lupkin.\nSYDNEY LUPKIN, BYLINE: Raymond Brower, a 71-year-old retiree living in West Berlin, New Jersey, told me he was fly fishing when he couldn't tie a knot in his fishing line - something he'd done a million times before.\nRAYMOND BROWER: This left hand just doesn't want to move the way it should.\nLUPKIN: He said his left hand didn't want to move the way it should. He was diagnosed with Parkinson's disease two years ago, but he says he's only just now starting to accept it. Parkinson's can affect speech, movement and sleep.\nBROWER: I didn't deny it. But I didn't realize the stuff was going to lose, you know?\nLUPKIN: He tries to stay active, but the Parkinson's drugs that have been around for decades haven't worked for him. So when the FDA approved Juvmo - the new drug - he wanted to try it. People with Parkinson's disease don't have enough dopamine. Juvmo is a kind of a workaround.\nSNEHA MANTRI: It's not dopamine per se, but it sort of tricks your brain into thinking that there's more dopamine around than there really is.\nLUPKIN: That's Dr. Sneha Mantri, a neurologist who's also chief medical officer of the Parkinson's Foundation. Besides being more convenient, Juvmo also acts on different dopamine receptors than the other drugs. AbbVie, the company that makes Juvmo, set the price at $58,800 a year.\nMANTRI: The way that it's been priced, I think, really shuts a lot of people out.\nLUPKIN: The nonprofit Institute for Clinical and Economic Review - or ICER - analyzes how much drugs are worth. Here's its CEO, Sarah Emond.\nSARAH EMOND: Given the modest benefits that AbbVie has been able to demonstrate through its clinical trial program for this drug and uncertainty about long-term safety, a fair price for this drug is about $6,900 a year.\nLUPKIN: AbbVie, quote, \"strongly disagrees,\" saying ICER's analysis doesn't account for the complexity of Parkinson's disease or patient experiences. Insurance coverage has been hit or miss. The company is offering a free starter pack for patients with a prescription. That means 40 days of gradually increasing doses to help patients adjust to a regular-strength pill. This process is called titration. Ameet Sarpatwari, a professor at Harvard Medical School who studies drug policy, called it a marketing strategy.\nAMEET SARPATWARI: So the free titration pack is analogous to free samples at the doctor's office. And the strategy is that once you've hooked patients on a drug, it's more likely they'll continue on it.\nLUPKIN: He says it also puts pressure on insurance companies to say yes.\nSARPATWARI: Patients and their families can say the drug has already improved motor symptoms, and you, insurer, should not deprive me of that.\nLUPKIN: AbbVie says the starter packs help doctors and their patients figure out the right dose and how they'll respond to it for free. The company is working with insurers to expand access and offers financial assistance and other support for patients who need it. As for Raymond Brower, his Medicare plan did not cover Juvmo, so he and his wife had a talk. He would try the free titration pack, and then they would pay for three months of the drug out of pocket - $15,000 if it worked.\nBROWER: Most people can't do that, you know? It's a shame.\nLUPKIN: Weeks later, he got a lucky break. He says his insurance plan finally agreed to cover Juvmo after his neurologist appealed. Then came another twist. He ran out of free pills before his first Juvmo bottle arrived. AbbVie tells patients to have their next dose ready as soon as they run out of the free ones. Brower's wife, Suzann, spent two days calling his neurologist, AbbVie and specialty pharmacies to get the drug.\nSUZANN BROWER: They were scrambling trying to find it between their different vendors they use to get the product. But they couldn't commit to saying, yeah, we'll get it to you on this date.\nLUPKIN: AbbVie says there's no Juvmo shortage, but that delays within the complex healthcare system can arise when a drug is new. After NPR reached out to AbbVie about Brower's situation, the company helped overnight the medicine to him.\nSydney Lupkin, NPR News.\nCopyright © 2026 NPR. All rights reserved. Visit our website terms of use and permissions pages at www.npr.org for further information.\nAccuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR's programming is the audio record.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Pricey Parkinson's drug is a stretch for some patients"
+    ],
+    [
+     "del",
+     "Audio will be available later today."
+    ],
+    [
+     "eq",
+     "A new kind of Parkinson's drug can be taken just once a"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "or miss since the drug was approved by the FDA in September."
+    ],
+    [
+     "ins",
+     "AYESHA RASCOE, HOST: Some generic medicines that treat Parkinson's disease need to be taken every few hours. A new drug approved by the Food and Drug Administration only has to be taken once a day, but it costs nearly $59,000 a year. Here's NPR pharmaceuticals correspondent Sydney Lupkin. SYDNEY LUPKIN, BYLINE: Raymond Brower, a 71-year-old retiree living in West Berlin, New Jersey, told me he was fly fishing when he couldn't tie a knot in his fishing line - something he'd done a million times before. RAYMOND BROWER: This left hand just doesn't want to move the way it should. LUPKIN: He said his left hand didn't want to move the way it should. He was diagnosed with Parkinson's disease two years ago, but he says he's only just now starting to accept it. Parkinson's can affect speech, movement and sleep. BROWER: I didn't deny it. But I didn't realize the stuff was going to lose, you know? LUPKIN: He tries to stay active, but the Parkinson's drugs that have been around for decades haven't worked for him. So when the FDA approved Juvmo - the new drug - he wanted to try it. People with Parkinson's disease don't have enough dopamine. Juvmo is a kind of a workaround. SNEHA MANTRI: It's not dopamine per se, but it sort of tricks your brain into thinking that there's more dopamine around than there really is. LUPKIN: That's Dr. Sneha Mantri, a neurologist who's also chief medical officer of the Parkinson's Foundation. Besides being more convenient, Juvmo also acts on different dopamine receptors than the other drugs. AbbVie, the company that makes Juvmo, set the price at $58,800 a year. MANTRI: The way that it's been priced, I think, really shuts a lot of people out. LUPKIN: The nonprofit Institute for Clinical and Economic Review - or ICER - analyzes how much drugs are worth. Here's its CEO, Sarah Emond. SARAH EMOND: Given the modest benefits that AbbVie has been able to demonstrate through its clinical trial program for this drug and uncertainty about long-term safety, a fair price for this drug is about $6,900 a year. LUPKIN: AbbVie, quote, \"strongly disagrees,\" saying ICER's analysis doesn't account for the complexity of Parkinson's disease or patient experiences. Insurance coverage has been hit or miss. The company is offering a free starter pack for patients with a prescription. That means 40 days of gradually increasing doses to help patients adjust to a regular-strength pill. This process is called titration. Ameet Sarpatwari, a professor at Harvard Medical School who studies drug policy, called it a marketing strategy. AMEET SARPATWARI: So the free titration pack is analogous to free samples at the doctor's office. And the strategy is that once you've hooked patients on a drug, it's more likely they'll continue on it. LUPKIN: He says it also puts pressure on insurance companies to say yes. SARPATWARI: Patients and their families can say the drug has already improved motor symptoms, and you, insurer, should not deprive me of that. LUPKIN: AbbVie says the starter packs help doctors and their patients figure out the right dose and how they'll respond to it for free. The company is working with insurers to expand access and offers financial assistance and other support for patients who need it. As for Raymond Brower, his Medicare plan did not cover Juvmo, so he and his wife had a talk. He would try the free titration pack, and then they would pay for three months of the drug out of pocket - $15,000 if it worked. BROWER: Most people can't do that, you know? It's a shame. LUPKIN: Weeks later, he got a lucky break. He says his insurance plan finally agreed to cover Juvmo after his neurologist appealed. Then came another twist. He ran out of free pills before his first Juvmo bottle arrived. AbbVie tells patients to have their next dose ready as soon as they run out of the free ones. Brower's wife, Suzann, spent two days calling his neurologist, AbbVie and specialty pharmacies to get the drug. SUZANN BROWER: They were scrambling trying to find it between their different vendors they use to get the product. But they couldn't commit to saying, yeah, we'll get it to you on this date. LUPKIN: AbbVie says there's no Juvmo shortage, but that delays within the complex healthcare system can arise when a drug is new. After NPR reached out to AbbVie about Brower's situation, the company helped overnight the medicine to him. Sydney Lupkin, NPR News. Copyright © 2026 NPR. All rights reserved. Visit our website terms of use and permissions pages at www.npr.org for further information. Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR's programming is the audio record."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 15.8846,
+  "numbers_changed": [
+   "15,000",
+   "2026",
+   "40",
+   "58,800",
+   "59,000",
+   "6,900",
+   "71"
+  ],
+  "market_figures_changed": [
+   "$15,000",
+   "$58,800",
+   "$59,000",
+   "$6,900"
+  ],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 1.137,
+ "similarity": 0.8555,
+ "adjudicated_by": "rules"
+}

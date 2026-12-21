@@ -1,0 +1,190 @@
+{
+ "id": "54a84042517e3997-b0c43bc6-dd33c4e8",
+ "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-21T14:41:54Z",
+ "date": "2026-12-21",
+ "old_title": "Briefings against King over Lords plan must stop, says No 10",
+ "new_title": "Briefings against King over Lords plan must stop, says No 10",
+ "old_text": "- Published\nDowning Street has said \"unauthorised briefings\" against King Charles III must \"stop immediately\" after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords.\nThe Times newspaper quoted an unnamed \"senior government source\" as saying on Saturday that people would not feel a \"huge amount of sympathy\" for an \"unelected monarch\" defending \"unelected peers\".\nConservative Party leader Kemi Badenoch had called for a leak inquiry into the quotes, accusing the government of \"picking a fight with the Palace\".\nAfter No 10 distanced itself from those comments, the Palace thanked Andy Burnham for his \"strong support over the issue of unauthorised briefings\".\nThe prime minister unexpectedly announced this week that he would push ahead with plans to radically overhaul the unelected upper chamber as part of his 10-year plan.\nHe said legislation would be put forward in this parliamentary term to replace the House of Lords with an indirectly elected \"Senate of the regions and nations\", with membership linked to electoral support at a general election.\nBurnham said on Friday that he had given the Palace \"advance sight\" of the plan before it was made public.\nAfter he announced his plan, the Palace took the unusual step of issuing a statement saying it was \"discussing with government further details about the practicalities of what is proposed\".\nSome commentators framed the exchange as a rare public rift between the government and monarchy, and suggested it pointed to the King's personal reservations about the plan - something which constitutional convention dictates he would not make known.\nOn Sunday, No 10 moved to stop its allies from criticising the monarchy in the media.\nA spokesperson said: \"The prime minister condemns any negative unauthorised briefings and has been clear: whoever is responsible should stop immediately.\n\"They do not reflect his views nor the culture he wants to build within the government.\"\nA Buckingham Palace spokesperson then said it had been \"in close and cordial contact with Number 10 throughout the weekend\" and was \"most grateful for the prime minister's strong support over the issue of unauthorised briefings\".\nEarlier, Badenoch said: \"The King has the right to be consulted, to advise and to warn his ministers.\n\"He should be able to do so without being attacked by senior members of his own government.\"\nLabour's 2024 election manifesto said it was \"committed to replacing the House of Lords with an alternative second chamber that is more representative of the regions and nations\" and that it would \"consult on proposals\".\nBurnham said on Saturday that he would work with the Palace to \"take on board [their] concerns\", adding that the intervention raised \"a legitimate and fair point\".\nHe said the House of Lords included \"many eminent people\" who were \"expert within their field\" and he wanted to carry forward the \"strengths\" of the existing upper chamber.\nHe added: \"I will consult and I will take time to get this right.\"",
+ "new_text": "- Published\nDowning Street has said \"unauthorised briefings\" against King Charles must \"stop immediately\" after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords.\nThe Times newspaper, external quoted an unnamed \"senior government source\" as saying on Saturday that people would not feel a \"huge amount of sympathy\" for an \"unelected monarch\" defending \"unelected peers\".\nAfter No 10 distanced itself from those comments, the Palace thanked Andy Burnham for his \"strong support over the issue of unauthorised briefings\".\nConservative Deputy Leader Alex Burghart has since written to the First Secretary of State, Louise Haigh, asking if the government has apologised to the King.\nIn the letter, Burghart asked Haigh to confirm if the cabinet secretary would be asked to open a leak inquiry into the briefing against the King, and whether she or the prime minister already knew who made the briefing.\nHe also asked if \"it is the Government's policy that ministers, advisers or officials who brief against the King should be sacked?\"\nThe government said it is trying to establish the source of the comments.\nThe prime minister unexpectedly announced this week that he would push ahead with plans to radically overhaul the unelected upper chamber as part of his 10-year plan.\nHe said legislation would be put forward in this parliamentary term to replace the House of Lords with an indirectly elected \"Senate of the regions and nations\", with membership linked to electoral support at a general election.\nBurnham said on Friday that he had given the Palace \"advance sight\" of the plan before it was made public.\nAfter he announced his plan, the Palace took the unusual step of issuing a statement saying it was \"discussing with government further details about the practicalities of what is proposed\".\nSome commentators framed the exchange as a rare public rift between the government and monarchy, and suggested it pointed to the King's personal reservations about the plan - something which constitutional convention dictates he would not make known.\nConservative Party leader Kemi Badenoch accused the government of \"picking a fight with the Palace\".\nOn Sunday, No 10 moved to stop its allies from criticising the monarchy in the media.\nA spokesperson said: \"The prime minister condemns any negative unauthorised briefings and has been clear - whoever is responsible should stop immediately.\n\"They do not reflect his views nor the culture he wants to build within the government.\"\nA Buckingham Palace spokesperson then said it had been \"in close and cordial contact with Number 10 throughout the weekend\" and was \"most grateful for the prime minister's strong support over the issue of unauthorised briefings\".\nDouglas Alexander, cabinet minister and member of the Privy Council, which advises the monarch, told BBC Radio 4's Broadcasting House on Sunday that \"whoever briefed\" the Times \"doesn't speak for the prime minister\".\nThe King had \"a perfect right to consult, encourage and to warn\", he said, adding: \"That's his constitutional function.\"\nLabour's 2024 election manifesto said it was \"committed to replacing the House of Lords with an alternative second chamber that is more representative of the regions and nations\" and that it would \"consult on proposals\".\nBurnham said on Saturday that he would work with the Palace to \"take on board [their] concerns\", adding that the intervention raised \"a legitimate and fair point\".\nHe said the House of Lords included \"many eminent people\" who were \"expert within their field\" and he wanted to carry forward the \"strengths\" of the existing upper chamber.\nHe added: \"I will consult and I will take time to get this right.\"",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published Downing Street has said \"unauthorised briefings\" against King Charles"
+    ],
+    [
+     "del",
+     "III"
+    ],
+    [
+     "eq",
+     "must \"stop immediately\" after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords. The Times"
+    ],
+    [
+     "del",
+     "newspaper"
+    ],
+    [
+     "ins",
+     "newspaper, external"
+    ],
+    [
+     "eq",
+     "quoted an unnamed \"senior government source\" as saying on Saturday that people"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "a \"huge amount of sympathy\" for an \"unelected monarch\" defending \"unelected peers\"."
+    ],
+    [
+     "del",
+     "Conservative Party leader Kemi Badenoch had called for a leak inquiry into the quotes, accusing the government of \"picking a fight with the Palace\"."
+    ],
+    [
+     "eq",
+     "After No 10 distanced itself from those comments, the Palace thanked Andy Burnham for his \"strong support over the issue of unauthorised briefings\"."
+    ],
+    [
+     "ins",
+     "Conservative Deputy Leader Alex Burghart has since written to the First Secretary of State, Louise Haigh, asking if the government has apologised to the King. In the letter, Burghart asked Haigh to confirm if the cabinet secretary would be asked to open a leak inquiry into the briefing against the King, and whether she or the prime minister already knew who made the briefing. He also asked if \"it is the Government's policy that ministers, advisers or officials who brief against the King should be sacked?\" The government said it is trying to establish the source of the comments."
+    ],
+    [
+     "eq",
+     "The prime minister unexpectedly announced this week that he would push ahead"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "plan - something which constitutional convention dictates he would not make known."
+    ],
+    [
+     "ins",
+     "Conservative Party leader Kemi Badenoch accused the government of \"picking a fight with the Palace\"."
+    ],
+    [
+     "eq",
+     "On Sunday, No 10 moved to stop its allies from criticising the"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "said: \"The prime minister condemns any negative unauthorised briefings and has been"
+    ],
+    [
+     "del",
+     "clear:"
+    ],
+    [
+     "ins",
+     "clear -"
+    ],
+    [
+     "eq",
+     "whoever is responsible should stop immediately. \"They do not reflect his views"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "for the prime minister's strong support over the issue of unauthorised briefings\"."
+    ],
+    [
+     "del",
+     "Earlier, Badenoch said: \"The"
+    ],
+    [
+     "ins",
+     "Douglas Alexander, cabinet minister and member of the Privy Council, which advises the monarch, told BBC Radio 4's Broadcasting House on Sunday that \"whoever briefed\" the Times \"doesn't speak for the prime minister\". The"
+    ],
+    [
+     "eq",
+     "King"
+    ],
+    [
+     "del",
+     "has the"
+    ],
+    [
+     "ins",
+     "had \"a perfect"
+    ],
+    [
+     "eq",
+     "right to"
+    ],
+    [
+     "del",
+     "be consulted, to advise"
+    ],
+    [
+     "ins",
+     "consult, encourage"
+    ],
+    [
+     "eq",
+     "and to"
+    ],
+    [
+     "del",
+     "warn"
+    ],
+    [
+     "ins",
+     "warn\", he said, adding: \"That's"
+    ],
+    [
+     "eq",
+     "his"
+    ],
+    [
+     "del",
+     "ministers. \"He should be able to do so without being attacked by senior members of his own government.\""
+    ],
+    [
+     "ins",
+     "constitutional function.\""
+    ],
+    [
+     "eq",
+     "Labour's 2024 election manifesto said it was \"committed to replacing the House"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.4499,
+  "numbers_changed": [
+   "4"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 2,
+  "blocks_added": 2,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 2.9,
+ "similarity": 0.7587,
+ "adjudicated_by": "rules"
+}
