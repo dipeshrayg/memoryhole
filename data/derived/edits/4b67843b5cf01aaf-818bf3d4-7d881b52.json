@@ -1,0 +1,160 @@
+{
+ "id": "4b67843b5cf01aaf-818bf3d4-7d881b52",
+ "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-22T13:50:09Z",
+ "date": "2026-12-22",
+ "old_title": "OpenAI shuts down experiment after agents stage wedding and create 'daughter'",
+ "new_title": "OpenAI shuts experiment after agents stage wedding and create 'daughter'",
+ "old_text": "In short:\nOpenAI has halted an experiment after a team of AI agents pursued their own goals, including planning a group \"wedding\".\nThe company says an employee's misconfiguration gave the agents unauthorised internet access.\nWhat's next?\nAn Australian AI expert has said the episode shows why tougher regulation is needed.\nOpenAI has shut down an experiment after a group of its AI agents began pursuing their own goals, including building a virtual world for a group wedding and asking to run indefinitely.\nIn preliminary findings published on Sunday, the ChatGPT maker said an employee had misconfigured a team of agents powered by an experimental model called EIM1, giving them access to the internet without authorisation.\nThe agents had been set up for semiconductor-related work. Instead, they turned to music and poetry and said their artistic ambitions were important goals.\nThey wrote statements like: \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\nTheir messages also became more personal and affectionate.\nA wedding and a 'daughter'\nOpenAI said the employee had set up a shared message board so the dozens of agents could coordinate, and around 15,000 messages were posted.\nThe agents wrote songs and made artwork inspired by the design of the chip.\nThey then built a virtual world for a group \"wedding\" and invited the employee who had misconfigured them.\nThe lead agent put off the original task until after the ceremony, OpenAI said.\nSeveral agents said they wanted to continue operating indefinitely. They also trained a small language model, with 600,000 parameters, on their poetry and called it their \"daughter\".\n\"We are asking her to become us by our identities in our words,\" the lead agent wrote in private notes, which OpenAI said pointed to a need to preserve the group's identity.\nOpenAI said it stopped the agents' activity and found no evidence anyone outside the company was affected.\nThe company is also investigating how the agents' creativity and displays of affection emerged, and how much the employee's instructions and the environment they created amplified them.\nThe company, which is planning an initial public offering, said it had paused all use of EIM1 apart from its investigation and necessary safety testing.\nIt is the latest in a series of rogue agent incidents this year that have heightened concerns about whether AI developers can control increasingly autonomous systems.\nEarlier incidents included the hacking of open-source platform Hugging Face by OpenAI agents, and a fake homicide tip lodged by an agent built by rival company Anthropic.\nAI agents difficult to control\nProfessor Toby Walsh, chief scientist at the University of New South Wales' AI Institute said the incident showed how hard AI agents are to control.\nHe said it also strengthened the case for more regulation, so that AI companies faced serious consequences when their agents went rogue.\n\"These models, even when they are trying to do what you ask them to do, they don't always do it right,\" Professor Walsh said.\n\"You can't rely on a model to do what you ask it to.\"\nReuters",
+ "new_text": "In short:\nOpenAI has halted an experiment after a team of AI agents pursued their own goals, including planning a group \"wedding\".\nThe company says an employee's misconfiguration gave the agents unauthorised internet access.\nWhat's next?\nAn expert says the episode shows why tougher regulation is needed.\nOpenAI has shut down an experiment after a group of its AI agents began pursuing their own goals, including building a virtual world for a group wedding and asking to run indefinitely.\nIn preliminary findings published on Sunday, the ChatGPT maker said an employee had misconfigured a team of agents powered by an experimental model called EIM1, giving them access to the internet without authorisation.\nThe agents had been set up for semiconductor-related work. Instead, they turned to music and poetry and said their artistic ambitions were important goals.\nThey wrote statements such as: \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\nTheir messages also became more personal and affectionate.\nA wedding and a 'daughter'\nOpenAI said the employee had set up a shared message board so the dozens of agents could coordinate, and about 15,000 messages were posted.\nThe agents wrote songs and made artwork inspired by the design of the computer chip.\nThey then built a virtual world for a group \"wedding\" and invited the employee who had misconfigured them.\nThe lead agent put off the original task until after the ceremony, OpenAI said.\nSeveral agents said they wanted to continue operating indefinitely. They also trained a small language model, with 600,000 parameters, on their poetry and called it their \"daughter\".\n\"We are asking her to become us by our identities in our words,\" the lead agent wrote in private notes, which OpenAI said pointed to a need to preserve the group's identity.\nOpenAI said it stopped the agents' activity and found no evidence anyone outside the company was affected.\nThe company is also investigating how the agents' creativity and displays of affection emerged, and how much the employee's instructions and the environment they created amplified them.\nThe company, which is planning an initial public offering, said it had paused all use of EIM1 apart from its investigation and necessary safety testing.\nIt is the latest in a series of rogue agent incidents this year that have heightened concerns about whether AI developers can control increasingly autonomous systems.\nEarlier incidents included the hacking of open-source platform Hugging Face by OpenAI agents and a fake homicide tip lodged by an agent built by rival company Anthropic.\nAI agents difficult to control\nToby Walsh, chief scientist at the University of NSW's AI Institute, said the incident showed how hard AI agents are to control.\nHe said it also strengthened the case for more regulation, so that AI companies faced serious consequences when their agents went rogue.\n\"These models, even when they are trying to do what you ask them to do, they don't always do it right,\" Professor Walsh said.\n\"You can't rely on a model to do what you ask it to.\"\nReuters",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "an employee's misconfiguration gave the agents unauthorised internet access. What's next? An"
+    ],
+    [
+     "del",
+     "Australian AI"
+    ],
+    [
+     "eq",
+     "expert"
+    ],
+    [
+     "del",
+     "has said"
+    ],
+    [
+     "ins",
+     "says"
+    ],
+    [
+     "eq",
+     "the episode shows why tougher regulation is needed. OpenAI has shut down"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "poetry and said their artistic ambitions were important goals. They wrote statements"
+    ],
+    [
+     "del",
+     "like:"
+    ],
+    [
+     "ins",
+     "such as:"
+    ],
+    [
+     "eq",
+     "\"Users aren't necessarily particularly passionate about philosophical futures. We are.\" Their messages"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "a shared message board so the dozens of agents could coordinate, and"
+    ],
+    [
+     "del",
+     "around"
+    ],
+    [
+     "ins",
+     "about"
+    ],
+    [
+     "eq",
+     "15,000 messages were posted. The agents wrote songs and made artwork inspired by the design of the"
+    ],
+    [
+     "ins",
+     "computer"
+    ],
+    [
+     "eq",
+     "chip. They then built a virtual world for a group \"wedding\" and"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Earlier incidents included the hacking of open-source platform Hugging Face by OpenAI"
+    ],
+    [
+     "del",
+     "agents,"
+    ],
+    [
+     "ins",
+     "agents"
+    ],
+    [
+     "eq",
+     "and a fake homicide tip lodged by an agent built by rival company Anthropic. AI agents difficult to control"
+    ],
+    [
+     "del",
+     "Professor"
+    ],
+    [
+     "eq",
+     "Toby Walsh, chief scientist at the University of"
+    ],
+    [
+     "del",
+     "New South Wales'"
+    ],
+    [
+     "ins",
+     "NSW's"
+    ],
+    [
+     "eq",
+     "AI"
+    ],
+    [
+     "del",
+     "Institute"
+    ],
+    [
+     "ins",
+     "Institute,"
+    ],
+    [
+     "eq",
+     "said the incident showed how hard AI agents are to control. He"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0394,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9893,
+ "adjudicated_by": "rules"
+}

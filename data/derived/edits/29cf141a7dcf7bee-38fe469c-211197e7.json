@@ -1,0 +1,224 @@
+{
+ "id": "29cf141a7dcf7bee-38fe469c-211197e7",
+ "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-22T13:57:49Z",
+ "date": "2026-12-22",
+ "old_title": "Tottenham agree to sell Richarlison to Trabzonspor",
+ "new_title": "Richarlison transfer news: Brazil striker agrees to join Trabzonspor from Tottenham",
+ "old_text": "- Published\nTottenham have agreed to sell Brazil forward Richarlison to Turkish side Trabzonspor in a deal worth about Â£10m.\nThe 29-year-old's only top flight appearance this season came in a defeat by Brentford in August before Tottenham left him out when they submitted their Premier League squad.\nHis only other outing came when he scored for the under-21s against Cheltenham Town in the EFL Trophy.\nSpurs signed Richarlison from Everton in July 2022 in a deal believed to have been worth about Â£60m.\nA switch to Tranbzonspor is dependent on him agreeing personal terms, though the forward is believed to be open to the move.\nThe Brazil international almost moved back to Everton in the summer but the Â£35m move broke down after he failed to agree personal terms with the Toffees.\nRicharlison was eager to strike a deal with Spurs to leave for free at that time but Tottenham did not consider that a realistic option.\nHis contract at the London club runs until the end of the season, with Spurs having an option to extend it for a further year.\nRicharlison was Tottenham's top scorer in the league last season with 11 goals in 32 appearances and was a key figure during their struggle for top-flight survival, which was secured on the final day.",
+ "new_text": "- Published\nRicharlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.\nTottenham agreed to sell the Brazil forward for about Â£10m on Monday.\nThe 29-year-old's only top-flight appearance this season came in a defeat by Brentford in August before Spurs left him out when they submitted their Premier League squad.\nHis only other outing came when he scored for the under-21s against Cheltenham Town in the EFL Trophy.\nSpurs signed Richarlison from Everton in July 2022 in a five-year deal believed to have been worth about Â£60m.\nRicharlison almost moved back to Everton in the summer, but a Â£35m deal broke down after he failed to accept personal terms with the Toffees.\nHe was eager to strike a deal with Spurs to leave for free at that time, but Tottenham did not consider that a realistic option.\nRicharlison was Tottenham's top scorer in the league last season with 11 goals in 32 appearances and was a key figure during their struggle for top-flight survival, which was secured on the final day.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published"
+    ],
+    [
+     "ins",
+     "Richarlison is set to join Trabzonspor from"
+    ],
+    [
+     "eq",
+     "Tottenham"
+    ],
+    [
+     "del",
+     "have"
+    ],
+    [
+     "ins",
+     "after agreeing personal terms with the Turkish side. Tottenham"
+    ],
+    [
+     "eq",
+     "agreed to sell"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "Brazil forward"
+    ],
+    [
+     "del",
+     "Richarlison to Turkish side Trabzonspor in a deal worth"
+    ],
+    [
+     "ins",
+     "for"
+    ],
+    [
+     "eq",
+     "about"
+    ],
+    [
+     "del",
+     "Â£10m."
+    ],
+    [
+     "ins",
+     "Â£10m on Monday."
+    ],
+    [
+     "eq",
+     "The 29-year-old's only"
+    ],
+    [
+     "del",
+     "top flight"
+    ],
+    [
+     "ins",
+     "top-flight"
+    ],
+    [
+     "eq",
+     "appearance this season came in a defeat by Brentford in August before"
+    ],
+    [
+     "del",
+     "Tottenham"
+    ],
+    [
+     "ins",
+     "Spurs"
+    ],
+    [
+     "eq",
+     "left him out when they submitted their Premier League squad. His only"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "EFL Trophy. Spurs signed Richarlison from Everton in July 2022 in a"
+    ],
+    [
+     "ins",
+     "five-year"
+    ],
+    [
+     "eq",
+     "deal believed to have been worth about Â£60m."
+    ],
+    [
+     "del",
+     "A switch to Tranbzonspor is dependent on him agreeing personal terms, though the forward is believed to be open to the move. The Brazil international"
+    ],
+    [
+     "ins",
+     "Richarlison"
+    ],
+    [
+     "eq",
+     "almost moved back to Everton in the"
+    ],
+    [
+     "del",
+     "summer"
+    ],
+    [
+     "ins",
+     "summer,"
+    ],
+    [
+     "eq",
+     "but"
+    ],
+    [
+     "del",
+     "the"
+    ],
+    [
+     "ins",
+     "a"
+    ],
+    [
+     "eq",
+     "Â£35m"
+    ],
+    [
+     "del",
+     "move"
+    ],
+    [
+     "ins",
+     "deal"
+    ],
+    [
+     "eq",
+     "broke down after he failed to"
+    ],
+    [
+     "del",
+     "agree"
+    ],
+    [
+     "ins",
+     "accept"
+    ],
+    [
+     "eq",
+     "personal terms with the Toffees."
+    ],
+    [
+     "del",
+     "Richarlison"
+    ],
+    [
+     "ins",
+     "He"
+    ],
+    [
+     "eq",
+     "was eager to strike a deal with Spurs to leave for free at that"
+    ],
+    [
+     "del",
+     "time"
+    ],
+    [
+     "ins",
+     "time,"
+    ],
+    [
+     "eq",
+     "but Tottenham did not consider that a realistic option."
+    ],
+    [
+     "del",
+     "His contract at the London club runs until the end of the season, with Spurs having an option to extend it for a further year."
+    ],
+    [
+     "eq",
+     "Richarlison was Tottenham's top scorer in the league last season with 11"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.4654,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.758,
+ "similarity": 0.9603,
+ "adjudicated_by": "rules"
+}

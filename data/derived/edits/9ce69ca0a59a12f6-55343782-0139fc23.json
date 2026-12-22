@@ -1,0 +1,48 @@
+{
+ "id": "9ce69ca0a59a12f6-55343782-0139fc23",
+ "url": "https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-all-1573-rdf",
+ "domain": "www.dw.com",
+ "source": "Deutsche Welle",
+ "country": "Germany",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-22T13:48:38Z",
+ "date": "2026-12-22",
+ "old_title": "Pope Leo urges action on clerical abuse in unusual Christmas speech",
+ "new_title": "Pope Leo urges action on clerical abuse in unusual Christmas speech",
+ "old_text": "Pope Leo XIV on Monday called on the Vatican's top cardinal to work \"with all due diligence\" to end sexual abuse by Catholic clergy.\nThe Catholic Church's sexual abuse crisis was exposed again this month after a highly critical in-house report said there was clear evidence that many of the world's nuns and friars had suffered sexual or spiritual abuse by their seniors.\nThe Vatican received 24,000 reports from religious orders around the world last year alone, with many involving \"toxic relationships,\" the head of the Vatican office overseeing religious orders said at a news conference this month.\nReligious orders such as the Jesuits and Missionaries of Charity and their strict hierarchical structure hindered reporting of abuse internally, the report found.\nReligious orders enabled abuse because members take vows of obedience to their superiors and are often financially dependent on them, the report said.\nPope Leo issues new call to Vatican's leader to tackle clerical abuse\nMany victims have pinned their hopes on Pope Leo to tackle the crisis too, with a report in The New York Times saying some people were disappointed the pope hadn't moved fast enough to tackle the problem and potential for abuse.\nThe first US pope on Monday urged Vatican departmental leaders to take firm action to help victims and prevent future abuse.\n\"I would like us to continue working together, and with all due diligence, to prevent, address and bring healing to the grave problem of sexual abuse, abuse of ‌power and abuse of conscience occurring in Church settings,\" the pope said in his annual Christmas speech to cardinals.\n\"This commitment to protecting those who are weakest... must be pursued with determination,\" he said.\nIt is highly unusual for the pope to bring up the topic of abuse in his Christmas speech to senior figures of the Vatican, with the last time having been when Pope Francis called for the elimination of the \"evil of abuse\" in 2018.\nThe Vatican commission report earlier this month also said that \"much remains to be done\" to improve the church's handling of abuse cases.\nThe Vatican has sought in recent years to strengthen the global Church's prevention efforts and show it is listening to survivors.\nLeo met with abuse survivors in Spain, France,Argentina and Peru during his trips this year.",
+ "new_text": "Pope Leo XIV on Monday called on the Vatican's top cardinal to work \"with all due diligence\" to end sexual abuse by Catholic clergy.\nThe Catholic Church's sexual abuse crisis was exposed again this month after a highly critical in-house report said there was clear evidence that many of the world's nuns and friars had suffered sexual or spiritual abuse by their seniors.\nThe Vatican received 24,000 reports from religious orders around the world last year alone, with many involving \"toxic relationships,\" the head of the Vatican office overseeing religious orders said at a news conference this month.\nReligious orders such as the Jesuits and Missionaries of Charity and their strict hierarchical structure hindered reporting of abuse internally, the report found.\nReligious orders enabled abuse because members take vows of obedience to their superiors and are often financially dependent on them, the report said.\nPope Leo issues new call to tackle clerical abuse\nMany victims have pinned their hopes on Pope Leo to tackle the crisis too, with a report in The New York Times saying some people were disappointed the pope hadn't moved fast enough to tackle the problem and potential for abuse.\nThe first US pope on Monday urged Vatican departmental leaders to take firm action to help victims and prevent future abuse.\n\"I would like us to continue working together, and with all due diligence, to prevent, address and bring healing to the grave problem of sexual abuse, abuse of ‌power and abuse of conscience occurring in Church settings,\" the pope said in his annual Christmas speech to cardinals.\n\"This commitment to protecting those who are weakest... must be pursued with determination,\" he said.\nIt is highly unusual for the pope to bring up the topic of abuse in his Christmas speech to senior figures of the Vatican, with the last time having been when Pope Francis called for the elimination of the \"evil of abuse\" in 2018.\nThe Vatican commission report earlier this month also said that \"much remains to be done\" to improve the church's handling of abuse cases.\nThe Vatican has sought in recent years to strengthen the global Church's prevention efforts and show it is listening to survivors.\nLeo met with abuse survivors in Spain, France,Argentina and Peru during his trips this year.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "financially dependent on them, the report said. Pope Leo issues new call"
+    ],
+    [
+     "del",
+     "to Vatican's leader"
+    ],
+    [
+     "eq",
+     "to tackle clerical abuse Many victims have pinned their hopes on Pope"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0078,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.994,
+ "adjudicated_by": "rules"
+}

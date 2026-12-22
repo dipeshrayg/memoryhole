@@ -1,0 +1,180 @@
+{
+ "id": "e04785cc03f2a0c0-e5a7e111-3f01def1",
+ "url": "https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-22T13:50:11Z",
+ "date": "2026-12-22",
+ "old_title": "Snap election could be called in Malaysia after governing coalition quits",
+ "new_title": "'Political crisis' hits Malaysia as governing coalition quits",
+ "old_text": "In short:\nThe governing coalition in Malaysia has withdrawn support for the country's prime minister.\nBut Prime Minister Anwar Ibrahim maintains his government has a solid foundation and can still govern.\nWhat's next?\nThe move has fuelled speculation of a snap election in Malaysia.\nThe governing coalition in Malaysia has withdrawn support for the country's Prime Minister Anwar Ibrahim and its ministers have quit, fuelling speculation of a snap election.\nBarisan Nasional, which includes the once-dominant United Malays National Organisation (UMNO), said its ministers would resign from his cabinet after losing confidence in Mr Anwar.\nThe statement from the bloc's chairman and Deputy Premier Ahmad Zahid Hamidi went on to allege a breach of the government's cooperation agreement.\nAlthough Mr Anwar said his government still had a solid foundation and continued to command a comfortable majority.\nMalaysia's next general election must be held by February 2028, but Mr Anwar has previously said a snap poll is possible if there were problems in the ruling alliance and Barisan's announcement has deepened uncertainty and added to speculation that an early election may be called.\nBut Mr Anwar said in a televised speech that his administration still had a comfortable majority to see through a full term, including support from politicians in the Sabah and Sarawak states on Borneo island.\n\"This position provides a solid foundation for the government to continue governing and fulfilling its responsibilities until the end of the parliamentary term,\" he said.\nMalaysia's king had approved the resignation of Barisan's Ahmad Zahid as deputy premier, though other Barisan ministers and deputy ministers would be retained, Mr Anwar said, as he announced a minor reshuffle of his cabinet.\nMr Anwar said he would personally take on the portfolio of home minister, and Johan Mahmood Merican would take over as finance minister.\nBarisan's withdrawal would leave Mr Anwar with the support of around 126 politicians in the 222-member parliament, including 13 opposition and independent MPs who signed an agreement in October pledging to back his government.\nUniversity of Tasmania's Professor of Asian Studies, James Chin, told The World the next few days would be critical to see if Mr Anwar could survive for the rest of his term.\n\"If there's going to be any regime change it will happen over the next few days and it will happen very, very quickly,\" he told the ABC.\nMr Chin said Mr Zahid only needed to gain the support of one other major party for Mr Anwar's coalition \"to collapse\".\nHe also said that these events were the \"cumulation of all the tensions that have been building up\" over the past year.\n\"So I don't think many people in Malaysia are surprised by this political crisis,\" he told the ABC.\nBut tensions have been brewing between the two coalition partners after allies raised concerns about corruption allegations and the roll back of democratic reforms.\nLast week Mr Anwar said Malaysia had been shaken by attempts to \"topple the government\", which had now been \"put on hold\" after days of uncertainty.\nUMNO said on Friday that it had no plans to withdraw support and denied holding discussions on overthrowing the government.\nThe Malaysian ringgit slid to its lowest in more than a year after Barisan's announcement.\nABC/Reuters",
+ "new_text": "In short:\nA key partner in Malaysia's governing coalition has withdrawn support for the country's prime minister.\nDespite ministerial resignations, Prime Minister Anwar Ibrahim has insisted his government can still govern.\nWhat's next?\nThe move has fuelled speculation of a snap election in Malaysia.\nA key partner in Malaysia's governing coalition has withdrawn support for the country's Prime Minister Anwar Ibrahim, throwing the government into turmoil and fuelling speculation of a snap election.\nBarisan Nasional, which includes the once-dominant United Malays National Organisation (UMNO), said all of its ministers and deputy ministers would resign from his cabinet after losing confidence in Mr Anwar.\nA statement from the bloc's chairman and Deputy Premier Ahmad Zahid Hamidi also alleged a breach of the government's cooperation agreement.\nMr Anwar said his government still had a solid foundation and continued to command a comfortable majority.\nMalaysia's next general election must be held by February 2028, but Mr Anwar has previously said a snap poll is possible if there were problems in the ruling alliance and Barisan's announcement has deepened uncertainty and added to speculation that an early election may be called.\nBut Mr Anwar said in a televised speech that his administration still had a comfortable majority to see through a full term, including support from politicians in the Sabah and Sarawak states on Borneo island.\n\"This position provides a solid foundation for the government to continue governing and fulfilling its responsibilities until the end of the parliamentary term,\" he said.\nMalaysia's king had approved the resignation of Barisan's Ahmad Zahid as deputy premier, though other Barisan ministers and deputy ministers would be retained, Mr Anwar said, as he announced a minor reshuffle of his cabinet.\nMr Anwar said he would personally take on the portfolio of home minister, and Johan Mahmood Merican would take over as finance minister.\nBarisan's withdrawal would leave Mr Anwar with the support of around 126 politicians in the 222-member parliament, including 13 opposition and independent MPs who signed an agreement in October pledging to back his government.\nUniversity of Tasmania's Professor of Asian Studies, James Chin, told The World the next few days would be critical to see if Mr Anwar could survive for the rest of his term.\n\"If there's going to be any regime change it will happen over the next few days and it will happen very, very quickly,\" he told the ABC.\nMr Chin said Mr Zahid only needed to gain the support of one other major party for Mr Anwar's coalition \"to collapse\".\nHe also said that these events were the \"cumulation of all the tensions that have been building up\" over the past year.\n\"So I don't think many people in Malaysia are surprised by this political crisis,\" he told the ABC.\nBut tensions have been brewing between the two coalition partners after allies raised concerns about corruption allegations and the roll back of democratic reforms.\nLast week Mr Anwar said Malaysia had been shaken by attempts to \"topple the government\", which had now been \"put on hold\" after days of uncertainty.\nUMNO said on Friday that it had no plans to withdraw support and denied holding discussions on overthrowing the government.\nThe Malaysian ringgit slid to its lowest in more than a year after Barisan's announcement.\nABC/Reuters",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "In short:"
+    ],
+    [
+     "del",
+     "The"
+    ],
+    [
+     "ins",
+     "A key partner in Malaysia's"
+    ],
+    [
+     "eq",
+     "governing coalition"
+    ],
+    [
+     "del",
+     "in Malaysia"
+    ],
+    [
+     "eq",
+     "has withdrawn support for the country's prime minister."
+    ],
+    [
+     "del",
+     "But"
+    ],
+    [
+     "ins",
+     "Despite ministerial resignations,"
+    ],
+    [
+     "eq",
+     "Prime Minister Anwar Ibrahim"
+    ],
+    [
+     "del",
+     "maintains"
+    ],
+    [
+     "ins",
+     "has insisted"
+    ],
+    [
+     "eq",
+     "his government"
+    ],
+    [
+     "del",
+     "has a solid foundation and"
+    ],
+    [
+     "eq",
+     "can still govern. What's next? The move has fuelled speculation of a snap election in Malaysia."
+    ],
+    [
+     "del",
+     "The"
+    ],
+    [
+     "ins",
+     "A key partner in Malaysia's"
+    ],
+    [
+     "eq",
+     "governing coalition"
+    ],
+    [
+     "del",
+     "in Malaysia"
+    ],
+    [
+     "eq",
+     "has withdrawn support for the country's Prime Minister Anwar"
+    ],
+    [
+     "del",
+     "Ibrahim"
+    ],
+    [
+     "ins",
+     "Ibrahim, throwing the government into turmoil"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "its ministers have quit,"
+    ],
+    [
+     "eq",
+     "fuelling speculation of a snap election. Barisan Nasional, which includes the once-dominant United Malays National Organisation (UMNO), said"
+    ],
+    [
+     "ins",
+     "all of"
+    ],
+    [
+     "eq",
+     "its"
+    ],
+    [
+     "ins",
+     "ministers and deputy"
+    ],
+    [
+     "eq",
+     "ministers would resign from his cabinet after losing confidence in Mr Anwar."
+    ],
+    [
+     "del",
+     "The"
+    ],
+    [
+     "ins",
+     "A"
+    ],
+    [
+     "eq",
+     "statement from the bloc's chairman and Deputy Premier Ahmad Zahid Hamidi"
+    ],
+    [
+     "del",
+     "went on to allege"
+    ],
+    [
+     "ins",
+     "also alleged"
+    ],
+    [
+     "eq",
+     "a breach of the government's cooperation agreement."
+    ],
+    [
+     "del",
+     "Although"
+    ],
+    [
+     "eq",
+     "Mr Anwar said his government still had a solid foundation and continued"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.098,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9822,
+ "adjudicated_by": "rules"
+}

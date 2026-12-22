@@ -1,0 +1,74 @@
+{
+ "id": "0b8493a9ad62d930-aebae7ed-f771fad3",
+ "url": "https://www.independent.co.uk/bulletin/news/2027-dwp-benefit-rates-rise-b3106461.html",
+ "domain": "www.independent.co.uk",
+ "source": "The Independent",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-22T13:51:01Z",
+ "date": "2026-12-22",
+ "old_title": "Millions will see their benefit and pension payments rise in spring",
+ "new_title": "Millions to see benefit and pension payments rise in April 2027",
+ "old_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nMillions will see their benefit and pension payments rise in spring\n- Millions of people across the UK will see benefit and pension payments rise from April 2027 following new rates published by the Department for Work and Pensions.\n- Inflation-linked benefits including PIP and child benefit will rise by 3.5 per cent in line with the September 2026 Consumer Prices Index rate.\n- The state pension will increase by 3.9 per cent under the triple-lock pledge, bringing the full new state pension to £13,036.40 annually.\n- Universal Credit claimants will receive an above-inflation boost to standard allowances, whereas the total household benefit cap remains frozen.\n- Prime Minister Andy Burnham announced plans for an adjusted triple lock from April 2030, guaranteeing minimum pension increases of 2.5 per cent or inflation.\nMore bulletins",
+ "new_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nMillions to see benefit and pension payments rise in April 2027\n- Millions of people across the UK will see benefit and pension payments rise from April 2027 following new rates published by the Department for Work and Pensions.\n- Inflation-linked benefits including PIP and child benefit will rise by 3.5 per cent in line with the September 2026 Consumer Prices Index rate.\n- The state pension will increase by 3.9 per cent under the triple-lock pledge, bringing the full new state pension to £13,036.40 annually.\n- Universal Credit claimants will receive an above-inflation boost to standard allowances, whereas the total household benefit cap remains frozen.\n- Prime Minister Andy Burnham announced plans for an adjusted triple lock from April 2030, guaranteeing minimum pension increases of 2.5 per cent or inflation.\nMore bulletins",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "your Independent Membership today. Join today Already a member? Log in Millions"
+    ],
+    [
+     "del",
+     "will"
+    ],
+    [
+     "ins",
+     "to"
+    ],
+    [
+     "eq",
+     "see"
+    ],
+    [
+     "del",
+     "their"
+    ],
+    [
+     "eq",
+     "benefit and pension payments rise in"
+    ],
+    [
+     "del",
+     "spring"
+    ],
+    [
+     "ins",
+     "April 2027"
+    ],
+    [
+     "eq",
+     "- Millions of people across the UK will see benefit and pension"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0361,
+  "numbers_changed": [
+   "2027"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9978,
+ "adjudicated_by": "rules"
+}

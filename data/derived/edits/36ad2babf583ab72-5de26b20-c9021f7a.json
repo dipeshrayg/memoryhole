@@ -1,0 +1,404 @@
+{
+ "id": "36ad2babf583ab72-5de26b20-c9021f7a",
+ "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Science",
+ "country": "United Kingdom",
+ "category": "science",
+ "lang": "en",
+ "detected_at": "2026-12-22T13:56:41Z",
+ "date": "2026-12-22",
+ "old_title": "US braces for storm that could bring Christmas travel disruption",
+ "new_title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+ "old_text": "- Published\nPeople in the US travelling over the Christmas holidays could face disruption with a powerful winter storm on the horizon, forecasters warn.\nThe system, caused by a meeting of cold Arctic air and warm tropical air, will start rearing its head on Tuesday and is expected to last until Friday, Christmas Day.\n\"This warmth will help foster the severe weather and excessive rainfall threats this upcoming holiday week,\" the National Weather Service (NWS) said in its latest outlook.\nUS transportation officials expect this holiday season to be one of the busiest in the last 20 years for air travel and airports are expected to screen about 18 million passengers.\nThe storm is expected to begin along the US Gulf coast late on Monday affecting several states in the south including Alabama, Mississippi and Louisiana, BBC Weather reports. Snow is expected in some midwestern states including Kansas, Iowa, Missouri, and Wisconsin.\nHeavy rain is expected in the southeast around Georgia, Florida, and the Carolinas, before strong powerful winds head up north to Washington DC and New York. Wind speeds could reach up to 70mph (112km/h).\n\"Confidence in a widespread significant rainfall event Wednesday to Thursday continues to increase,\" the NWS in South Carolina said. \"Much of southeast Georgia and South Carolina could see [more than] two inches of rainfall, including the potential for some localized flooding\".\nIn Alabama, the NWS said \"the potential for severe storms looks to be mainly from Tuesday night into Wednesday, with damaging winds and a few tornadoes possible.\"\nConditions could snarl busy festive travel, especially in the days leading up to Christmas, and could cause significant disruptions.\n\"The busiest day for air travel this season is anticipated to be December 23,\" US transportation secretary Sean Duffy said late last week, adding that four percent more flights are expected to take off this year compared to last.\nThe Transportation Security Administration (TSA), which oversees passenger security at airports, expects to screen 18 million travellers, Duffy said, urging passengers to stay in touch with their airlines for travel advice.\nMore than 100 million people are expected to travel by car nationwide, according to American Automobile Association forecasts.",
+ "new_text": "- Published\nHundreds of thousands of people in the US states of Washington, California and Oregon have been left without power after a powerful winter storm - a foretaste of conditions expected across much of North America over Christmas week.\nOfficials in the US and Canada have warned travellers to brace for disruption as the cross-country weather system brings dangerous wind speeds and heavy snow or rain as it moves eastwards.\nThe system is expected to stick around until Friday, Christmas Day.\nAt the same time, US officials have predicted this holiday season will be one of the busiest of the last 20 years for air travel, with as many as 18 million passengers expected to use the nation's airports.\nNorth-western parts of the US are already feeling the storm's after-effects, after having been dumped with snow in recent days.\nIn Washington state, more than 150,000 customers were still without power early on Tuesday, albeit that was down from an earlier peak, according to monitoring site Poweroutage.us. More than 30,000 others in California were in the same situation, as were more than 20,000 in Oregon.\nSeattle recorded 5in (13cm) of snow on Sunday - just shy of what it normally sees in an entire year.\nThe city's airport experienced extensive delays on Sunday. More than 300 flights into and out of the airport - the worst affected in the US - were cancelled on Monday and more than 700 were delayed, according to Flightaware.com.\nSome passengers reported that they were left in planes sitting on the tarmac for more than six hours. The Federal Aviation Administration (FAA) issued a full ground stop due to the weather.\nOverall, thousands of flight delays and cancellations were reported across the US on Monday, and hundreds more have already been reported on Tuesday.\nStormy conditions are expected to move eastwards throughout the week.\nIn a forecast delivered in the early hours of Tuesday, the US National Weather Service (NWS) warned of a band of snow extending from the Upper Mississippi Valley into the Central Plains on Tuesday, and heavy snow in parts of the Midwest.\nElsewhere, there was a slight risk of severe thunderstorms over parts of the Central Gulf Coast and Central/Southern Plains, the NWS added.\nOn Wednesday, there was also a moderate risk of excessive rainfall over parts of the south-east and Southern Appalachians, the NWS added.\nAs many as 300 million people are expected to be impacted by the cross-country storm, according to CBS News, the BBC's US partner.\nCanada's east coast has already been affected by the winter storms, leading to power outages and school closures in Newfoundland.\nAt St John's Airport in Newfoundland, all outbound flights and most arrivals were cancelled on Monday.\nForecasters there said heavy snow and strong winds due to begin easing on Tuesday.\nMeanwhile, storms are pushing into the western provinces, including Alberta and Saskatchewan, which are under snow and blizzard warnings.\nParts of Alberta are expected to see 15in to 23in of snowfall.\nIn the US, conditions could snarl already busy holiday travel, especially in the days leading up to Christmas.\n\"The busiest day for air travel this season is anticipated to be December 23,\" US Transportation Secretary Sean Duffy said last week, adding that 4% more flights were expected to take off this year than last.\nThe Transportation Security Administration (TSA), which oversees passenger security at airports, expects to screen 18 million travellers, Duffy said. He urged passengers to stay in touch with their airlines for travel advice.\nAviation officials estimate that there are 49,000 flights scheduled for Wednesday alone.\nMore than 100 million people are expected to travel by car nationwide, according to American Automobile Association (AAA) forecasts.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published"
+    ],
+    [
+     "del",
+     "People"
+    ],
+    [
+     "ins",
+     "Hundreds of thousands of people"
+    ],
+    [
+     "eq",
+     "in the US"
+    ],
+    [
+     "del",
+     "travelling over the Christmas holidays could face disruption with"
+    ],
+    [
+     "ins",
+     "states of Washington, California and Oregon have been left without power after"
+    ],
+    [
+     "eq",
+     "a powerful winter storm"
+    ],
+    [
+     "del",
+     "on"
+    ],
+    [
+     "ins",
+     "- a foretaste of conditions expected across much of North America over Christmas week. Officials in"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "horizon, forecasters warn."
+    ],
+    [
+     "ins",
+     "US and Canada have warned travellers to brace for disruption as the cross-country weather system brings dangerous wind speeds and heavy snow or rain as it moves eastwards."
+    ],
+    [
+     "eq",
+     "The"
+    ],
+    [
+     "del",
+     "system, caused by a meeting of cold Arctic air and warm tropical air, will start rearing its head on Tuesday and"
+    ],
+    [
+     "ins",
+     "system"
+    ],
+    [
+     "eq",
+     "is expected to"
+    ],
+    [
+     "del",
+     "last"
+    ],
+    [
+     "ins",
+     "stick around"
+    ],
+    [
+     "eq",
+     "until Friday, Christmas Day."
+    ],
+    [
+     "del",
+     "\"This warmth will help foster"
+    ],
+    [
+     "ins",
+     "At"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "severe weather and excessive rainfall threats this upcoming holiday week,\" the National Weather Service (NWS) said in its latest outlook."
+    ],
+    [
+     "ins",
+     "same time,"
+    ],
+    [
+     "eq",
+     "US"
+    ],
+    [
+     "del",
+     "transportation"
+    ],
+    [
+     "eq",
+     "officials"
+    ],
+    [
+     "del",
+     "expect"
+    ],
+    [
+     "ins",
+     "have predicted"
+    ],
+    [
+     "eq",
+     "this holiday season"
+    ],
+    [
+     "del",
+     "to"
+    ],
+    [
+     "ins",
+     "will"
+    ],
+    [
+     "eq",
+     "be one of the busiest"
+    ],
+    [
+     "del",
+     "in"
+    ],
+    [
+     "ins",
+     "of"
+    ],
+    [
+     "eq",
+     "the last 20 years for air"
+    ],
+    [
+     "del",
+     "travel"
+    ],
+    [
+     "ins",
+     "travel, with as many as 18 million passengers expected to use the nation's airports. North-western parts of the US are already feeling the storm's after-effects, after having been dumped with snow in recent days. In Washington state, more than 150,000 customers were still without power early on Tuesday, albeit that was down from an earlier peak, according to monitoring site Poweroutage.us. More than 30,000 others in California were in the same situation, as were more than 20,000 in Oregon. Seattle recorded 5in (13cm) of snow on Sunday - just shy of what it normally sees in an entire year. The city's airport experienced extensive delays on Sunday. More than 300 flights into"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "airports"
+    ],
+    [
+     "ins",
+     "out of the airport - the worst affected in the US - were cancelled on Monday and more than 700 were delayed, according to Flightaware.com. Some passengers reported that they were left in planes sitting on the tarmac for more than six hours. The Federal Aviation Administration (FAA) issued a full ground stop due to the weather. Overall, thousands of flight delays and cancellations were reported across the US on Monday, and hundreds more have already been reported on Tuesday. Stormy conditions"
+    ],
+    [
+     "eq",
+     "are expected to"
+    ],
+    [
+     "del",
+     "screen about 18"
+    ],
+    [
+     "ins",
+     "move eastwards throughout the week. In a forecast delivered in the early hours of Tuesday, the US National Weather Service (NWS) warned of a band of snow extending from the Upper Mississippi Valley into the Central Plains on Tuesday, and heavy snow in parts of the Midwest. Elsewhere, there was a slight risk of severe thunderstorms over parts of the Central Gulf Coast and Central/Southern Plains, the NWS added. On Wednesday, there was also a moderate risk of excessive rainfall over parts of the south-east and Southern Appalachians, the NWS added. As many as 300"
+    ],
+    [
+     "eq",
+     "million"
+    ],
+    [
+     "del",
+     "passengers. The storm is"
+    ],
+    [
+     "ins",
+     "people are"
+    ],
+    [
+     "eq",
+     "expected to"
+    ],
+    [
+     "ins",
+     "be impacted by the cross-country storm, according to CBS News, the BBC's US partner. Canada's east coast has already been affected by the winter storms, leading to power outages and school closures in Newfoundland. At St John's Airport in Newfoundland, all outbound flights and most arrivals were cancelled on Monday. Forecasters there said heavy snow and strong winds due to"
+    ],
+    [
+     "eq",
+     "begin"
+    ],
+    [
+     "del",
+     "along"
+    ],
+    [
+     "ins",
+     "easing on Tuesday. Meanwhile, storms are pushing into"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "US Gulf coast late on Monday affecting several states in"
+    ],
+    [
+     "ins",
+     "western provinces, including Alberta and Saskatchewan, which are under snow and blizzard warnings. Parts of Alberta are expected to see 15in to 23in of snowfall. In"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "south including Alabama, Mississippi and Louisiana, BBC Weather reports. Snow is expected in some midwestern states including Kansas, Iowa, Missouri, and Wisconsin. Heavy rain is expected in the southeast around Georgia, Florida, and the Carolinas, before strong powerful winds head up north to Washington DC and New York. Wind speeds could reach up to 70mph (112km/h). \"Confidence in a widespread significant rainfall event Wednesday to Thursday continues to increase,\" the NWS in South Carolina said. \"Much of southeast Georgia and South Carolina could see [more than] two inches of rainfall, including the potential for some localized flooding\". In Alabama, the NWS said \"the potential for severe storms looks to be mainly from Tuesday night into Wednesday, with damaging winds and a few tornadoes possible.\" Conditions"
+    ],
+    [
+     "ins",
+     "US, conditions"
+    ],
+    [
+     "eq",
+     "could snarl"
+    ],
+    [
+     "ins",
+     "already"
+    ],
+    [
+     "eq",
+     "busy"
+    ],
+    [
+     "del",
+     "festive"
+    ],
+    [
+     "ins",
+     "holiday"
+    ],
+    [
+     "eq",
+     "travel, especially in the days leading up to"
+    ],
+    [
+     "del",
+     "Christmas, and could cause significant disruptions."
+    ],
+    [
+     "ins",
+     "Christmas."
+    ],
+    [
+     "eq",
+     "\"The busiest day for air travel this season is anticipated to be December 23,\" US"
+    ],
+    [
+     "del",
+     "transportation secretary"
+    ],
+    [
+     "ins",
+     "Transportation Secretary"
+    ],
+    [
+     "eq",
+     "Sean Duffy said"
+    ],
+    [
+     "del",
+     "late"
+    ],
+    [
+     "eq",
+     "last week, adding that"
+    ],
+    [
+     "del",
+     "four percent"
+    ],
+    [
+     "ins",
+     "4%"
+    ],
+    [
+     "eq",
+     "more flights"
+    ],
+    [
+     "del",
+     "are"
+    ],
+    [
+     "ins",
+     "were"
+    ],
+    [
+     "eq",
+     "expected to take off this year"
+    ],
+    [
+     "del",
+     "compared to"
+    ],
+    [
+     "ins",
+     "than"
+    ],
+    [
+     "eq",
+     "last. The Transportation Security Administration (TSA), which oversees passenger security at airports, expects to screen 18 million travellers, Duffy"
+    ],
+    [
+     "del",
+     "said, urging"
+    ],
+    [
+     "ins",
+     "said. He urged"
+    ],
+    [
+     "eq",
+     "passengers to stay in touch with their airlines for travel advice."
+    ],
+    [
+     "ins",
+     "Aviation officials estimate that there are 49,000 flights scheduled for Wednesday alone."
+    ],
+    [
+     "eq",
+     "More than 100 million people are expected to travel by car nationwide, according to American Automobile Association"
+    ],
+    [
+     "ins",
+     "(AAA)"
+    ],
+    [
+     "eq",
+     "forecasts."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 1.964,
+  "numbers_changed": [
+   "112",
+   "13",
+   "15",
+   "150,000",
+   "20,000",
+   "23",
+   "30,000",
+   "300",
+   "4",
+   "49,000",
+   "5",
+   "70",
+   "700"
+  ],
+  "market_figures_changed": [
+   "4%"
+  ],
+  "entities_swapped": true,
+  "quotes_deleted": 4,
+  "blocks_added": 4,
+  "blocks_removed": 1,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 3.6,
+ "similarity": 0.7535,
+ "adjudicated_by": "rules"
+}
