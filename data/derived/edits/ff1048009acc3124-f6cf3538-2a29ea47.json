@@ -1,0 +1,169 @@
+{
+ "id": "ff1048009acc3124-f6cf3538-2a29ea47",
+ "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+ "domain": "www.aljazeera.com",
+ "source": "Al Jazeera",
+ "country": "Qatar",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-23T13:27:20Z",
+ "date": "2026-12-23",
+ "old_title": "Israeli drone strike kills three in central Gaza",
+ "new_title": "Israeli forces kill 5 in Gaza, shoot dead a 16-year-old boy in West Bank",
+ "old_text": "At least three people have been killed in a drone-launched missile strike on a car in Gaza.\nGaza's civil defence tells Al Jazeera that a vehicle was targeted on Al Jalaa Street in central Gaza City.\nMore to come...",
+ "new_text": "Israeli forces have killed five Palestinians in attacks across Gaza and shot dead a 16-year-old boy during a raid on the city of Tubas in the occupied West Bank.\nTuesday's attacks in Gaza included a drone strike that killed three Palestinians in Gaza City.\nThe drone targeted a car on al-Jalaa Street, causing a \"massive explosion\", according to witnesses. Many others were wounded and taken to al-Shifa Hospital, medics said.\nOther attacks targeted Palestinians in the northern Halawa refugee camp, central Deir el-Balah and southern al-Mawasi, killing at least two people and wounding several more. Hospital sources told Al Jazeera that a woman killed by Israeli gunfire in Jabalia, northern Gaza, was among the victims.\nA young man wounded in an Israeli attack in Gaza City earlier this month also died of his injuries, bringing Tuesday's death toll in the enclave to six.\nAl Jazeera's Hind Khoudary, reporting from Gaza City, said Israeli attacks have continued unabated despite a United States-brokered ceasefire agreed more than a year ago and the formation of a new Israeli government led by Gadi Eisenkot.\n\"Every hour, there are new wave of attacks, and the Israeli forces are continuing to violate this so-called ceasefire agreement,\" she said. \"Palestinians on the ground are devastated. And they believe that Eisenkot and the new government isn't making any difference on the ground.\"\nResidential buildings, tents sheltering displaced people and vehicles have all been targeted, she added.\nIn the occupied West Bank, Israeli forces arrested at least 50 Palestinians in a separate raid on the Balata refugee camp, where soldiers searched homes and interrogated residents.\nThe Palestinian Red Crescent said several people were injured in the raid. It said Israeli forces also assaulted and detained an ambulance crew that was trying to reach a patient.\nSeveral other cities and towns across the occupied West Bank are also under siege, including Hebron, Qabatiya and Salfit.\nThe attacks came as new Israeli Prime Minister Eisenkot met US President Donald Trump for the first time since he became Israeli leader.\nThey are expected to discuss Trump's 20-point peace plan for Gaza, which Eisenkot has pledged to implement.\nHamas said on Monday that Israeli daily violations of the \"ceasefire\" had risen by 38 percent since Eisenkot took power, and that the number of trucks entering Gaza with essential supplies was down 32 percent.\nMore than 1,800 Palestinians have been killed and 6,500 wounded since the US-brokered agreement in October 2025.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "del",
+     "At least"
+    ],
+    [
+     "ins",
+     "Israeli forces have killed five Palestinians in attacks across Gaza and shot dead a 16-year-old boy during a raid on the city of Tubas in the occupied West Bank. Tuesday's attacks in Gaza included a drone strike that killed"
+    ],
+    [
+     "eq",
+     "three"
+    ],
+    [
+     "del",
+     "people have been killed"
+    ],
+    [
+     "ins",
+     "Palestinians"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "a drone-launched missile strike on"
+    ],
+    [
+     "ins",
+     "Gaza City. The drone targeted"
+    ],
+    [
+     "eq",
+     "a car"
+    ],
+    [
+     "ins",
+     "on al-Jalaa Street, causing a \"massive explosion\", according to witnesses. Many others were wounded and taken to al-Shifa Hospital, medics said. Other attacks targeted Palestinians"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "Gaza. Gaza's civil defence tells"
+    ],
+    [
+     "ins",
+     "the northern Halawa refugee camp, central Deir el-Balah and southern al-Mawasi, killing at least two people and wounding several more. Hospital sources told"
+    ],
+    [
+     "eq",
+     "Al Jazeera that a"
+    ],
+    [
+     "del",
+     "vehicle"
+    ],
+    [
+     "ins",
+     "woman killed by Israeli gunfire in Jabalia, northern Gaza,"
+    ],
+    [
+     "eq",
+     "was"
+    ],
+    [
+     "del",
+     "targeted"
+    ],
+    [
+     "ins",
+     "among the victims. A young man wounded in an Israeli attack in Gaza City earlier this month also died of his injuries, bringing Tuesday's death toll in the enclave to six. Al Jazeera's Hind Khoudary, reporting from Gaza City, said Israeli attacks have continued unabated despite a United States-brokered ceasefire agreed more than a year ago and the formation of a new Israeli government led by Gadi Eisenkot. \"Every hour, there are new wave of attacks, and the Israeli forces are continuing to violate this so-called ceasefire agreement,\" she said. \"Palestinians"
+    ],
+    [
+     "eq",
+     "on"
+    ],
+    [
+     "del",
+     "Al Jalaa Street"
+    ],
+    [
+     "ins",
+     "the ground are devastated. And they believe that Eisenkot and the new government isn't making any difference on the ground.\" Residential buildings, tents sheltering displaced people and vehicles have all been targeted, she added. In the occupied West Bank, Israeli forces arrested at least 50 Palestinians"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "central"
+    ],
+    [
+     "ins",
+     "a separate raid on the Balata refugee camp, where soldiers searched homes and interrogated residents. The Palestinian Red Crescent said several people were injured in the raid. It said Israeli forces also assaulted and detained an ambulance crew that was trying to reach a patient. Several other cities and towns across the occupied West Bank are also under siege, including Hebron, Qabatiya and Salfit. The attacks came as new Israeli Prime Minister Eisenkot met US President Donald Trump for the first time since he became Israeli leader. They are expected to discuss Trump's 20-point peace plan for Gaza, which Eisenkot has pledged to implement. Hamas said on Monday that Israeli daily violations of the \"ceasefire\" had risen by 38 percent since Eisenkot took power, and that the number of trucks entering"
+    ],
+    [
+     "eq",
+     "Gaza"
+    ],
+    [
+     "del",
+     "City."
+    ],
+    [
+     "ins",
+     "with essential supplies was down 32 percent."
+    ],
+    [
+     "eq",
+     "More"
+    ],
+    [
+     "del",
+     "to come..."
+    ],
+    [
+     "ins",
+     "than 1,800 Palestinians have been killed and 6,500 wounded since the US-brokered agreement in October 2025."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 10.7179,
+  "numbers_changed": [
+   "1,800",
+   "16",
+   "20",
+   "2025",
+   "32",
+   "38",
+   "50",
+   "6,500"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 4,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 2.6,
+ "similarity": 0.7951,
+ "adjudicated_by": "rules"
+}

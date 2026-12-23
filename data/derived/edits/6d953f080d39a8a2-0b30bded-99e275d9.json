@@ -1,0 +1,72 @@
+{
+ "id": "6d953f080d39a8a2-0b30bded-99e275d9",
+ "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+ "domain": "www.dw.com",
+ "source": "Deutsche Welle",
+ "country": "Germany",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-23T13:28:07Z",
+ "date": "2026-12-23",
+ "old_title": "Iran vows revenge on 'enemies' responsible for 'assassinations'",
+ "new_title": "Iran vows revenge on 'enemies' responsible for 'assassinations'",
+ "old_text": "Iran's top security official Mohsen Rezaei wrote on X on Tuesday that enemies of his country had moved to committing \"hasty assassinations\" and that \"painful revenge\" awaited them.\nRezaei's comments came after a drone strike on a civilian vehicle in southern Iraq killed four.\nBlaming the United States for that attack, the Iranian Foreign Ministry said Tuesday that it would \"use all its capabilities and tools to defend its nationals, rights, and interests against the aggressive actions of the United States and its accomplices.\"\nThe Iraqi prime minister's office condemned the attack and called it a violation of international law, without assigning blame for the attack.\nThe Associated Press reported that a commander of the pro-Iran faction Kataib Hezbollah was killed in the attack along with three Iranian advisers linked to the Iranian Revolutionary Guards (IRGC).\nThe Washington Post reported that a US official said the US forces struck against Iran-backed militia members in Iraq on Monday.\nIraqi Prime Minister Ali al-Zaidi - who took office this May - has been under pressure from the Trump administration to rein in Iran-backed Shiite militias operating in the country.\nIraq caught in the middle of warring parties\nIraq is home to many armed militias and several Shiite militias grew to prominence in 2014 as they banded together to fight the Sunni extremist the Islamic State group.\nSome of the Shiite militias that came together under the banner of the Popular Mobilization Forces received military and financial backing from Iran.\nBoth Iran and Iraq have a majority Shiite population.\nThe situation on Sunday highlights the complicated context that Iraq finds itself in, balancing its interests in relations with both the United States as well as Iran, with which it also shares deep cultural and religious ties.\nRezaei's comments also follow an incident on Sunday in which two people were killed in a pickup truck explosion, west of the Iranian capital of Tehran.\nIran's semi-official Tasnim news agency described Sunday's incident as an assassination with a security dimension.\nIran has previously accused Israel of carrying out a series of assassinations of scientists and experts on Iranian soil, particularly individuals linked to its nuclear program.\nThe opening strikes of the US-Israel war on Iran this February killed a host of top Iranian officials and commanders, including Supreme Leader Ayatollah Ali Khamenei.",
+ "new_text": "Iran's top security official Mohsen Rezaei wrote on X on Tuesday that enemies of his country had moved to committing \"hasty assassinations\" and that \"painful revenge\" awaited them.\nRezaei's comments came after a drone strike on a civilian vehicle in southern Iraq killed four people.\nBlaming the United States for that attack, the Iranian Foreign Ministry said Tuesday that it would \"use all its capabilities and tools to defend its nationals, rights, and interests against the aggressive actions of the United States and its accomplices.\"\nThe Iraqi prime minister's office condemned the attack and called it a violation of international law, without assigning blame for the attack.\nThe Associated Press reported that a commander of the pro-Iran faction Kataib Hezbollah was killed in the attack along with three Iranian advisers linked to the Iranian Revolutionary Guards (IRGC).\nThe Washington Post reported that a US official said the US forces struck against Iran-backed militia members in Iraq on Monday.\nIraqi Prime Minister Ali al-Zaidi - who took office this May - has been under pressure from the Trump administration to rein in Iran-backed Shiite militias operating in the country.\nIraq caught in the middle of warring parties\nIraq is home to many armed militias and several Shiite militias grew to prominence in 2014 as they banded together to fight the Sunni extremist the Islamic State group.\nSome of the Shiite militias that came together under the banner of the Popular Mobilization Forces received military and financial backing from Iran.\nBoth Iran and Iraq have a majority Shiite population.\nThe situation on Sunday highlights the complicated context that Iraq finds itself in, balancing its interests in relations with both the US as well as Iran, with which it also shares deep cultural and religious ties.\nRezaei's comments also follow an incident on Sunday in which two people were killed in a pickup truck explosion, west of the Iranian capital of Tehran.\nIran's semi-official Tasnim news agency described Sunday's incident as an assassination with a security dimension.\nIran has previously accused Israel of carrying out a series of assassinations of scientists and experts on Iranian soil, particularly individuals linked to its nuclear program.\nThe opening strikes of the US-Israel war on Iran this February killed a host of top Iranian officials and commanders, including Supreme Leader Ayatollah Ali Khamenei.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "after a drone strike on a civilian vehicle in southern Iraq killed"
+    ],
+    [
+     "del",
+     "four."
+    ],
+    [
+     "ins",
+     "four people."
+    ],
+    [
+     "eq",
+     "Blaming the United States for that attack, the Iranian Foreign Ministry said"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Iraq finds itself in, balancing its interests in relations with both the"
+    ],
+    [
+     "del",
+     "United States"
+    ],
+    [
+     "ins",
+     "US"
+    ],
+    [
+     "eq",
+     "as well as Iran, with which it also shares deep cultural and"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0155,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9977,
+ "adjudicated_by": "rules"
+}

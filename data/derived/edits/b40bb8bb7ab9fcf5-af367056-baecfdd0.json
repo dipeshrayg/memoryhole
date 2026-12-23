@@ -1,0 +1,66 @@
+{
+ "id": "b40bb8bb7ab9fcf5-af367056-baecfdd0",
+ "url": "https://variety.com/2026/digital/news/xbox-live-major-outage-1236982521/",
+ "domain": "variety.com",
+ "source": "Variety",
+ "country": "United States",
+ "category": "culture",
+ "lang": "en",
+ "detected_at": "2026-12-23T13:40:51Z",
+ "date": "2026-12-23",
+ "old_title": "Xbox Live Reports 'Major Outage' Preventing Users From Signing In",
+ "new_title": "Xbox Live Reports 'Major Outage' Preventing Users From Signing In",
+ "old_text": "Microsoft's Xbox Live gaming network was experiencing a major outage Tuesday, with the technical issues blocking users from signing into their profiles and preventing them accessing certain games and apps.\n\"We're aware some players may be having trouble with signing in to XBOX Live. Our team is investigating and working to get things back to normal as soon as possible,\" the Xbox Support account posted on X at 6:49 a.m. ET. \"Thank you for your patience.\"\nAccording to Xbox, the outage affecting account and profile settings was reported Dec. 22 at 5:30 a.m. ET, with the status of the services designated as having a \"major outage.\" Three hours later, company said it was still working to resolve the issue. Xbox did not provide details on what might have caused the outage.\n\"You may not be able to sign-in to your XBOX profile, may be disconnected while signed in, or have other related problems,\" the Xbox Status page said in a message Tuesday morning. \"Features that require sign-in like most games, apps and social activity won't be available.\"\nAccording to uptime-monitoring site Downdetector, user-submitted error reports related to \"Xbox Network\" began to spike just before 5:30 a.m. ET. Around the same time, thousands of users also reported problems accessing Minecraft, Rainbow Six Siege, Roblox and Fortnite.\nThe Xbox Live problems comes after Microsoft last month had a massive outage that prevented Outlook and Exchange email users from accessing their accounts for more than 18 hours after its servers crashed and became unavailable. According to the tech giant, that outage was not the result of a cyberattack or the result of rogue AI agents. Microsoft, which apologized for the outage, said that, \"The incident was introduced by an issue during an earlier network capacity upgrade that surfaced following a recent network change.\"\nOn Tuesday, Microsoft's cloud services status page indicated that \"all products are operational,\" including Microsoft 365, Azure and Microsoft consumer products.",
+ "new_text": "[UPDATE: At 11:58 a.m. ET, the Xbox Support team said in a post on X that sign-in and other online services \"have now recovered.\" The company said the outage \"was caused by a syncing error in our servers.\"]\nMicrosoft's Xbox Live gaming network was experiencing a major outage Tuesday, with the technical issues blocking users from signing into their profiles and preventing them accessing certain games and apps.\n\"We're aware some players may be having trouble with signing in to XBOX Live. Our team is investigating and working to get things back to normal as soon as possible,\" the Xbox Support account posted on X at 6:49 a.m. ET. \"Thank you for your patience.\"\nAccording to Xbox, the outage affecting account and profile settings was reported Dec. 22 at 5:30 a.m. ET, with the status of the services designated as having a \"major outage.\" Three hours later, company said it was still working to resolve the issue. Xbox did not provide details on what might have caused the outage.\n\"You may not be able to sign-in to your XBOX profile, may be disconnected while signed in, or have other related problems,\" the Xbox Status page said in a message Tuesday morning. \"Features that require sign-in like most games, apps and social activity won't be available.\"\nAccording to uptime-monitoring site Downdetector, user-submitted error reports related to \"Xbox Network\" began to spike just before 5:30 a.m. ET. Around the same time, thousands of users also reported problems accessing Minecraft, Rainbow Six Siege, Roblox and Fortnite.\nAs of 10 a.m. ET, an update on the Xbox Status page said that resolving the outage was \"taking longer than anticipated.\" Xbox Support's X account said at 9:35 a.m. ET, \"We are seeing gradual recovery, but until it's fully resolved, some players may keep having trouble signing in or playing online.\"\nThe Xbox Live problems comes after Microsoft last month had a massive outage that prevented Outlook and Exchange email users from accessing their accounts for more than 18 hours after its servers crashed and became unavailable. According to the tech giant, that outage was not the result of a cyberattack or the result of rogue AI agents. Microsoft, which apologized for the outage, said that, \"The incident was introduced by an issue during an earlier network capacity upgrade that surfaced following a recent network change.\"\nOn Tuesday, Microsoft's cloud services status page indicated that \"all products are operational,\" including Microsoft 365, Azure and Microsoft consumer products.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "ins",
+     "[UPDATE: At 11:58 a.m. ET, the Xbox Support team said in a post on X that sign-in and other online services \"have now recovered.\" The company said the outage \"was caused by a syncing error in our servers.\"]"
+    ],
+    [
+     "eq",
+     "Microsoft's Xbox Live gaming network was experiencing a major outage Tuesday, with"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "users also reported problems accessing Minecraft, Rainbow Six Siege, Roblox and Fortnite."
+    ],
+    [
+     "ins",
+     "As of 10 a.m. ET, an update on the Xbox Status page said that resolving the outage was \"taking longer than anticipated.\" Xbox Support's X account said at 9:35 a.m. ET, \"We are seeing gradual recovery, but until it's fully resolved, some players may keep having trouble signing in or playing online.\""
+    ],
+    [
+     "eq",
+     "The Xbox Live problems comes after Microsoft last month had a massive"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2804,
+  "numbers_changed": [
+   "10",
+   "11",
+   "35",
+   "58",
+   "9"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 2,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.9,
+ "similarity": 0.9711,
+ "adjudicated_by": "rules"
+}
