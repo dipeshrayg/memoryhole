@@ -1,0 +1,79 @@
+{
+ "id": "8f1557ba3a96105b-c28bc784-8686abe9",
+ "url": "https://www.abc.net.au/news/2026-12-23/no-passenger-rail-for-mount-barker-says-transport-minister/107532034",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-24T13:37:43Z",
+ "date": "2026-12-24",
+ "old_title": "Passenger rail for Mount Barker 'pie in the sky', says transport minister",
+ "new_title": "Passenger rail for Mount Barker 'pie in the sky', says transport minister",
+ "old_text": "Minister rules out passenger rail for Mount Barker, citing $30 billion cost\nIn short:\nSA Transport Minister Joe Szakacs has described a proposition for a passenger rail extension into the Adelaide Hills as a \"largely pie in the sky, unfeasible project\".\nA local independent MP says various transport options should be explored as daily commutes along the South Eastern Freeway now takes about an hour.\nThe government today announced the designs for safety projects that form part of a $200 million upgrade to the freeway.",
+ "new_text": "Minister rules out passenger rail for Mount Barker, citing $30b cost\nIn short:\nSA Transport Minister Joe Szakacs has described a proposition for a passenger rail extension into the Adelaide Hills as a \"largely pie-in-the-sky, unfeasible project\".\nA local independent MP says various transport options should be explored as daily commutes along the South Eastern Freeway now take about an hour.\nThe government today announced the designs for safety projects that form part of a $200 million upgrade to the freeway.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Minister rules out passenger rail for Mount Barker, citing"
+    ],
+    [
+     "del",
+     "$30 billion"
+    ],
+    [
+     "ins",
+     "$30b"
+    ],
+    [
+     "eq",
+     "cost In short: SA Transport Minister Joe Szakacs has described a proposition for a passenger rail extension into the Adelaide Hills as a \"largely"
+    ],
+    [
+     "del",
+     "pie in the sky,"
+    ],
+    [
+     "ins",
+     "pie-in-the-sky,"
+    ],
+    [
+     "eq",
+     "unfeasible project\". A local independent MP says various transport options should be explored as daily commutes along the South Eastern Freeway now"
+    ],
+    [
+     "del",
+     "takes"
+    ],
+    [
+     "ins",
+     "take"
+    ],
+    [
+     "eq",
+     "about an hour. The government today announced the designs for safety projects that form part of a $200 million upgrade to the freeway."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1176,
+  "numbers_changed": [],
+  "market_figures_changed": [
+   "$30",
+   "$30 billion"
+  ],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9972,
+ "adjudicated_by": "rules"
+}

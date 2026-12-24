@@ -1,0 +1,46 @@
+{
+ "id": "ffc880ae83ad13df-1bcb8861-ae2ab05b",
+ "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Business",
+ "country": "United Kingdom",
+ "category": "finance",
+ "lang": "en",
+ "detected_at": "2026-12-24T13:43:10Z",
+ "date": "2026-12-24",
+ "old_title": "Pet owners given more information on vet costs as reforms kick in",
+ "new_title": "Pet owners given more information on vet costs as reforms kick in",
+ "old_text": "- Published\nLarge vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.\nThe changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices.\nThey are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.\nCritics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.\nAbout 60% of UK households own a pet and the CMA says the vets sector is worth more than Â£6.7bn.\nAs part of the measures, which came into force on Wednesday, practices must also provide clearer information about cremation options and associated costs.\nThe measures affect vet businesses with 15 practices or more. Smaller firms will have to introduce the same changes by March.\nA cap on the initial cost of written prescriptions from vets at Â£21.40 will come into effect next year.\nThe timelines for when vets need to bring in the fixes depends on the exact regulation and the group's size. The CMA sets it out here., external\nJuliette Enser, CMA executive director for markets, said the reforms were aimed at helping pet owners \"make the right choices without confusion or unnecessary costs\".\nBut she said they can only go so far, and the government needs to modernise 60-year-old legislation that's \"no longer fit for purpose\".\n\"We back the government's proposals, which if taken forward, will ensure that vet businesses are accountable to an independent regulator, while offering pet owners more protection and a fairer deal,\" she added.",
+ "new_text": "- Published\nLarge vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.\nThe changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices.\nThey are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.\nCritics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.\nAbout 60% of UK households own a pet and the CMA says the vets sector is worth more than Â£6.7bn.\nAs part of the measures, which came into force on Wednesday, practices must also provide clearer information about cremation options and associated costs.\nThe measures affect vet businesses with 15 practices or more. Smaller firms will have to introduce the same changes by March.\nA cap on the initial cost of written prescriptions from vets at Â£21.40 will come into effect next year.\nThe timelines for when vets need to bring in the fixes depends on the exact regulation and the group's size. The CMA sets it out here., external\nJuliette Enser, CMA executive director for markets, said the reforms were aimed at helping pet owners \"make the right choices without confusion or unnecessary costs\".\nBut she said they can only go so far, and the government needs to modernise 60-year-old legislation that's \"no longer fit for purpose\".\n\"We back the government's proposals, which if taken forward, will ensure that vet businesses are accountable to an independent regulator, while offering pet owners more protection and a fairer deal,\" she added.\nThe British Veterinary Association, which represents around 19,000 vets and vet students in the UK, said practices were \"for the most part already complying\" with the measures being introduced by the CMA.\nIts senior vice president Dr Rob Williams said the biggest benefit for pet owners, animals and vets would be for for the CMA to back its calls for an overhaul of the Veterinary Surgeons Act, including regulation of vet businesses.\nSeparate to the CMA rules, the Department for Environment, Food and Rural Affairs said the government was \"taking forward wider reforms to modernise veterinary regulation, building on its Veterinary Surgeons Act White Paper\".\nIt said these proposals include more oversight and accountability and would \"give pet owners a clearer route to resolving complaints\".",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "while offering pet owners more protection and a fairer deal,\" she added."
+    ],
+    [
+     "ins",
+     "The British Veterinary Association, which represents around 19,000 vets and vet students in the UK, said practices were \"for the most part already complying\" with the measures being introduced by the CMA. Its senior vice president Dr Rob Williams said the biggest benefit for pet owners, animals and vets would be for for the CMA to back its calls for an overhaul of the Veterinary Surgeons Act, including regulation of vet businesses. Separate to the CMA rules, the Department for Environment, Food and Rural Affairs said the government was \"taking forward wider reforms to modernise veterinary regulation, building on its Veterinary Surgeons Act White Paper\". It said these proposals include more oversight and accountability and would \"give pet owners a clearer route to resolving complaints\"."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.4125,
+  "numbers_changed": [
+   "19,000"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

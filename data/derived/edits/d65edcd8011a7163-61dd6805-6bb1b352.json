@@ -1,0 +1,52 @@
+{
+ "id": "d65edcd8011a7163-61dd6805-6bb1b352",
+ "url": "https://www.gov.uk/government/news/waste-company-director-pays-80170-for-flouting-regulations",
+ "domain": "www.gov.uk",
+ "source": "GOV.UK announcements",
+ "country": "United Kingdom",
+ "category": "government",
+ "lang": "en",
+ "detected_at": "2026-12-24T13:42:41Z",
+ "date": "2026-12-24",
+ "old_title": "Waste company director pays £80,170 for flouting regulations",
+ "new_title": "Waste company director pays £80,170 for flouting regulations",
+ "old_text": "Waste company director pays £80,170 for flouting regulations\nAn investigation by the Environment Agency has ended in the prosecution of a director for ignoring permitting regulations in storing refrigeration units.\nA director of a Northampton waste processing company has been ordered to pay £80,170 in fines and costs for flouting regulations about the storing of refrigeration units.\nThis follows a lengthy investigation by the Environment Agency after receiving complaints into the running of Davis Commercial Services of Earls Barton, Northampton.\nAt Northampton Magistrates' Court on 18 December 2026, Matthew Stephen Davis, 47, of York Road, Woolaston, Northampton, was sentenced for six offences of breaching Environmental Permitting and Hazardous Waste regulations.\nThe court heard that Davis was the sole director of the company and the appointed technically competent manger between 2018 and 2020.\nUnder an Environmental Permit granted by the Environment Agency, the company whilst under the management of Davis brought in and unlawfully stored refrigeration units.\nThe court was told that Davis Commercial Services Limited deliberately falsified signatures on a significant number of hazardous waste consignment notes. These were required under the regulations to accompany the movement of such waste to ensure that it was being properly managed.\nEnvironment Agency officers had warned Davis on a number of occasions regarding how the site was being operated. The company used an adjoining field which was not permitted to store hundreds of refrigeration units.\nPaul Salter, Senior Environmental Crime officer in Lincolnshire and Northants Area for the Environment Agency, said:\nThis sentence demonstrates that the Environment Agency will take robust action against operators who do not comply with the conditions of their environmental permits.\nThe defendant ignored our concerns and refused to act on the extensive advice we gave him to improve his operation, and that has resulted in this sentence.\nWaste crime harms communities and undermines legitimate businesses.\nIf anyone has concerns about how waste is being managed they should call our 24/7 hotline on 0800 80 70 60 or Crimestoppers anonymously on 0800 555 111.",
+ "new_text": "Waste company director pays £80,170 for flouting regulations\nAn investigation by the Environment Agency has ended in the prosecution of a director for ignoring permitting regulations in storing refrigeration units.\nA director of a Northampton waste processing company has been ordered to pay £80,170 in fines and costs for flouting regulations about the storing of refrigeration units.\nThis follows a lengthy investigation by the Environment Agency after receiving complaints into the running of Davis Commercial Services of Earls Barton, Northampton.\nAt Northampton Magistrates' Court on 18 December 2026, Matthew Stephen Davis, 47, of York Road, Wollaston, Northants, was sentenced for six offences of breaching Environmental Permitting and Hazardous Waste regulations.\nThe court heard that Davis was the sole director of the company and the appointed technically competent manger between 2018 and 2020.\nUnder an Environmental Permit granted by the Environment Agency, the company whilst under the management of Davis brought in and unlawfully stored refrigeration units.\nThe court was told that Davis Commercial Services Limited deliberately falsified signatures on a significant number of hazardous waste consignment notes. These were required under the regulations to accompany the movement of such waste to ensure that it was being properly managed.\nEnvironment Agency officers had warned Davis on a number of occasions regarding how the site was being operated. The company used an adjoining field which was not permitted to store hundreds of refrigeration units.\nPaul Salter, Senior Environmental Crime officer in Lincolnshire and Northants Area for the Environment Agency, said:\nThis sentence demonstrates that the Environment Agency will take robust action against operators who do not comply with the conditions of their environmental permits.\nThe defendant ignored our concerns and refused to act on the extensive advice we gave him to improve his operation, and that has resulted in this sentence.\nWaste crime harms communities and undermines legitimate businesses.\nIf anyone has concerns about how waste is being managed they should call our 24/7 hotline on 0800 80 70 60 or Crimestoppers anonymously on 0800 555 111.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Court on 18 December 2026, Matthew Stephen Davis, 47, of York Road,"
+    ],
+    [
+     "del",
+     "Woolaston, Northampton,"
+    ],
+    [
+     "ins",
+     "Wollaston, Northants,"
+    ],
+    [
+     "eq",
+     "was sentenced for six offences of breaching Environmental Permitting and Hazardous Waste"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0119,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9924,
+ "adjudicated_by": "rules"
+}

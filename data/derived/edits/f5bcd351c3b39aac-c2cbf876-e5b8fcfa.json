@@ -1,0 +1,48 @@
+{
+ "id": "f5bcd351c3b39aac-c2cbf876-e5b8fcfa",
+ "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-24T13:45:48Z",
+ "date": "2026-12-24",
+ "old_title": "Cole Palmer's mansion robbed during Chelsea and Aston Villa match",
+ "new_title": "Cole Palmer's mansion robbed during Chelsea and Aston Villa match",
+ "old_text": "- Published\nThe home of Chelsea star Cole Palmer was broken into while he was playing a match, with jewellery and a watch reported stolen.\nSurrey Police said it was investigating reports of a burglary at a property in Cobham at about 20:30 GMT on Monday.\nChelsea train at Cobham and Palmer reportedly has a Â£4.5m home in the village.\nThe midfielder came on as a substitute in Chelsea's 2-0 loss to Aston Villa at Stamford Bridge on Monday. The BBC has contacted Chelsea and Palmer's representatives.\nOther Premier League footballers have previously been targeted by burglars.\nIn January 2024, Newcastle United midfielder Joelinton's home in Northumberland was broken into while he was at St James' Park. His property was targeted again in November that year.\nJack Grealish, who is on loan at Everton from Manchester City, had his home burgled in 2023.\nManchester United captain Bruno Fernandes' home was also broken into in October while he was playing in Italy.\nFollow BBC Surrey on Facebook, external, on X, external, and on Instagram, external and listen to BBC Radio Surrey on Sounds. Send your story ideas to southeasttoday@bbc.co.uk, external or WhatsApp us on 08081 002250.",
+ "new_text": "- Published\nThe home of Chelsea star Cole Palmer was broken into while he was playing a match, with jewellery and a watch reported stolen.\nSurrey Police said it was investigating reports of a burglary at a property in Cobham at about 20:30 GMT on Monday.\nChelsea train at Cobham and Palmer reportedly has a Â£4.5m home in the village.\nThe midfielder came on as a substitute in Chelsea's 2-0 loss to Aston Villa at Stamford Bridge on Monday. The BBC has contacted Chelsea and Palmer's representatives.\nSpeaking at a press conference on Wednesday, Chelsea manager Xabi Alonso said Palmer was \"OK, for sure\" after the break-in.\n\"It's never nice to have this kind of incident,\" he told reporters. \"Hopefully it won't have any impact. He's trained OK. He's dealing with it.\"\nOther Premier League footballers have previously been targeted by burglars.\nIn January 2024, Newcastle United midfielder Joelinton's home in Northumberland was broken into while he was at St James' Park. His property was targeted again in November that year.\nJack Grealish, who is on loan at Everton from Manchester City, had his home burgled in 2023.\nManchester United captain Bruno Fernandes' home was also broken into in October while he was playing in Italy.\nFollow BBC Surrey on Facebook, external, on X, external, and on Instagram, external and listen to BBC Radio Surrey on Sounds. Send your story ideas to southeasttoday@bbc.co.uk, external or WhatsApp us on 08081 002250.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Stamford Bridge on Monday. The BBC has contacted Chelsea and Palmer's representatives."
+    ],
+    [
+     "ins",
+     "Speaking at a press conference on Wednesday, Chelsea manager Xabi Alonso said Palmer was \"OK, for sure\" after the break-in. \"It's never nice to have this kind of incident,\" he told reporters. \"Hopefully it won't have any impact. He's trained OK. He's dealing with it.\""
+    ],
+    [
+     "eq",
+     "Other Premier League footballers have previously been targeted by burglars. In January"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2308,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.597,
+ "similarity": 0.9455,
+ "adjudicated_by": "rules"
+}

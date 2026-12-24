@@ -1,0 +1,91 @@
+{
+ "id": "332640db73325b6d-7726466e-4a93178c",
+ "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-24T13:33:22Z",
+ "date": "2026-12-24",
+ "old_title": "Reform UK' Nigel Farage to receive state-funded armed security",
+ "new_title": "Reform UK's Nigel Farage to receive state-funded armed security",
+ "old_text": "- Published\nReform UK leader Nigel Farage is to receive state-funded armed security after an increase in threats, the BBC has been told.\nFarage's security arrangements have been controversial, with Reform criticising the government for not ensuring he had a high level of protection.\nCalls for a rethink increased after the killing of Reform spokeswoman Ann Widdecombe, and the subsequent revelation a \"lit incendiary device\" was pushed through Farage's letterbox in April 2025.\nThe Sun, which first reported the changes, external in Farage's arrangements, said \"very dark stuff\" had been aimed at the Clacton MP. A government spokeswoman would not comment on individual arrangements but defended its security system.\nReform MPs routinely have private security.\nSecurity arrangements for high-profile political figures are overseen by an independent committee, the Royal and VIP Executive Committee (RAVEC).\nIt is staffed by officials from the Home Office, the Cabinet Office, and the Foreign, Commonwealth and Development Office. The home secretary is not involved.\nA government spokeswoman said: \"The UK government's protective security system is rigorous and proportionate.\n\"It is our long-standing policy not to provide detailed information on those arrangements, as doing so could compromise their integrity and affect individuals' security.\"\nFarage has previously said he will need protection \"until the day that I die\" in response to questions about a Â£5m gift he received from a billionaire party donor.\nOne of the reasons Farage provided for receiving the money was it would pay for his personal security, although he declined to confirm how much he had spent when asked in June.\nThe Parliamentary Standards Commissioner is carrying out an inquiry into whether Farage broke Commons rules by accepting the money from British cryptocurrency investor Christopher Harborne and not declaring it.\nFarage has argued he did not need to declare the \"unconditional\" gift because he received it before he was elected as Clacton MP and it was not political.",
+ "new_text": "- Published\nReform UK leader Nigel Farage is to receive state-funded armed security after an increase in threats, the BBC has been told.\nFarage's security arrangements have been controversial, with Reform criticising the government for not ensuring he had a high level of protection.\nCalls for a rethink increased after the killing of Reform spokeswoman Ann Widdecombe, and the subsequent revelation a \"lit incendiary device\" was pushed through Farage's letterbox in April 2025.\nThe Sun, which first reported the changes, external in Farage's arrangements, said \"very dark stuff\" had been aimed at the Clacton MP. A government spokeswoman would not comment on individual arrangements but defended its security system.\nReform MPs routinely have private security. This is the first time Farage has received armed protection, the party has confirmed.\nSecurity arrangements for high-profile political figures are overseen by an independent committee, the Royal and VIP Executive Committee (Ravec).\nIt is staffed by officials from the Home Office, the Cabinet Office, and the Foreign, Commonwealth and Development Office. The home secretary is not involved.\nA government spokeswoman said: \"The UK government's protective security system is rigorous and proportionate.\n\"It is our long-standing policy not to provide detailed information on those arrangements, as doing so could compromise their integrity and affect individuals' security.\"\nSeparate to Ravec, decisions over the security of current MPs and members of the House of Lords are also made by the Parliamentary Security Department.\nProtection 'until the day I die'\nFarage has previously said he will need protection \"until the day that I die\" in response to questions about a Â£5m gift he received from a billionaire party donor.\nOne of the reasons Farage provided for receiving the money was it would pay for his personal security, although he declined to confirm how much he had spent when asked in June.\nThe Parliamentary Standards Commissioner is carrying out an inquiry into whether Farage broke Commons rules by accepting the money from British cryptocurrency investor Christopher Harborne and not declaring it.\nFarage has argued he did not need to declare the \"unconditional\" gift because he received it before he was elected as Clacton MP and it was not political.\nEarlier this year, Reform sources said Farage was offered an enhanced security package by parliamentary authorities in July 2024, amounting to two rotating teams of eight security officials.\nThey said in September 2025 parliamentary authorities reviewed the threat to the Reform leader and offered a downgraded security package consisting of a car, driver and one close protection officer.\nReform rejected this offer of taxpayer-funded support and chose instead to privately fund Farage's security.\nParliament's second offer to Farage was said to be still much bigger than the support offered to most MPs.\nIn their response at the time, the House of Commons authorities would not confirm or deny whether Farage's security had been downgraded, but said security was \"fundamental to our democracy\" and \"all MPs were offered appropriate\" measures.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "arrangements but defended its security system. Reform MPs routinely have private security."
+    ],
+    [
+     "ins",
+     "This is the first time Farage has received armed protection, the party has confirmed."
+    ],
+    [
+     "eq",
+     "Security arrangements for high-profile political figures are overseen by an independent committee, the Royal and VIP Executive Committee"
+    ],
+    [
+     "del",
+     "(RAVEC)."
+    ],
+    [
+     "ins",
+     "(Ravec)."
+    ],
+    [
+     "eq",
+     "It is staffed by officials from the Home Office, the Cabinet Office,"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "arrangements, as doing so could compromise their integrity and affect individuals' security.\""
+    ],
+    [
+     "ins",
+     "Separate to Ravec, decisions over the security of current MPs and members of the House of Lords are also made by the Parliamentary Security Department. Protection 'until the day I die'"
+    ],
+    [
+     "eq",
+     "Farage has previously said he will need protection \"until the day that"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "before he was elected as Clacton MP and it was not political."
+    ],
+    [
+     "ins",
+     "Earlier this year, Reform sources said Farage was offered an enhanced security package by parliamentary authorities in July 2024, amounting to two rotating teams of eight security officials. They said in September 2025 parliamentary authorities reviewed the threat to the Reform leader and offered a downgraded security package consisting of a car, driver and one close protection officer. Reform rejected this offer of taxpayer-funded support and chose instead to privately fund Farage's security. Parliament's second offer to Farage was said to be still much bigger than the support offered to most MPs. In their response at the time, the House of Commons authorities would not confirm or deny whether Farage's security had been downgraded, but said security was \"fundamental to our democracy\" and \"all MPs were offered appropriate\" measures."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.5587,
+  "numbers_changed": [
+   "2024",
+   "2025"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 2,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.6,
+ "similarity": 0.9873,
+ "adjudicated_by": "rules"
+}

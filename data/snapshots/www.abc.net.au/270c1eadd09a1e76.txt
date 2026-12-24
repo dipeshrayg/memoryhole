@@ -1,0 +1,35 @@
+In short:
+The ABC can reveal hackers have been stealing Supré customers' card details for more than six weeks.
+The attack harvested payment and personal details from a fake checkout on the online store.
+What's next?
+Experts say worried customers should keep a keen eye on their bank statements and request a new card if they believe they've been targeted.
+Hackers have been stealing the credit card details from shoppers making purchases on the website of Australian fashion brand Supré for more than six weeks, the ABC can reveal.
+The retailer has confirmed the mass skimming attack began on November 10 and lasted until December 24, after being detected by independent researchers on December 23.
+It is unclear how many customers are affected, but public website tracking data suggests there are more than a million monthly visitors to Supré's online store, and analysis of the hackers' code shows the scam targeted 30 per cent of the website's traffic.
+Supré said it had notified affected customers but did not reveal how many.
+How did it happen?
+Researchers said shoppers were duped into entering their card numbers and details into a look-alike payment window designed to harvest customer data and send it straight to hackers.
+"What we've analysed is malicious code that was built specifically to steal card details from people shopping on Supré's website," said Jamieson O'Reilly, CEO of cyber security firm Dvuln, who verified the attack for the ABC.
+"Basically, it hides the real credit card fields when people are trying to purchase things with their credit card and quietly puts [scam] text boxes on top".
+The data is then sent to hackers, the fake payment window closes, and the real payment window appears.
+"It's a pretty smooth type of attack, because it just doesn't give off any real alarm bells," Mr O'Reilly said.
+Dvuln examined the malicious code on the hackers' server and found it harvested full card numbers, expiry dates, CVVs or security codes, as well as customers' names, emails, phone numbers and postal addresses.
+There is no indication shoppers paying with a digital wallet, such as Apple Pay, Google Pay, or PayPal, have had their payment details stolen in the same way.
+Rather than hacking Supré's website directly, the attacker added malicious code via a third party website monitoring tool called SkyGlue.
+A statement from Supré said it had switched off the tool and thwarted the attack earlier today.
+"Both our internal and independent cybersecurity specialists have verified that the website is now operating securely," a spokesperson told the ABC.
+Mr O'Reilly said victims of the attack would probably not have realised, because the only giveaway was being asked to enter their details a second time.
+"Sometimes you type a character in wrong and it makes you do it all over again ... and really, that's all that they would notice," he said.
+"They're just going to think that the website's buggy. By that time, the attacker already has the card details and some of their personal information."
+The attack was first documented on December 23 by UK cyber security researcher Scott Helme and separately by Dutch threat intelligence firm Sansec, which tracks digital skimming campaigns.
+Sansec's report said Supré was one of dozens of retailers around the world targeted in the same way since October by a hacker group researchers are calling QuickFetch.
+It comes amid an unprecedented wave of financially motivated cyber attacks in Australia this month, but mass card skimming has so far been an uncommon occurrence domestically.
+"These types of checkout scams ... are not rare globally, but in Australia locally, we haven't seen a massive exploitation," Mr O'Reilly said.
+What should I do if I think I'm affected?
+The good news is shoppers whose card details were stolen would likely to be reimbursed for any theft, according to cyber security expert Alistair McGibbon.
+"Banks and card providers are pretty good these days at detecting the misuse ... and the consumer themselves shouldn't be out of pocket," he said.
+"While there might be increasing risk in terms of the threat environment, there's less loss to individuals."
+In the meantime, the advice to recent Supré customers is to watch their bank statements closely, and replace their credit card if the company has notified them directly.
+"The main thing is keep an eye on your card transactions... [and] be very aware of any alerts for things that you don't recognise," Mr O'Reilly said.
+"If you know you've certainly shopped at Supré in that time period, and you are quite concerned, you can contact your bank and ask for a new card."
+Loading...
