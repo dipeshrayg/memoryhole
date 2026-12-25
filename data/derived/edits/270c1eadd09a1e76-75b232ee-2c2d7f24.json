@@ -1,0 +1,238 @@
+{
+ "id": "270c1eadd09a1e76-75b232ee-2c2d7f24",
+ "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-25T13:28:20Z",
+ "date": "2026-12-25",
+ "old_title": "Mass credit card skimming attack hits Australian fashion brand Supré",
+ "new_title": "Supré reveals 32,000 credit card details may have been stolen by hackers",
+ "old_text": "In short:\nThe ABC can reveal hackers have been stealing Supré customers' card details for more than six weeks.\nThe attack harvested payment and personal details from a fake checkout on the online store.\nWhat's next?\nExperts say worried customers should keep a keen eye on their bank statements and request a new card if they believe they've been targeted.\nHackers have been stealing the credit card details from shoppers making purchases on the website of Australian fashion brand Supré for more than six weeks, the ABC can reveal.\nThe retailer has confirmed the mass skimming attack began on November 10 and lasted until December 24, after being detected by independent researchers on December 23.\nIt is unclear how many customers are affected, but public website tracking data suggests there are more than a million monthly visitors to Supré's online store, and analysis of the hackers' code shows the scam targeted 30 per cent of the website's traffic.\nSupré said it had notified affected customers but did not reveal how many.\nHow did it happen?\nResearchers said shoppers were duped into entering their card numbers and details into a look-alike payment window designed to harvest customer data and send it straight to hackers.\n\"What we've analysed is malicious code that was built specifically to steal card details from people shopping on Supré's website,\" said Jamieson O'Reilly, CEO of cyber security firm Dvuln, who verified the attack for the ABC.\n\"Basically, it hides the real credit card fields when people are trying to purchase things with their credit card and quietly puts [scam] text boxes on top\".\nThe data is then sent to hackers, the fake payment window closes, and the real payment window appears.\n\"It's a pretty smooth type of attack, because it just doesn't give off any real alarm bells,\" Mr O'Reilly said.\nDvuln examined the malicious code on the hackers' server and found it harvested full card numbers, expiry dates, CVVs or security codes, as well as customers' names, emails, phone numbers and postal addresses.\nThere is no indication shoppers paying with a digital wallet, such as Apple Pay, Google Pay, or PayPal, have had their payment details stolen in the same way.\nRather than hacking Supré's website directly, the attacker added malicious code via a third party website monitoring tool called SkyGlue.\nA statement from Supré said it had switched off the tool and thwarted the attack earlier today.\n\"Both our internal and independent cybersecurity specialists have verified that the website is now operating securely,\" a spokesperson told the ABC.\nMr O'Reilly said victims of the attack would probably not have realised, because the only giveaway was being asked to enter their details a second time.\n\"Sometimes you type a character in wrong and it makes you do it all over again ... and really, that's all that they would notice,\" he said.\n\"They're just going to think that the website's buggy. By that time, the attacker already has the card details and some of their personal information.\"\nThe attack was first documented on December 23 by UK cyber security researcher Scott Helme and separately by Dutch threat intelligence firm Sansec, which tracks digital skimming campaigns.\nSansec's report said Supré was one of dozens of retailers around the world targeted in the same way since October by a hacker group researchers are calling QuickFetch.\nIt comes amid an unprecedented wave of financially motivated cyber attacks in Australia this month, but mass card skimming has so far been an uncommon occurrence domestically.\n\"These types of checkout scams ... are not rare globally, but in Australia locally, we haven't seen a massive exploitation,\" Mr O'Reilly said.\nWhat should I do if I think I'm affected?\nThe good news is shoppers whose card details were stolen would likely to be reimbursed for any theft, according to cyber security expert Alistair McGibbon.\n\"Banks and card providers are pretty good these days at detecting the misuse ... and the consumer themselves shouldn't be out of pocket,\" he said.\n\"While there might be increasing risk in terms of the threat environment, there's less loss to individuals.\"\nIn the meantime, the advice to recent Supré customers is to watch their bank statements closely, and replace their credit card if the company has notified them directly.\n\"The main thing is keep an eye on your card transactions... [and] be very aware of any alerts for things that you don't recognise,\" Mr O'Reilly said.\n\"If you know you've certainly shopped at Supré in that time period, and you are quite concerned, you can contact your bank and ask for a new card.\"\nLoading...",
+ "new_text": "In short:\nThe ABC can reveal hackers have been stealing Supré customers' card details for more than six weeks.\nThe attack harvested payment and personal details from a fake check-out on the online store.\nWhat's next?\nExperts say worried customers should keep a keen eye on their bank statements and request a new card if they believe they've been targeted.\nAustralian fashion brand Supré says more than 32,000 customers may have had their credit card details stolen by hackers in a mass card-skimming attack on its website.\nThe ABC yesterday revealed cyber criminals compromised the retailer's online check-out from November 10 until December 24, after independent researchers detected the issue on December 23.\nHow did it happen?\nDuring that time, shoppers were duped into entering their card numbers and details into a look-alike payment window designed to harvest customer data and send it straight to hackers.\n\"What we've analysed is malicious code that was built specifically to steal card details from people shopping on Supré's website,\" said Jamieson O'Reilly, CEO of cyber security firm Dvuln, who verified the attack for the ABC.\n\"Basically, it hides the real credit card fields when people are trying to purchase things with their credit card and quietly puts [scam] text boxes on top\".\nThe data is then sent to hackers, the fake payment window closes, and the real payment window appears.\n\"It's a pretty smooth type of attack, because it just doesn't give off any real alarm bells,\" Mr O'Reilly said.\nSupré had notified all the customers it believed were potentially affected, the company said.\nDvuln examined the code on the hackers' server and found it harvested full card numbers, expiry dates, CVVs or security codes, as well as customers' names, emails, phone numbers and postal addresses.\nAnalysis of the code showed the scam targeted 30 per cent of the website's traffic.\nThere is no indication shoppers paying with a digital wallet, such as Apple Pay, Google Pay, or PayPal, have had their payment details stolen in the same way.\nRather than hacking Supré's website directly, the attacker added malicious code via a third party website monitoring tool called SkyGlue.\nA statement from Supré said it switched off the tool and thwarted the attack yesterday.\n\"Both our internal and independent cybersecurity specialists have verified that the website is now operating securely,\" a spokesperson told the ABC.\nMr O'Reilly said victims of the attack would probably not have realised, because the only giveaway was being asked to enter their details a second time.\n\"Sometimes you type a character in wrong and it makes you do it all over again ... and really, that's all that they would notice,\" he said.\n\"They're just going to think that the website's buggy. By that time, the attacker already has the card details and some of their personal information.\"\nThe attack was first documented on December 23 by UK cyber security researcher Scott Helme and separately by Dutch threat intelligence firm Sansec, which tracks digital skimming campaigns.\nSansec's report said Supré was one of dozens of retailers around the world targeted in the same way since October by a hacker group researchers are calling QuickFetch.\nIt comes amid an unprecedented wave of financially motivated cyber attacks in Australia this month, but mass card skimming has so far been an uncommon occurrence domestically.\n\"These types of check-out scams ... are not rare globally, but in Australia locally, we haven't seen a massive exploitation,\" Mr O'Reilly said.\nWhat should I do if I think I'm affected?\nThe good news is shoppers whose card details were stolen would likely to be reimbursed for any theft, according to cyber security expert Alistair McGibbon.\n\"Banks and card providers are pretty good these days at detecting the misuse ... and the consumer themselves shouldn't be out of pocket,\" he said.\n\"While there might be increasing risk in terms of the threat environment, there's less loss to individuals.\"\nIn the meantime, the advice to recent Supré customers is to watch their bank statements closely, and replace their credit card if the company has notified them directly.\n\"The main thing is keep an eye on your card transactions... [and] be very aware of any alerts for things that you don't recognise,\" Mr O'Reilly said.\n\"If you know you've certainly shopped at Supré in that time period, and you are quite concerned, you can contact your bank and ask for a new card.\"\nLoading...",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "six weeks. The attack harvested payment and personal details from a fake"
+    ],
+    [
+     "del",
+     "checkout"
+    ],
+    [
+     "ins",
+     "check-out"
+    ],
+    [
+     "eq",
+     "on the online store. What's next? Experts say worried customers should keep"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "statements and request a new card if they believe they've been targeted."
+    ],
+    [
+     "del",
+     "Hackers have been stealing the credit card details from shoppers making purchases on the website of"
+    ],
+    [
+     "eq",
+     "Australian fashion brand Supré"
+    ],
+    [
+     "del",
+     "for"
+    ],
+    [
+     "ins",
+     "says"
+    ],
+    [
+     "eq",
+     "more than"
+    ],
+    [
+     "del",
+     "six weeks,"
+    ],
+    [
+     "ins",
+     "32,000 customers may have had their credit card details stolen by hackers in a mass card-skimming attack on its website. The ABC yesterday revealed cyber criminals compromised"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "ABC can reveal. The retailer has confirmed the mass skimming attack began on"
+    ],
+    [
+     "ins",
+     "retailer's online check-out from"
+    ],
+    [
+     "eq",
+     "November 10"
+    ],
+    [
+     "del",
+     "and lasted"
+    ],
+    [
+     "eq",
+     "until December 24, after"
+    ],
+    [
+     "del",
+     "being detected by"
+    ],
+    [
+     "eq",
+     "independent researchers"
+    ],
+    [
+     "ins",
+     "detected the issue"
+    ],
+    [
+     "eq",
+     "on December 23."
+    ],
+    [
+     "del",
+     "It is unclear how many customers are affected, but public website tracking data suggests there are more than a million monthly visitors to Supré's online store, and analysis of the hackers' code shows the scam targeted 30 per cent of the website's traffic. Supré said it had notified affected customers but did not reveal how many."
+    ],
+    [
+     "eq",
+     "How did it happen?"
+    ],
+    [
+     "del",
+     "Researchers said"
+    ],
+    [
+     "ins",
+     "During that time,"
+    ],
+    [
+     "eq",
+     "shoppers were duped into entering their card numbers and details into a"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "it just doesn't give off any real alarm bells,\" Mr O'Reilly said."
+    ],
+    [
+     "ins",
+     "Supré had notified all the customers it believed were potentially affected, the company said."
+    ],
+    [
+     "eq",
+     "Dvuln examined the"
+    ],
+    [
+     "del",
+     "malicious"
+    ],
+    [
+     "eq",
+     "code on the hackers' server and found it harvested full card numbers,"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "codes, as well as customers' names, emails, phone numbers and postal addresses."
+    ],
+    [
+     "ins",
+     "Analysis of the code showed the scam targeted 30 per cent of the website's traffic."
+    ],
+    [
+     "eq",
+     "There is no indication shoppers paying with a digital wallet, such as"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "party website monitoring tool called SkyGlue. A statement from Supré said it"
+    ],
+    [
+     "del",
+     "had"
+    ],
+    [
+     "eq",
+     "switched off the tool and thwarted the attack"
+    ],
+    [
+     "del",
+     "earlier today."
+    ],
+    [
+     "ins",
+     "yesterday."
+    ],
+    [
+     "eq",
+     "\"Both our internal and independent cybersecurity specialists have verified that the website"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "skimming has so far been an uncommon occurrence domestically. \"These types of"
+    ],
+    [
+     "del",
+     "checkout"
+    ],
+    [
+     "ins",
+     "check-out"
+    ],
+    [
+     "eq",
+     "scams ... are not rare globally, but in Australia locally, we haven't"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2229,
+  "numbers_changed": [
+   "32,000"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 1,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.481,
+ "similarity": 0.9148,
+ "adjudicated_by": "rules"
+}

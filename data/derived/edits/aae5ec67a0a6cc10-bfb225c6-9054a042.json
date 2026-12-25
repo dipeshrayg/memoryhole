@@ -1,0 +1,100 @@
+{
+ "id": "aae5ec67a0a6cc10-bfb225c6-9054a042",
+ "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-25T13:23:55Z",
+ "date": "2026-12-25",
+ "old_title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+ "new_title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+ "old_text": "- Published\nThe number of people in hospital with flu in England is falling ahead of Christmas, but cases still remain high.\nLatest figures show an average of just over 5,300 patients a day were in hospital last week with the virus.\nThe previous two weeks had seen the two highest recorded figures since records began in 2021.\nThere has also been a 10% drop in the number of patients in hospital with Covid over the last week to just below 2,000 a day.\nNHS England medical director Prof Frankie Swords said: \"NHS staff are pulling out all the stops to get as many people as possible who can be safely discharged home for the holidays, and we'll see those efforts really pay off in the coming weeks.\n\"While there is still significant demand on the health service from flu and other factors, NHS colleagues are using well-tested plans to help manage pressures, maintain capacity and speed up discharges.\n\"We know that people will probably mix more and spend more time inside over the holidays, so our advice to stay well is to wash your hands regularly, and be careful to keep your distance from vulnerable people if you are unlucky enough to be unwell.\"\nThe NHS also said it was making progress on discharging patients in time for Christmas â but around one in seven beds are still occupied by people who are medically fit to leave, but waiting for support in the community or care home beds before they can be discharged.\nHealth Secretary Yvette Cooper added: \"I want to thank NHS staff across the country who have been working incredibly hard in response to the pressure from the early and severe flu season this year - and especially all those who will be giving up their own Christmas to make sure others are looked after.\"\nThe flu season started around three weeks earlier than usual this year, although scientists say they are not yet fully sure why.\nMost infections this winter are being caused by the H1N1 form of influenza A.\nThe virus has picked up more small genetic changes than expected this year, according to the UK Health Security Agency.\nThat can sometimes help flu partly evade the body's immune protection built up through previous infections or vaccination, making it easier to spread.\nAlongside the release of the latest flu figures, NHS England have also revised upwards ones they have previously released.\nFor the week ending 13 December, it had been reported cases in hospital had fallen to just under 5,700, a small drop on the week before. But those figures are now reported to have been over 5,800, meaning that week was a record high.",
+ "new_text": "- Published\nThe number of people in hospital with flu in England is falling ahead of Christmas, but cases still remain high.\nLatest figures show an average of just over 5,300 patients a day were in hospital last week with the virus.\nThe previous two weeks had seen the two highest recorded figures since records began in 2021.\nThere has also been a 10% drop in the number of patients in hospital with Covid over the last week to just below 2,000 a day.\nThe NHS also said it was making progress on discharging patients in time for Christmas â but around one in seven beds are still occupied by people who are medically fit to leave, but waiting for support in the community or care home beds before they can be discharged.\nNHS England medical director Prof Frankie Swords said: \"NHS staff are pulling out all the stops to get as many people as possible who can be safely discharged home for the holidays.\n\"While there is still significant demand on the health service from flu and other factors, NHS colleagues are using well-tested plans to help manage pressures, maintain capacity and speed up discharges.\n\"We know that people will probably mix more and spend more time inside over the holidays, so our advice to stay well is to wash your hands regularly, and be careful to keep your distance from vulnerable people if you are unlucky enough to be unwell.\"\nHealth Secretary Yvette Cooper added: \"I want to thank NHS staff across the country who have been working incredibly hard in response to the pressure from the early and severe flu season this year - and especially all those who will be giving up their own Christmas to make sure others are looked after.\"\nThe flu season started around three weeks earlier than usual this year, although scientists say they are not yet fully sure why.\nMost infections this winter are being caused by the H1N1 form of influenza A.\nThe virus has picked up more small genetic changes than expected this year, according to the UK Health Security Agency.\nThat can sometimes help flu partly evade the body's immune protection built up through previous infections or vaccination, making it easier to spread.\nSimilar patterns of flu have been reported in other parts of the UK.\nAlongside the release of the latest flu figures, NHS England have also revised upwards ones they have previously released.\nFor the week ending 13 December, it had been reported cases in hospital had fallen to just under 5,700, a small drop on the week before. But those figures are now reported to have been over 5,800, meaning that week was a record high.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "with Covid over the last week to just below 2,000 a day."
+    ],
+    [
+     "ins",
+     "The NHS also said it was making progress on discharging patients in time for Christmas â but around one in seven beds are still occupied by people who are medically fit to leave, but waiting for support in the community or care home beds before they can be discharged."
+    ],
+    [
+     "eq",
+     "NHS England medical director Prof Frankie Swords said: \"NHS staff are pulling"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "many people as possible who can be safely discharged home for the"
+    ],
+    [
+     "del",
+     "holidays, and we'll see those efforts really pay off in the coming weeks."
+    ],
+    [
+     "ins",
+     "holidays."
+    ],
+    [
+     "eq",
+     "\"While there is still significant demand on the health service from flu"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "distance from vulnerable people if you are unlucky enough to be unwell.\""
+    ],
+    [
+     "del",
+     "The NHS also said it was making progress on discharging patients in time for Christmas â but around one in seven beds are still occupied by people who are medically fit to leave, but waiting for support in the community or care home beds before they can be discharged."
+    ],
+    [
+     "eq",
+     "Health Secretary Yvette Cooper added: \"I want to thank NHS staff across"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "built up through previous infections or vaccination, making it easier to spread."
+    ],
+    [
+     "ins",
+     "Similar patterns of flu have been reported in other parts of the UK."
+    ],
+    [
+     "eq",
+     "Alongside the release of the latest flu figures, NHS England have also"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2778,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 1,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.9,
+ "similarity": 0.9752,
+ "adjudicated_by": "rules"
+}

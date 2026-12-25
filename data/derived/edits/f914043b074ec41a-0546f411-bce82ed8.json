@@ -1,0 +1,48 @@
+{
+ "id": "f914043b074ec41a-0546f411-bce82ed8",
+ "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-25T13:28:17Z",
+ "date": "2026-12-25",
+ "old_title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
+ "new_title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
+ "old_text": "In short:\nAt least 27 people have been killed and 20 people wounded after a suspected suicide bombing at a funeral in Pakistan.\nA state of emergency has been declared with doctors being recalled to work.\nWhat's next?\nLocal authorities have warned the death toll is likely to rise.\nAt least 27 people have been killed and 20 others wounded after a suicide bomber detonated his explosive vest among mourners at a funeral in Pakistan.\nThe explosion took place in the Khyber district of Khyber Pakhtunkhwa province in the north-west of the country, local police official Shabir Ahmad said.\n\"It has caused huge losses,\" Mr Ahmad said.\nThe tragedy is one of the country's most deadly attacks in recent years.\nThe provincial government's information minister earlier said 14 people were killed but added the death toll was likely to rise.\nAuthorities declared an emergency at health facilities in the area and ordered medical personnel to return to work, Mahmood Jan Babar, an adviser to the provincial government, said.\nKhyber is one of Pakistan's border districts neighbouring Afghanistan.\nThe districts have long been home to Islamist militant groups.\nIslamabad blames Kabul for harbouring and supporting the Islamist militants, who launch attacks inside Pakistan.\nNo group immediately claimed responsibility.\nPresident Asif Ali Zardari and Prime Minister Shehbaz Sharif condemned the attack.\nMr Zardari called the targeting of mourners at funeral prayers \"an act of extreme cowardice and inhumanity\".\nMr Sharif asked authorities to ensure the wounded received immediate medical care.\n\"Those who target innocent, unarmed civilians, particularly on a sacred occasion such as funeral prayers, are enemies of humanity and deserve no leniency,\"\nhe said.\nThe bombing comes a day after Pakistani air strikes in Afghanistan, which Kabul and the UN said killed civilians, including women and children, but Islamabad said it targeted the militants, killing 19.\nKabul said it launched air strikes in Pakistan on Thursday, killing several, a claim which Pakistani officials termed no less than propaganda, saying Afghanistan has got no air power.\nSuch strikes by Kabul in the past turned out to be rudimentary drones, which would cause no losses, the Pakistani officials said.\nPakistan has seen a surge in violence in recent years, much of it blamed on the Tehreek-e-Taliban Pakistan (TTP).\nThe group is separate from, but closely allied with, the Afghan Taliban, who returned to power in neighbouring Afghanistan in 2021.\nPakistan frequently accuses Afghanistan's Taliban government of sheltering TTP militants, an allegation Kabul denies.\nThe increasing violence has further strained ties between Pakistan and Afghanistan's Taliban government.\nAP/Reuters",
+ "new_text": "In short:\nAt least 27 people have been killed and 20 people wounded after a suspected suicide bombing at a funeral in Pakistan.\nA state of emergency has been declared with doctors being recalled to work.\nWhat's next?\nLocal authorities have warned the death toll is likely to rise.\nAt least 27 people have been killed and 20 others wounded after a suicide bomber detonated his explosive vest among mourners at a funeral in Pakistan.\nThe explosion took place in the Khyber district of Khyber Pakhtunkhwa province in the north-west of the country, local police official Shabir Ahmad said.\n\"It has caused huge losses,\" Mr Ahmad said.\nThe tragedy is one of the country's most deadly attacks in recent years.\nThe provincial government's information minister earlier said 14 people were killed but added the death toll was likely to rise.\nAuthorities declared an emergency at health facilities in the area and ordered medical personnel to return to work, Mahmood Jan Babar, an adviser to the provincial government, said.\nKhyber is one of Pakistan's border districts neighbouring Afghanistan.\nThe districts have long been home to Islamist militant groups.\nIslamabad blames Kabul for harbouring and supporting the Islamist militants, who launch attacks inside Pakistan.\nNo group immediately claimed responsibility.\nPresident Asif Ali Zardari and Prime Minister Shehbaz Sharif condemned the attack.\nMr Zardari called the targeting of mourners at funeral prayers \"an act of extreme cowardice and inhumanity\".\nMr Sharif asked authorities to ensure the wounded received immediate medical care.\n\"Those who target innocent, unarmed civilians, particularly on a sacred occasion such as funeral prayers, are enemies of humanity and deserve no leniency,\"\nhe said.\nThe bombing comes a day after Pakistani air strikes in Afghanistan, which Kabul and the UN said killed civilians, including women and children, but Islamabad said it targeted the militants, killing 19.\nKabul said it launched air strikes in Pakistan on Thursday, killing several, a claim which Pakistani officials termed no less than propaganda, saying Afghanistan has got no air power.\nSuch strikes by Kabul in the past turned out to be rudimentary drones, which would cause no losses, the Pakistani officials said.\nPakistan has seen a surge in violence in recent years, much of it blamed on the Tehreek-e-Taliban Pakistan (TTP).\nThe group is separate from, but closely allied with, the Afghan Taliban, who returned to power in neighbouring Afghanistan in 2021.\nTTP has denied any involvement in the latest attack, and condemned the strike in a statement.\nIt said its targets were security forces and their collaborators, claiming it was against targeting public places, including mosques, hospitals as well as funeral gatherings.\nPakistan frequently accuses Afghanistan's Taliban government of sheltering TTP militants, an allegation Kabul denies.\nThe increasing violence has further strained ties between Pakistan and Afghanistan's Taliban government.\nAP/Reuters",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "the Afghan Taliban, who returned to power in neighbouring Afghanistan in 2021."
+    ],
+    [
+     "ins",
+     "TTP has denied any involvement in the latest attack, and condemned the strike in a statement. It said its targets were security forces and their collaborators, claiming it was against targeting public places, including mosques, hospitals as well as funeral gatherings."
+    ],
+    [
+     "eq",
+     "Pakistan frequently accuses Afghanistan's Taliban government of sheltering TTP militants, an allegation"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0967,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.45,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}
