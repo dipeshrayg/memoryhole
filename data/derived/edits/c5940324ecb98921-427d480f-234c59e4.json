@@ -1,0 +1,108 @@
+{
+ "id": "c5940324ecb98921-427d480f-234c59e4",
+ "url": "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-26T12:48:20Z",
+ "date": "2026-12-26",
+ "old_title": "Outback WA town evacuated as bushfire rips through farmland",
+ "new_title": "Rural WA town evacuated as bushfire rips through farmland",
+ "old_text": "Outback town of Ongerup evacuated as dangerous bushfire burns through WA farmland\nIn short:\nResidents have been evacuated from Ongerup in outback Western Australia as an out-of-control fire approaches the small country town.\nAn evacuation centre has been set up at the nearby town of Jerramungup where about a dozen people have relocated.\nFire crews are continuing to battle the blaze into the night.",
+ "new_text": "Rural town of Ongerup evacuated as dangerous bushfire burns through WA farmland\nIn short:\nResidents were evacuated from Ongerup in outback Western Australia on Christmas Day as an out-of-control fire approached the small country town.\nAn evacuation centre has been set up at the nearby town of Jerramungup where about a dozen people have relocated.\nFire crews have continued to battle the blaze overnight and a bushfire watch and act remains in place.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "del",
+     "Outback"
+    ],
+    [
+     "ins",
+     "Rural"
+    ],
+    [
+     "eq",
+     "town of Ongerup evacuated as dangerous bushfire burns through WA farmland In short: Residents"
+    ],
+    [
+     "del",
+     "have been"
+    ],
+    [
+     "ins",
+     "were"
+    ],
+    [
+     "eq",
+     "evacuated from Ongerup in outback Western Australia"
+    ],
+    [
+     "ins",
+     "on Christmas Day"
+    ],
+    [
+     "eq",
+     "as an out-of-control fire"
+    ],
+    [
+     "del",
+     "approaches"
+    ],
+    [
+     "ins",
+     "approached"
+    ],
+    [
+     "eq",
+     "the small country town. An evacuation centre has been set up at"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "town of Jerramungup where about a dozen people have relocated. Fire crews"
+    ],
+    [
+     "del",
+     "are continuing"
+    ],
+    [
+     "ins",
+     "have continued"
+    ],
+    [
+     "eq",
+     "to battle the blaze"
+    ],
+    [
+     "del",
+     "into the night."
+    ],
+    [
+     "ins",
+     "overnight and a bushfire watch and act remains in place."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.4219,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.704,
+ "similarity": 0.9694,
+ "adjudicated_by": "rules"
+}

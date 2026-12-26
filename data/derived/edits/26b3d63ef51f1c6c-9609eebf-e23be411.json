@@ -1,0 +1,414 @@
+{
+ "id": "26b3d63ef51f1c6c-9609eebf-e23be411",
+ "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-26T12:43:09Z",
+ "date": "2026-12-26",
+ "old_title": "UK records its mildest Christmas Day morning on record",
+ "new_title": "UK sees one of its mildest Christmas Days on record",
+ "old_text": "- Published\nIt has provisionally been the mildest Christmas morning on record in the UK, according to the Met Office.\nThe minimum temperature did not fall below 12.6C in Gwynedd, so also making it a new Wales record.\nWith exceptionally mild air across the UK, the record for mildest Christmas Day is also likely to be exceeded as temperatures peak around 16C for some.\nWith heavy rain and high waves also in the forecast over the festive period, traditional dips in the sea and walks could be affected.\nWith the highest minimum temperature into Christmas morning not dropping below 12.8C in Abergwyngregyn, Gwynedd, a new provisional minimum record has been set for the UK.\nThe previous record of 12.4C was set in 2023.\nIt was also a new record for Northern Ireland where the temperature didn't go below 11.5C in Killowen and Castle Espie in County Down.\nThis exceeded the previous highest minimum record of 11.0C\nBut widely, temperatures on Christmas Day morning have been around 9 to 13C.\nIt'll be a mostly cloudy day across many areas of the UK with some areas of rain or drizzle across Scotland, Northern Ireland and western parts of England and Wales.\nThere will be some brightness however for eastern areas of high ground and eastern England.\nIt will also be quite breezy.\nBut, with exceptionally mild air coming all the way from the Azores, temperatures will be way above the average for the end of December.\nWidely reaching 13 to 15C across Northern Ireland, England and Wales, but for some locations around north-east Wales, Merseyside, Cheshire, Devon, south-east England and London, it could be 16C.\nThis would make it the mildest Christmas Day on record in the UK, beating the previous record of 15.6C over a century ago in 1920.\nThe Wales Christmas Day record of 14.8C could be exceeded by a large margin.\nMild start for Boxing Day\nWhile Boxing Day will start off mild again for much of England and Wales, colder air will slowly push south-eastward across the UK.\nThe colder air is associated with a weather front that will also bring some heavy rain for most except the far south-east of England.\nAny Boxing Day walks may require umbrellas and wet weather gear.\nRain will clear from Scotland and Northern Ireland during the afternoon to bring some sunny spells and showers.\nSpring tides, associated with the Christmas Eve supermoon, will also be a hazard, creating some large waves and strong currents.\nThe Royal National Lifeboat Institution is urging swimmers to take care if they are planning to get into the water over the next few days for traditional festive dips.\nAnd some Boxing Day events have been cancelled such as the the Walrus Dip at Cefn Sidan Beach near Pembrey Country Park, Camarthanshire.\nOther events in Cornwall and Cumbria have also been cancelled.\nCoastguards at Falmouth in Cornwall, have warned against sea swimming during Christmas as the conditions are expected to be \"really dangerous\".\nMaximum temperatures may still be up to around 11 to 14C in south-east England but 6 to 8C elsewhere.",
+ "new_text": "- Published\nChristmas Day in the UK has been one of the mildest on record, according to the Met Office.\nTemperatures reached 15.5C in Topcliffe, North Yorkshire, coming fractionally close to meeting the high of 15.6C set in Devon in 1920.\nWales also came very close to its record high, with 15.1C seen in Hawarden, Flintshire - just 0.1C below the figure set in 2015.\nWith heavy rain and high waves also in the forecast over the festive period, people are being warned that traditional dips in the sea and walks could be affected.\nA new Christmas Day minimum record was set for the UK, as the temperature into the morning did not drop below 12.8C in Abergwyngregyn, Gwynedd.\nThe previous record of 12.4C was set in a number of locations in 2023.\nA new record was also set in Northern Ireland, where the temperature did not fall below 11.5C in Killowen and Castle Espie in County Down.\nThis exceeded the previous highest minimum record of 11.0C\nNorthern Ireland's warmest place on Christmas Day was Killowen, County Down, at 14.7C, while Scotland's was West Freugh, Dumfries and Galloway, at 12.9C.\nWidely, temperatures on Christmas Day morning were around 9 to 13C.\nLondon saw a daytime high of 14C.\nIt was a mostly cloudy day across many areas of the UK with some areas of rain or drizzle across Scotland, Northern Ireland and western parts of England and Wales.\nWith exceptionally mild air coming all the way from the Azores, temperatures stayed way above the average for the end of December.\nBut, temperatures did not quite reach over the 16C mark, as forecasters had suggested was possible.\nMild start for Boxing Day\nWhile Boxing Day will start off mild again for much of England and Wales, colder air will slowly push south-eastward across the UK.\nThe colder air is associated with a weather front that will also bring some heavy rain for most except the far south-east of England.\nAny Boxing Day walks may require umbrellas and wet weather gear.\nThe Met Office has issued a yellow warning for rain for parts of southern Scotland on Saturday, and of possible transport disruption and flooding in some areas.\nThe warning is in place for Central, Tayside, Fife, south-west Scotland, Lothian, Borders and Strathclyde.\nRain will clear from Scotland and Northern Ireland during the afternoon to bring some sunny spells and showers.\nSpring tides, associated with the Christmas Eve supermoon, will also be a hazard, creating some large waves and strong currents.\nThe Royal National Lifeboat Institution is urging swimmers to take care if they are planning to get into the water over the next few days for traditional festive dips.\nSome Boxing Day events have been cancelled such as the the Walrus Dip at Cefn Sidan Beach near Pembrey Country Park, Camarthanshire.\nOther events in Cornwall and Cumbria have also been cancelled.\nCoastguards at Falmouth in Cornwall, have warned against sea swimming during Christmas as the conditions are expected to be \"really dangerous\".\nMaximum temperatures may still be up to around 11 to 13C in south-east England but 6 to 8C elsewhere.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published"
+    ],
+    [
+     "del",
+     "It"
+    ],
+    [
+     "ins",
+     "Christmas Day in the UK"
+    ],
+    [
+     "eq",
+     "has"
+    ],
+    [
+     "del",
+     "provisionally"
+    ],
+    [
+     "eq",
+     "been"
+    ],
+    [
+     "ins",
+     "one of"
+    ],
+    [
+     "eq",
+     "the mildest"
+    ],
+    [
+     "del",
+     "Christmas morning"
+    ],
+    [
+     "eq",
+     "on"
+    ],
+    [
+     "del",
+     "record in the UK,"
+    ],
+    [
+     "ins",
+     "record,"
+    ],
+    [
+     "eq",
+     "according to the Met Office."
+    ],
+    [
+     "del",
+     "The minimum temperature did not fall"
+    ],
+    [
+     "ins",
+     "Temperatures reached 15.5C in Topcliffe, North Yorkshire, coming fractionally close to meeting the high of 15.6C set in Devon in 1920. Wales also came very close to its record high, with 15.1C seen in Hawarden, Flintshire - just 0.1C"
+    ],
+    [
+     "eq",
+     "below"
+    ],
+    [
+     "del",
+     "12.6C"
+    ],
+    [
+     "ins",
+     "the figure set"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "Gwynedd, so also making it a new Wales record. With exceptionally mild air across the UK, the record for mildest Christmas Day is also likely to be exceeded as temperatures peak around 16C for some."
+    ],
+    [
+     "ins",
+     "2015."
+    ],
+    [
+     "eq",
+     "With heavy rain and high waves also in the forecast over the festive period,"
+    ],
+    [
+     "ins",
+     "people are being warned that"
+    ],
+    [
+     "eq",
+     "traditional dips in the sea and walks could be affected."
+    ],
+    [
+     "del",
+     "With"
+    ],
+    [
+     "ins",
+     "A new Christmas Day minimum record was set for"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "highest minimum"
+    ],
+    [
+     "ins",
+     "UK, as the"
+    ],
+    [
+     "eq",
+     "temperature into"
+    ],
+    [
+     "del",
+     "Christmas"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "morning"
+    ],
+    [
+     "ins",
+     "did"
+    ],
+    [
+     "eq",
+     "not"
+    ],
+    [
+     "del",
+     "dropping"
+    ],
+    [
+     "ins",
+     "drop"
+    ],
+    [
+     "eq",
+     "below 12.8C in Abergwyngregyn,"
+    ],
+    [
+     "del",
+     "Gwynedd, a new provisional minimum record has been set for the UK."
+    ],
+    [
+     "ins",
+     "Gwynedd."
+    ],
+    [
+     "eq",
+     "The previous record of 12.4C was set in"
+    ],
+    [
+     "ins",
+     "a number of locations in"
+    ],
+    [
+     "eq",
+     "2023."
+    ],
+    [
+     "del",
+     "It"
+    ],
+    [
+     "ins",
+     "A new record"
+    ],
+    [
+     "eq",
+     "was also"
+    ],
+    [
+     "del",
+     "a new record for"
+    ],
+    [
+     "ins",
+     "set in"
+    ],
+    [
+     "eq",
+     "Northern"
+    ],
+    [
+     "del",
+     "Ireland"
+    ],
+    [
+     "ins",
+     "Ireland,"
+    ],
+    [
+     "eq",
+     "where the temperature"
+    ],
+    [
+     "del",
+     "didn't go"
+    ],
+    [
+     "ins",
+     "did not fall"
+    ],
+    [
+     "eq",
+     "below 11.5C in Killowen and Castle Espie in County Down. This exceeded the previous highest minimum record of 11.0C"
+    ],
+    [
+     "del",
+     "But widely,"
+    ],
+    [
+     "ins",
+     "Northern Ireland's warmest place on Christmas Day was Killowen, County Down, at 14.7C, while Scotland's was West Freugh, Dumfries and Galloway, at 12.9C. Widely,"
+    ],
+    [
+     "eq",
+     "temperatures on Christmas Day morning"
+    ],
+    [
+     "del",
+     "have been"
+    ],
+    [
+     "ins",
+     "were"
+    ],
+    [
+     "eq",
+     "around 9 to 13C."
+    ],
+    [
+     "del",
+     "It'll be"
+    ],
+    [
+     "ins",
+     "London saw a daytime high of 14C. It was"
+    ],
+    [
+     "eq",
+     "a mostly cloudy day across many areas of the UK with some"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "drizzle across Scotland, Northern Ireland and western parts of England and Wales."
+    ],
+    [
+     "del",
+     "There will be some brightness however for eastern areas of high ground and eastern England. It will also be quite breezy. But, with"
+    ],
+    [
+     "ins",
+     "With"
+    ],
+    [
+     "eq",
+     "exceptionally mild air coming all the way from the Azores, temperatures"
+    ],
+    [
+     "del",
+     "will be"
+    ],
+    [
+     "ins",
+     "stayed"
+    ],
+    [
+     "eq",
+     "way above the average for the end of December."
+    ],
+    [
+     "del",
+     "Widely reaching 13 to 15C across Northern Ireland, England and Wales, but for some locations around north-east Wales, Merseyside, Cheshire, Devon, south-east England and London, it could be 16C. This would make it"
+    ],
+    [
+     "ins",
+     "But, temperatures did not quite reach over"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "mildest Christmas Day on record in the UK, beating the previous record of 15.6C over a century ago in 1920. The Wales Christmas Day record of 14.8C could be exceeded by a large margin."
+    ],
+    [
+     "ins",
+     "16C mark, as forecasters had suggested was possible."
+    ],
+    [
+     "eq",
+     "Mild start for Boxing Day While Boxing Day will start off mild"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "England. Any Boxing Day walks may require umbrellas and wet weather gear."
+    ],
+    [
+     "ins",
+     "The Met Office has issued a yellow warning for rain for parts of southern Scotland on Saturday, and of possible transport disruption and flooding in some areas. The warning is in place for Central, Tayside, Fife, south-west Scotland, Lothian, Borders and Strathclyde."
+    ],
+    [
+     "eq",
+     "Rain will clear from Scotland and Northern Ireland during the afternoon to"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "into the water over the next few days for traditional festive dips."
+    ],
+    [
+     "del",
+     "And some"
+    ],
+    [
+     "ins",
+     "Some"
+    ],
+    [
+     "eq",
+     "Boxing Day events have been cancelled such as the the Walrus Dip"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "\"really dangerous\". Maximum temperatures may still be up to around 11 to"
+    ],
+    [
+     "del",
+     "14C"
+    ],
+    [
+     "ins",
+     "13C"
+    ],
+    [
+     "eq",
+     "in south-east England but 6 to 8C elsewhere."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.6932,
+  "numbers_changed": [
+   "0.1",
+   "12.6",
+   "12.9",
+   "14.7",
+   "14.8",
+   "15",
+   "15.1",
+   "15.5",
+   "2015"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 2,
+  "blocks_removed": 3,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.921,
+ "similarity": 0.9165,
+ "adjudicated_by": "rules"
+}

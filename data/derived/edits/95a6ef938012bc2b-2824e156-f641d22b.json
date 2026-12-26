@@ -1,0 +1,401 @@
+{
+ "id": "95a6ef938012bc2b-2824e156-f641d22b",
+ "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Science",
+ "country": "United Kingdom",
+ "category": "science",
+ "lang": "en",
+ "detected_at": "2026-12-26T12:56:28Z",
+ "date": "2026-12-26",
+ "old_title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+ "new_title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+ "old_text": "- Published\nWinter storms are threatening Christmas celebrations across the US as gusty winds, snow and rain leave hundreds of thousands without power and disrupt travel plans.\nAbout 239,000 customers, mainly on the East Coast, had lost power as of 05:20 EST (10:00 GMT), according to Poweroutage.us, a monitoring webiste.\nMore than 600 flights originating or bound for the US have been affected, including 268 cancellations, according to the tracking service FlightAware. On Christmas Eve, more than 1,200 flights were cancelled and thousands more delayed.\nThe National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by \"strong thunderstorms through Christmas\".\nMore than 123,000 customers in Maine are experiencing power cuts, along with 25,000 in Connecticut and 17,000 in Massachusetts.\nOn Christmas Eve, power companies Con Edison and PSEG said extra crews had been brought in to respond to outages across New York and New Jersey.\nOfficials urged residents to keep phones charged and torches at hand in case the power goes out.\nTravel plans have also been disrupted in what was set to the busiest holiday season for US airlines in 20 years, according to the Federal Aviation Administration (FAA). More than 305,000 flights were expected between 21 and 27 December.\nA Delta Air Lines plane carrying 190 passengers slid off an taxiway at Minneapolis-St Paul Airport on Thursday amid blizzard conditions. No injuries were reported.\nAirport spokesperson John Welbes, said the facility continued to operate despite the incident.\nEarlier this month, some 121 million Americans were forecast to be travelling at least 50 miles (80km) from their home around the festive period, according to the American Automobile Association (AAA).\nThe NWS has also issued various flood warnings, including one for flash flooding in New York until 07:15 EST.\nNew Jersey has a flood warning in place until Saturday evening, while coastal flood warnings are in place for areas of California's Northern Coastal Humboldt region through the weekend.\nWeather alerts also extended north into Canada, where heavy snow has hit parts of the country.\nEnvironment Canada issued orange-level warnings - including for winter storms, blizzards and wind - in Ontario, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.\nOrange-level alerts indicate weather that is likely to cause damage or destruction.\nThere were also warnings of coastal flooding in British Columbia, New Brunswick, Quebec and Nova Scotia.",
+ "new_text": "- Published\nWinter storms threatened Christmas celebrations across the US as gusty winds, snow and rain left hundreds of thousands without power and disrupted travel plans.\nAbout 150,000 customers, mainly on the East Coast, were still without power as of 16:00 EST (21:00 GMT), according to tracker PowerOutage.\nMore than 2,600 flights to or from for the US had been delayed as of Friday afternoon and 400 cancelled, according to FlightAware. Nearly 800 flights were cancelled on Christmas eve.\nThe National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by \"strong thunderstorms through Christmas\".\nAt midday, more than 200,000 customers were experiencing power cuts, including more than 100,000 in Maine, 22,000 in Connecticut and 11,000 in New York.\nSeveral states were expecting snow, including Washington, Philadelphia, New York and Boston.\nOn Christmas Eve, power companies Con Edison and PSEG said extra crews had been brought in to respond to outages across New York and New Jersey.\nOfficials urged residents to keep phones charged and torches at hand in case the power goes out.\nTravel plans have also been disrupted in what was set to be the busiest holiday season for US airlines in 20 years, according to the Federal Aviation Administration (FAA). More than 305,000 flights were expected between 21 and 27 December.\nA Delta Air Lines plane carrying 190 passengers slid off a taxiway at Minneapolis-St Paul Airport on Thursday amid blizzard conditions. No injuries were reported.\nAirport spokesman John Welbes said the facility continued to operate despite the incident.\nEarlier this month, some 121 million Americans were forecast to be travelling at least 50 miles (80km) from their home around the festive period, according to the American Automobile Association (AAA).\nThe NWS has also issued various flood warnings, including one for flash flooding in New York until 07:15 EST.\nNew Jersey has a flood warning in place until Saturday evening, while coastal flood warnings are in place for areas of California's Northern Coastal Humboldt region throughout the weekend.\nWeather alerts also extended north into Canada, where heavy snow has hit parts of the country.\nEnvironment Canada issued orange-level warnings - including for winter storms, blizzards and wind - in Ontario, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.\nOrange-level alerts indicate weather that is likely to cause damage or destruction.\nThere were also warnings of coastal flooding in British Columbia, New Brunswick, Quebec and Nova Scotia.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published Winter storms"
+    ],
+    [
+     "del",
+     "are threatening"
+    ],
+    [
+     "ins",
+     "threatened"
+    ],
+    [
+     "eq",
+     "Christmas celebrations across the US as gusty winds, snow and rain"
+    ],
+    [
+     "del",
+     "leave"
+    ],
+    [
+     "ins",
+     "left"
+    ],
+    [
+     "eq",
+     "hundreds of thousands without power and"
+    ],
+    [
+     "del",
+     "disrupt"
+    ],
+    [
+     "ins",
+     "disrupted"
+    ],
+    [
+     "eq",
+     "travel plans. About"
+    ],
+    [
+     "del",
+     "239,000"
+    ],
+    [
+     "ins",
+     "150,000"
+    ],
+    [
+     "eq",
+     "customers, mainly on the East Coast,"
+    ],
+    [
+     "del",
+     "had lost"
+    ],
+    [
+     "ins",
+     "were still without"
+    ],
+    [
+     "eq",
+     "power as of"
+    ],
+    [
+     "del",
+     "05:20"
+    ],
+    [
+     "ins",
+     "16:00"
+    ],
+    [
+     "eq",
+     "EST"
+    ],
+    [
+     "del",
+     "(10:00"
+    ],
+    [
+     "ins",
+     "(21:00"
+    ],
+    [
+     "eq",
+     "GMT), according to"
+    ],
+    [
+     "del",
+     "Poweroutage.us, a monitoring webiste."
+    ],
+    [
+     "ins",
+     "tracker PowerOutage."
+    ],
+    [
+     "eq",
+     "More than"
+    ],
+    [
+     "del",
+     "600"
+    ],
+    [
+     "ins",
+     "2,600"
+    ],
+    [
+     "eq",
+     "flights"
+    ],
+    [
+     "del",
+     "originating"
+    ],
+    [
+     "ins",
+     "to"
+    ],
+    [
+     "eq",
+     "or"
+    ],
+    [
+     "del",
+     "bound"
+    ],
+    [
+     "ins",
+     "from"
+    ],
+    [
+     "eq",
+     "for the US"
+    ],
+    [
+     "del",
+     "have"
+    ],
+    [
+     "ins",
+     "had"
+    ],
+    [
+     "eq",
+     "been"
+    ],
+    [
+     "del",
+     "affected, including 268 cancellations,"
+    ],
+    [
+     "ins",
+     "delayed as of Friday afternoon and 400 cancelled,"
+    ],
+    [
+     "eq",
+     "according to"
+    ],
+    [
+     "del",
+     "the tracking service"
+    ],
+    [
+     "eq",
+     "FlightAware."
+    ],
+    [
+     "del",
+     "On Christmas Eve, more than 1,200"
+    ],
+    [
+     "ins",
+     "Nearly 800"
+    ],
+    [
+     "eq",
+     "flights were cancelled"
+    ],
+    [
+     "del",
+     "and thousands more delayed."
+    ],
+    [
+     "ins",
+     "on Christmas eve."
+    ],
+    [
+     "eq",
+     "The National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by \"strong thunderstorms through Christmas\"."
+    ],
+    [
+     "del",
+     "More"
+    ],
+    [
+     "ins",
+     "At midday, more"
+    ],
+    [
+     "eq",
+     "than"
+    ],
+    [
+     "del",
+     "123,000"
+    ],
+    [
+     "ins",
+     "200,000"
+    ],
+    [
+     "eq",
+     "customers"
+    ],
+    [
+     "del",
+     "in Maine are"
+    ],
+    [
+     "ins",
+     "were"
+    ],
+    [
+     "eq",
+     "experiencing power cuts,"
+    ],
+    [
+     "del",
+     "along with 25,000"
+    ],
+    [
+     "ins",
+     "including more than 100,000 in Maine, 22,000"
+    ],
+    [
+     "eq",
+     "in Connecticut and"
+    ],
+    [
+     "del",
+     "17,000"
+    ],
+    [
+     "ins",
+     "11,000"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "Massachusetts."
+    ],
+    [
+     "ins",
+     "New York. Several states were expecting snow, including Washington, Philadelphia, New York and Boston."
+    ],
+    [
+     "eq",
+     "On Christmas Eve, power companies Con Edison and PSEG said extra crews"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "out. Travel plans have also been disrupted in what was set to"
+    ],
+    [
+     "ins",
+     "be"
+    ],
+    [
+     "eq",
+     "the busiest holiday season for US airlines in 20 years, according to"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "27 December. A Delta Air Lines plane carrying 190 passengers slid off"
+    ],
+    [
+     "del",
+     "an"
+    ],
+    [
+     "ins",
+     "a"
+    ],
+    [
+     "eq",
+     "taxiway at Minneapolis-St Paul Airport on Thursday amid blizzard conditions. No injuries were reported. Airport"
+    ],
+    [
+     "del",
+     "spokesperson"
+    ],
+    [
+     "ins",
+     "spokesman"
+    ],
+    [
+     "eq",
+     "John"
+    ],
+    [
+     "del",
+     "Welbes,"
+    ],
+    [
+     "ins",
+     "Welbes"
+    ],
+    [
+     "eq",
+     "said the facility continued to operate despite the incident. Earlier this month,"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "warnings are in place for areas of California's Northern Coastal Humboldt region"
+    ],
+    [
+     "del",
+     "through"
+    ],
+    [
+     "ins",
+     "throughout"
+    ],
+    [
+     "eq",
+     "the weekend. Weather alerts also extended north into Canada, where heavy snow"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2741,
+  "numbers_changed": [
+   "05",
+   "1,200",
+   "10",
+   "100,000",
+   "11,000",
+   "123,000",
+   "150,000",
+   "16",
+   "17,000",
+   "2,600",
+   "20",
+   "200,000",
+   "21",
+   "22,000",
+   "239,000",
+   "25,000",
+   "268",
+   "400",
+   "600",
+   "800"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "FACTUAL",
+ "score": 1.1,
+ "similarity": 0.9686,
+ "adjudicated_by": "rules"
+}
