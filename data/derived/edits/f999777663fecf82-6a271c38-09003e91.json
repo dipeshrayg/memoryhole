@@ -1,0 +1,124 @@
+{
+ "id": "f999777663fecf82-6a271c38-09003e91",
+ "url": "https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-27T13:00:28Z",
+ "date": "2026-12-27",
+ "old_title": "Sixers fielder left bloodied in 'nasty' BBL match collision",
+ "new_title": "Fielder taken in ambulance after 'nasty' BBL collision",
+ "old_text": "Sydney Sixers bowler Jafer Chohan has been taken off field in an ambulance after a collision with teammate Lachlan Shaw in their BBL match against Brisbane Heat.\nChohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot by Brisbane Heat's Max Bryant.\nThe pair did not see each other, with Chohan's face coming into contact with Shaw's shoulder, leaving the pair sprawled on the boundary.\nLoading Twitter content\nTeammates and medical staff swiftly attended to the pair.\nShaw had blood across his shoulder from the impact to Chohan's face.\nChohan was left lying flat on his stomach just inside the boundary rope, and required extensive treatment on the sidelines.\nHe was able to walk to an ambulance that took him off the field.\nIn a statement on X, the Big Bash League said Chohan \"has been taken from the ground\".\nAlistair Nicholson called the collision \"nasty\" in the Channel 7 coverage.\nCo-commentator and former Australia white ball captain Aaron Finch agreed.\n\"Oh it's shocking when you see that, as soon as you see two players going towards each other at pace.\"\nPlay was stopped for almost 10 minutes as Chohan was assisted from the field.\nThe umpire eventually signalled a six to the Heat's score, as Shaw didn't complete the catch.\nThe Sixers regrouped from the incident to record victory, with the Heat unable to chase down their total of 169.\nThe ABC of SPORT\nSports content to make you think... or allow you not to. A newsletter delivered each Saturday.",
+ "new_text": "Sydney Sixers bowler Jafer Chohan has been taken off field in an ambulance after a collision with teammate Lachlan Shaw in their BBL match against Brisbane Heat.\nChohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot by Brisbane Heat's Max Bryant.\nThe pair did not see each other, with Chohan's face coming into contact with Shaw's shoulder, leaving the pair sprawled on the boundary.\nLoading Twitter content\nTeammates and medical staff swiftly attended to the pair.\nShaw had blood across his shoulder from the impact to Chohan's face.\nChohan was left lying flat on his stomach just inside the boundary rope, and required extensive treatment on the sidelines.\nHe was able to walk to an ambulance that took him off the field.\nThe Sixers provided an update after the match, saying Chohan was conscious and being assessed.\n\"It looked pretty scary,\" Sixers spinner Joel Davies said.\n\"Fingers crossed they're both all right. Shawy kept playing, but Jaf got taken to hospital.\"\nAlistair Nicholson called the collision \"nasty\" in the Channel 7 coverage.\nCo-commentator and former Australia white ball captain Aaron Finch agreed.\n\"Oh it's shocking when you see that, as soon as you see two players going towards each other at pace.\"\nPlay was stopped for almost 10 minutes as Chohan was assisted from the field.\nThe umpire eventually signalled a six to the Heat's score, as Shaw didn't complete the catch.\nAlong with Chohan, Sydney were left with another injury concern after opener Ollie Davies limped off with what appeared to be a hamstring injury.\nThe Sixers regrouped from the incidents to record victory, with the Heat unable to chase down their total of 169.\nABC/AAP\nThe ABC of SPORT\nSports content to make you think... or allow you not to. A newsletter delivered each Saturday.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "able to walk to an ambulance that took him off the field."
+    ],
+    [
+     "del",
+     "In a statement on X,"
+    ],
+    [
+     "ins",
+     "The Sixers provided an update after"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "Big Bash League said"
+    ],
+    [
+     "ins",
+     "match, saying"
+    ],
+    [
+     "eq",
+     "Chohan"
+    ],
+    [
+     "del",
+     "\"has been"
+    ],
+    [
+     "ins",
+     "was conscious and being assessed. \"It looked pretty scary,\" Sixers spinner Joel Davies said. \"Fingers crossed they're both all right. Shawy kept playing, but Jaf got"
+    ],
+    [
+     "eq",
+     "taken"
+    ],
+    [
+     "del",
+     "from the ground\"."
+    ],
+    [
+     "ins",
+     "to hospital.\""
+    ],
+    [
+     "eq",
+     "Alistair Nicholson called the collision \"nasty\" in the Channel 7 coverage. Co-commentator"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "a six to the Heat's score, as Shaw didn't complete the catch."
+    ],
+    [
+     "ins",
+     "Along with Chohan, Sydney were left with another injury concern after opener Ollie Davies limped off with what appeared to be a hamstring injury."
+    ],
+    [
+     "eq",
+     "The Sixers regrouped from the"
+    ],
+    [
+     "del",
+     "incident"
+    ],
+    [
+     "ins",
+     "incidents"
+    ],
+    [
+     "eq",
+     "to record victory, with the Heat unable to chase down their total of 169."
+    ],
+    [
+     "ins",
+     "ABC/AAP"
+    ],
+    [
+     "eq",
+     "The ABC of SPORT Sports content to make you think... or allow you not to. A newsletter delivered each Saturday."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.295,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 1,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.247,
+ "similarity": 0.9621,
+ "adjudicated_by": "rules"
+}

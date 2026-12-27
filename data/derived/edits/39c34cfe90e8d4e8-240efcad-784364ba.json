@@ -1,0 +1,44 @@
+{
+ "id": "39c34cfe90e8d4e8-240efcad-784364ba",
+ "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Business",
+ "country": "United Kingdom",
+ "category": "finance",
+ "lang": "en",
+ "detected_at": "2026-12-27T13:07:32Z",
+ "date": "2026-12-27",
+ "old_title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+ "new_title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+ "old_text": "Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found.\nThe Home Builders Federation (HBF) said 90% of its members had experienced problems with water connections over the past three years.\nTheir Drain On The Nation report, published on Saturday, found 67,000 houses had been delayed until water connections could be completed, including 15,000 affordable homes.\nNeil Jefferson, the chief executive of HBF, told the Press Association it was \"unacceptable\" that housing developments were being delayed while builders continued to pay an estimated £800m a year to water companies to help fund improvements to water infrastructure.\nJefferson said: \"Government must hold water companies accountable for delivering the infrastructure needed to support housing growth and work with the industry to remove planning barriers, ensuring that otherwise deliverable homes can progress without unnecessary delay.\"\nThe HBF also said some councils were delaying or refusing planning permission due to existing delays with upgrading water infrastructure.\nThe organisation urged the government to discourage councils from using water issues \"opportunistically as an excuse\" to refuse planning permission for houses, and ensure greater transparency over how developer contributions are spent.\nThe government continues to struggle to meet its 2024 manifesto pledge of building 1.5m new homes in England before the next general election. More than 300,000 new homes have been started since July 2024, according to government estimates - still short of the pace needed to meet its goal.\nLabour shortages, rising costs for building materials and day-to-day infrastructure challenges have all stymied housebuilding progress. In September, the housing secretary, Angela Rayner, acknowledged there was only a \"slim chance\" enough houses would be built in time.\nHowever, 45,300 new homes were started between July and September 2026, a 44% increase compared with the same period in 2025.\nA government spokesperson said: \"We are building the homes we need, with housing starts up 44% compared to the same quarter last year and we have overseen a year-on-year increase in new homes built.\n\"Water companies should support, not prevent, new housebuilding and they are legally required to provide the water infrastructure needed to support new homes.\n\"Our water delivery taskforce is ensuring areas are not constrained by water capacity, alongside our action to invest in new infrastructure like reservoirs, and through our 10-year plan we will end the cycle of failure in the water industry with stronger regulation and accountability.\"",
+ "new_text": "Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found.\nThe Home Builders Federation (HBF) said 90% of its members had experienced problems with water connections over the past three years.\nTheir Drain On The Nation report, published on Saturday, found 67,000 houses had been delayed until water connections could be completed, including 15,000 affordable homes.\nNeil Jefferson, the chief executive of HBF, told the Press Association it was \"unacceptable\" that housing developments were being delayed while builders continued to pay an estimated £800m a year to water companies to help fund improvements to water infrastructure.\nJefferson said: \"Government must hold water companies accountable for delivering the infrastructure needed to support housing growth and work with the industry to remove planning barriers, ensuring that otherwise deliverable homes can progress without unnecessary delay.\"\nThe HBF also said some councils were delaying or refusing planning permission due to existing delays with upgrading water infrastructure.\nThe organisation urged the government to discourage councils from using water issues \"opportunistically as an excuse\" to refuse planning permission for houses, and ensure greater transparency over how developer contributions are spent.\nThe government continues to struggle to meet its 2024 manifesto pledge of building 1.5m new homes in England before the next general election. More than 300,000 new homes have been started since July 2024, according to government estimates - still short of the pace needed to meet its goal.\nLabour shortages, rising costs for building materials and day-to-day infrastructure challenges have all stymied housebuilding progress. In September, the housing secretary, Angela Rayner, acknowledged there was only a \"slim chance\" enough houses would be built in time.\nHowever, 45,300 new homes were started between July and September 2026, a 44% increase compared with the same period in 2025.\nA government spokesperson said: \"We are building the homes we need, with housing starts up 44% compared to the same quarter last year and we have overseen a year-on-year increase in new homes built.\n\"Water companies should support, not prevent, new housebuilding and they are legally required to provide the water infrastructure needed to support new homes.\n\"Our water delivery taskforce is ensuring areas are not constrained by water capacity, alongside our action to invest in new infrastructure like reservoirs, and through our 10-year plan we will end the cycle of failure in the water industry with stronger regulation and accountability.\"\nA spokesperson for Water UK, the trade association for water companies, said: \"Water companies want nothing more than to be able to supply water and wastewater services for all new homes. The system is failing because developers are only charged for the costs of extending water and sewage infrastructure to new homes, not to pay for the necessary expansion in the capacity of treatment works.\n\"Even when regulators have allowed investment to increase capacity, the need to obtain separate planning permission often causes huge delays. If we want more homes to be built, we need regulators to let water companies invest ahead of demand, and the government to speed up planning decisions.\"",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "cycle of failure in the water industry with stronger regulation and accountability.\""
+    ],
+    [
+     "ins",
+     "A spokesperson for Water UK, the trade association for water companies, said: \"Water companies want nothing more than to be able to supply water and wastewater services for all new homes. The system is failing because developers are only charged for the costs of extending water and sewage infrastructure to new homes, not to pay for the necessary expansion in the capacity of treatment works. \"Even when regulators have allowed investment to increase capacity, the need to obtain separate planning permission often causes huge delays. If we want more homes to be built, we need regulators to let water companies invest ahead of demand, and the government to speed up planning decisions.\""
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2779,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.45,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "cb201eb7d68525b9-0e6c7312-54c813e7",
+ "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+ "domain": "news.un.org",
+ "source": "UN News",
+ "country": "International",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-27T13:02:53Z",
+ "date": "2026-12-27",
+ "old_title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+ "new_title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+ "old_text": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance\nThe World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.\nThe East African country recorded its first case of Ebola disease caused by the Bundibugyo virus on 6 October, prompting fast action to avert community spread.\n\"Kenya celebrates the successful containment of the Ebola outbreak after 42 days of vigilance, reflecting our collective commitment to protecting lives,\" the Ministry of Health posted on the social media platform X.\nWHO regional director for Africa Dr. Mohamed Janabi hailed the \"remarkable achievement\".\nWriting on X, he called it \"a powerful testament to the strength, vigilance and resilience of Kenya's public health system\".\nProtecting communities, supporting response\nWHO was honoured to have supported the response, said its representative in the country, Dr. Neema Rusibamayila Kimambo.\n\"This milestone belongs to the people of Kenya and to every contact who stayed in quarantine to protect their families, their communities and the whole country,\" she said.\n\"It belongs to the health workers and community health promoters, to national and county health teams and it reflects the strong leadership of the Ministry of Health, the Kenya National Public Health Institute and partners and all who worked together.\"\nWHO has supported the Ministry of Health since May, when Kenya went on high alert after Ebola was declared in the Democratic Republic of the Congo (DRC), including by providing technical guidance and essential supplies throughout the response.\nContact tracing and quarantine crucial\nThe country's first Ebola case was a Kenyan man who had been working in the DRC where the deadly outbreak continues to rage, with more than 13,500 cases and 6,800 deaths as of 18 December.\nThe man flew to the capital, Nairobi, through Uganda on 3 October and went straight to a hospital, where he died two days later.\nAuthorities swiftly identified 135 contacts, both in the country and abroad, including family members, airline crew and passengers, airport workers and health personnel. Those at risk were placed in quarantine and monitored every day.\nIn total, Kenya recorded nine Ebola cases and two fatalities, all from the same cluster. The seven people who recovered went home after completing 21 days in quarantine.\nThe 42-day countdown began on 12 November after the last person being treated was discharged and all remaining contacts had completed monitoring.\nRemain on guard\nWhile celebrating the good news, WHO stressed the critical need to remain vigilant.\n\"As Kenya is a travel hub for the region, this milestone matters for health security far beyond its borders. But, Ebola is still active in the region, so we must stay alert,\" said Dr. Kimambo.\nShe called for building on the lessons from the response \"so that Kenya is even better prepared for future health emergencies\".\nThe UN has repeatedly warned that the Ebola response in the DRC is being hampered by deadly attacks on civilians and frontline workers in the volatile eastern region.\nThe violence is happening as efforts to combat the outbreak continue, including expansion of a clinical trial of vaccines against Bundibugyo virus disease.",
+ "new_text": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance\nThe World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.\nThe East African country recorded its first case of Ebola disease caused by the Bundibugyo virus on 6 October, prompting fast action to avert community spread.\n\"Kenya celebrates the successful containment of the Ebola outbreak after 42 days of vigilance, reflecting our collective commitment to protecting lives,\" the Ministry of Health posted on the social media platform X.\nWHO regional director for Africa Dr. Mohamed Janabi hailed the \"remarkable achievement\".\nWriting on X, he called it \"a powerful testament to the strength, vigilance and resilience of Kenya's public health system\".\nProtecting communities, supporting response\nWHO was honoured to have supported the response, said its representative in the country, Dr. Neema Rusibamayila Kimambo.\n\"This milestone belongs to the people of Kenya and to every contact who stayed in quarantine to protect their families, their communities and the whole country,\" she said.\n\"It belongs to the health workers and community health promoters, to national and county health teams and it reflects the strong leadership of the Ministry of Health, the Kenya National Public Health Institute and partners and all who worked together.\"\nWHO has supported the Ministry of Health since May, when Kenya went on high alert after Ebola was declared in the Democratic Republic of the Congo (DRC), including by providing technical guidance and essential supplies throughout the response.\nContact tracing and quarantine crucial\nThe country's first Ebola case was a Kenyan man who had been living in the DRC, where the outbreak continues to rage, with more than 13,500 cases and 6,800 deaths as of 18 December.\nThe man flew to the capital, Nairobi, through Uganda on 3 October and went straight to a hospital, where he died two days later.\nAuthorities swiftly identified 135 contacts, both in the country and abroad, including family members, airline crew and passengers, airport workers and health personnel. Those at risk were placed in quarantine and monitored every day.\nIn total, Kenya recorded nine Ebola cases and two fatalities, all from the same cluster. The seven people who recovered went home after completing 21 days in quarantine.\nThe 42-day countdown began on 12 November after the last person being treated was discharged and all remaining contacts had completed monitoring.\nRemain on guard\nWhile celebrating the good news, WHO stressed the critical need to remain vigilant.\n\"As Kenya is a travel hub for the region, this milestone matters for health security far beyond its borders. But, Ebola is still active in the region, so we must stay alert,\" said Dr. Kimambo.\nShe called for building on the lessons from the response \"so that Kenya is even better prepared for future health emergencies\".\nThe UN has repeatedly warned that the Ebola response in the DRC is being hampered by deadly attacks on civilians and frontline workers in the volatile eastern region.\nThe violence is happening as efforts to combat the outbreak continue, including expansion of a clinical trial of vaccines against Bundibugyo virus disease.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "The country's first Ebola case was a Kenyan man who had been"
+    ],
+    [
+     "del",
+     "working"
+    ],
+    [
+     "ins",
+     "living"
+    ],
+    [
+     "eq",
+     "in the"
+    ],
+    [
+     "del",
+     "DRC"
+    ],
+    [
+     "ins",
+     "DRC,"
+    ],
+    [
+     "eq",
+     "where the"
+    ],
+    [
+     "del",
+     "deadly"
+    ],
+    [
+     "eq",
+     "outbreak continues to rage, with more than 13,500 cases and 6,800 deaths"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0093,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "5b2054d5d2623e05-0da7512e-fb0a318f",
+ "url": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-27T12:55:23Z",
+ "date": "2026-12-27",
+ "old_title": "Man arrested on suspicion of Christmas Day Hartlepool murder",
+ "new_title": "Man arrested on suspicion of Christmas Day Hartlepool murder",
+ "old_text": "- Published\nA man has been arrested on suspicion of murdering a woman on Christmas Day.\nThe woman was pronounced dead at the scene after police responded to concerns for her welfare at a home in Romaine Park, Hartlepool, at about 18:10 GMT.\nA 59-year-old man was arrested, Cleveland Police said.\nDet Ch Insp Rachel Taylor said officers would remain at the scene until the full circumstances of the death were established.\n\"Our thoughts remain with the woman's family and loved ones,\" she said.\nFollow BBC Tees on X,, external Facebook, external, Nextdoor and Instagram, external and listen to Radio Tees on BBC Sounds.",
+ "new_text": "- Published\nA man has been arrested on suspicion of murdering a woman on Christmas Day.\nThe 41-year-old woman was pronounced dead at the scene after police responded to concerns for her welfare at a home in Romaine Park, Hartlepool, at about 18:10 GMT.\nA 59-year-old man was arrested, Cleveland Police said.\nDet Ch Insp Rachel Taylor said the woman's death was being treated as an isolated incident and officers would remain at the scene until the full circumstances of the death were established.\n\"Our thoughts remain with the woman's family and loved ones,\" she said.\nFollow BBC Tees on X,, external Facebook, external, Nextdoor and Instagram, external and listen to Radio Tees on BBC Sounds.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "been arrested on suspicion of murdering a woman on Christmas Day. The"
+    ],
+    [
+     "ins",
+     "41-year-old"
+    ],
+    [
+     "eq",
+     "woman was pronounced dead at the scene after police responded to concerns"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "man was arrested, Cleveland Police said. Det Ch Insp Rachel Taylor said"
+    ],
+    [
+     "ins",
+     "the woman's death was being treated as an isolated incident and"
+    ],
+    [
+     "eq",
+     "officers would remain at the scene until the full circumstances of the"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1154,
+  "numbers_changed": [
+   "41"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9818,
+ "adjudicated_by": "rules"
+}

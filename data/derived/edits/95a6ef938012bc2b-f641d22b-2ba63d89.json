@@ -1,0 +1,430 @@
+{
+ "id": "95a6ef938012bc2b-f641d22b-2ba63d89",
+ "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Science",
+ "country": "United Kingdom",
+ "category": "science",
+ "lang": "en",
+ "detected_at": "2026-12-27T13:08:15Z",
+ "date": "2026-12-27",
+ "old_title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+ "new_title": "US storm continues to disrupt holiday travel",
+ "old_text": "- Published\nWinter storms threatened Christmas celebrations across the US as gusty winds, snow and rain left hundreds of thousands without power and disrupted travel plans.\nAbout 150,000 customers, mainly on the East Coast, were still without power as of 16:00 EST (21:00 GMT), according to tracker PowerOutage.\nMore than 2,600 flights to or from for the US had been delayed as of Friday afternoon and 400 cancelled, according to FlightAware. Nearly 800 flights were cancelled on Christmas eve.\nThe National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by \"strong thunderstorms through Christmas\".\nAt midday, more than 200,000 customers were experiencing power cuts, including more than 100,000 in Maine, 22,000 in Connecticut and 11,000 in New York.\nSeveral states were expecting snow, including Washington, Philadelphia, New York and Boston.\nOn Christmas Eve, power companies Con Edison and PSEG said extra crews had been brought in to respond to outages across New York and New Jersey.\nOfficials urged residents to keep phones charged and torches at hand in case the power goes out.\nTravel plans have also been disrupted in what was set to be the busiest holiday season for US airlines in 20 years, according to the Federal Aviation Administration (FAA). More than 305,000 flights were expected between 21 and 27 December.\nA Delta Air Lines plane carrying 190 passengers slid off a taxiway at Minneapolis-St Paul Airport on Thursday amid blizzard conditions. No injuries were reported.\nAirport spokesman John Welbes said the facility continued to operate despite the incident.\nEarlier this month, some 121 million Americans were forecast to be travelling at least 50 miles (80km) from their home around the festive period, according to the American Automobile Association (AAA).\nThe NWS has also issued various flood warnings, including one for flash flooding in New York until 07:15 EST.\nNew Jersey has a flood warning in place until Saturday evening, while coastal flood warnings are in place for areas of California's Northern Coastal Humboldt region throughout the weekend.\nWeather alerts also extended north into Canada, where heavy snow has hit parts of the country.\nEnvironment Canada issued orange-level warnings - including for winter storms, blizzards and wind - in Ontario, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec.\nOrange-level alerts indicate weather that is likely to cause damage or destruction.\nThere were also warnings of coastal flooding in British Columbia, New Brunswick, Quebec and Nova Scotia.",
+ "new_text": "- Published\nParts of the US will see calmer weather into the weekend after a Christmas storm brought gusty winds, snow and rain, leading to cancelled and delayed flights\nAt one point on Christmas Day, some 200,000 customers, mainly on the East Coast, were without power, according to tracker PowerOutage. On Saturday, outages were concentrated mostly in Washington state.\nMore than 1,800 flights to or from the US had been delayed as of Saturday morning and some 685 were cancelled, according to flight tracker FlightAware.\nThe National Weather Service (NWS) on Saturday said the Great Lakes and eastern US would continue to be affected by cold air following the storms.\nAt midday on Friday, more than 100,000 customers in Maine were without power, along with 22,000 in Connecticut and 11,000 in New York.\nOn Christmas Eve, power companies Con Edison and PSEG said they brought in extra crews to respond to outages across New York and New Jersey.\nThe NWS said on Saturday that a fast-moving low-pressure system is expected to bring a period of showers and thunderstorms to southern states over the weekend.\nThe system could intensify on Sunday night, bringing heavy rain and high winds along the East Coast, and wintry precipitation to parts of the Northeast.\nTravel plans have been disrupted in what was set to be the busiest holiday season for US airlines in 20 years, according to the Federal Aviation Administration (FAA). More than 305,000 flights were expected between 21 and 27 December.\nEarlier this month, some 121 million Americans were forecast to be travelling at least 50 miles (80km) from their home around the festive period, according to the American Automobile Association (AAA).\nThe NWS has also issued various flood warnings. New Jersey has a flood warning in place until Saturday evening, while coastal flood warnings are in place for areas of California's Northern Coastal Humboldt region throughout the weekend.\nWeather alerts also extended north into Canada, where heavy snow has hit parts of the country.\nIn the Atlantic province of New Brunswick, some 6,000 customers were without power on Saturday morning after a windstorm in the region. Meanwhile, parts of British Columbia, on Canada's west coast, were under coastal flood alerts.\nSouthern Quebec is expecting significant snowfall in the coming days.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published"
+    ],
+    [
+     "del",
+     "Winter storms threatened Christmas celebrations across"
+    ],
+    [
+     "ins",
+     "Parts of"
+    ],
+    [
+     "eq",
+     "the US"
+    ],
+    [
+     "del",
+     "as"
+    ],
+    [
+     "ins",
+     "will see calmer weather into the weekend after a Christmas storm brought"
+    ],
+    [
+     "eq",
+     "gusty winds, snow and"
+    ],
+    [
+     "del",
+     "rain left hundreds of thousands without power"
+    ],
+    [
+     "ins",
+     "rain, leading to cancelled"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "disrupted travel plans. About 150,000"
+    ],
+    [
+     "ins",
+     "delayed flights At one point on Christmas Day, some 200,000"
+    ],
+    [
+     "eq",
+     "customers, mainly on the East Coast, were"
+    ],
+    [
+     "del",
+     "still"
+    ],
+    [
+     "eq",
+     "without"
+    ],
+    [
+     "del",
+     "power as of 16:00 EST (21:00 GMT),"
+    ],
+    [
+     "ins",
+     "power,"
+    ],
+    [
+     "eq",
+     "according to tracker PowerOutage."
+    ],
+    [
+     "ins",
+     "On Saturday, outages were concentrated mostly in Washington state."
+    ],
+    [
+     "eq",
+     "More than"
+    ],
+    [
+     "del",
+     "2,600"
+    ],
+    [
+     "ins",
+     "1,800"
+    ],
+    [
+     "eq",
+     "flights to or from"
+    ],
+    [
+     "del",
+     "for"
+    ],
+    [
+     "eq",
+     "the US had been delayed as of"
+    ],
+    [
+     "del",
+     "Friday afternoon"
+    ],
+    [
+     "ins",
+     "Saturday morning"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "400"
+    ],
+    [
+     "ins",
+     "some 685 were"
+    ],
+    [
+     "eq",
+     "cancelled, according to"
+    ],
+    [
+     "ins",
+     "flight tracker"
+    ],
+    [
+     "eq",
+     "FlightAware."
+    ],
+    [
+     "del",
+     "Nearly 800 flights were cancelled on Christmas eve."
+    ],
+    [
+     "eq",
+     "The National Weather Service (NWS)"
+    ],
+    [
+     "ins",
+     "on Saturday"
+    ],
+    [
+     "eq",
+     "said the Great Lakes and eastern US would continue to be affected by"
+    ],
+    [
+     "del",
+     "\"strong thunderstorms through Christmas\"."
+    ],
+    [
+     "ins",
+     "cold air following the storms."
+    ],
+    [
+     "eq",
+     "At"
+    ],
+    [
+     "del",
+     "midday, more than 200,000 customers were experiencing power cuts, including"
+    ],
+    [
+     "ins",
+     "midday on Friday,"
+    ],
+    [
+     "eq",
+     "more than 100,000"
+    ],
+    [
+     "ins",
+     "customers"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "Maine,"
+    ],
+    [
+     "ins",
+     "Maine were without power, along with"
+    ],
+    [
+     "eq",
+     "22,000 in Connecticut and 11,000 in New York."
+    ],
+    [
+     "del",
+     "Several states were expecting snow, including Washington, Philadelphia, New York and Boston."
+    ],
+    [
+     "eq",
+     "On Christmas Eve, power companies Con Edison and PSEG said"
+    ],
+    [
+     "ins",
+     "they brought in"
+    ],
+    [
+     "eq",
+     "extra crews"
+    ],
+    [
+     "del",
+     "had been brought in"
+    ],
+    [
+     "eq",
+     "to respond to outages across New York and New Jersey."
+    ],
+    [
+     "del",
+     "Officials urged residents"
+    ],
+    [
+     "ins",
+     "The NWS said on Saturday that a fast-moving low-pressure system is expected"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "keep phones charged"
+    ],
+    [
+     "ins",
+     "bring a period of showers"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "torches at hand in case"
+    ],
+    [
+     "ins",
+     "thunderstorms to southern states over"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "power goes out."
+    ],
+    [
+     "ins",
+     "weekend. The system could intensify on Sunday night, bringing heavy rain and high winds along the East Coast, and wintry precipitation to parts of the Northeast."
+    ],
+    [
+     "eq",
+     "Travel plans have"
+    ],
+    [
+     "del",
+     "also"
+    ],
+    [
+     "eq",
+     "been disrupted in what was set to be the busiest holiday season"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "(FAA). More than 305,000 flights were expected between 21 and 27 December."
+    ],
+    [
+     "del",
+     "A Delta Air Lines plane carrying 190 passengers slid off a taxiway at Minneapolis-St Paul Airport on Thursday amid blizzard conditions. No injuries were reported. Airport spokesman John Welbes said the facility continued to operate despite the incident."
+    ],
+    [
+     "eq",
+     "Earlier this month, some 121 million Americans were forecast to be travelling"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "the American Automobile Association (AAA). The NWS has also issued various flood"
+    ],
+    [
+     "del",
+     "warnings, including one for flash flooding in New York until 07:15 EST."
+    ],
+    [
+     "ins",
+     "warnings."
+    ],
+    [
+     "eq",
+     "New Jersey has a flood warning in place until Saturday evening, while"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "north into Canada, where heavy snow has hit parts of the country."
+    ],
+    [
+     "del",
+     "Environment Canada issued orange-level warnings - including for winter storms, blizzards and wind - in Ontario, Manitoba,"
+    ],
+    [
+     "ins",
+     "In the Atlantic province of"
+    ],
+    [
+     "eq",
+     "New Brunswick,"
+    ],
+    [
+     "del",
+     "Newfoundland and Labrador, Nunavut and Quebec. Orange-level alerts indicate weather that is likely to cause damage or destruction. There"
+    ],
+    [
+     "ins",
+     "some 6,000 customers"
+    ],
+    [
+     "eq",
+     "were"
+    ],
+    [
+     "del",
+     "also warnings"
+    ],
+    [
+     "ins",
+     "without power on Saturday morning after a windstorm in the region. Meanwhile, parts"
+    ],
+    [
+     "eq",
+     "of"
+    ],
+    [
+     "del",
+     "coastal flooding in"
+    ],
+    [
+     "eq",
+     "British Columbia,"
+    ],
+    [
+     "del",
+     "New Brunswick,"
+    ],
+    [
+     "ins",
+     "on Canada's west coast, were under coastal flood alerts. Southern"
+    ],
+    [
+     "eq",
+     "Quebec"
+    ],
+    [
+     "del",
+     "and Nova Scotia."
+    ],
+    [
+     "ins",
+     "is expecting significant snowfall in the coming days."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.8276,
+  "numbers_changed": [
+   "00",
+   "07",
+   "1,800",
+   "15",
+   "150,000",
+   "16",
+   "190",
+   "2,600",
+   "21",
+   "400",
+   "6,000",
+   "685",
+   "800"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 1,
+  "blocks_added": 0,
+  "blocks_removed": 1,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 2.277,
+ "similarity": 0.8655,
+ "adjudicated_by": "rules"
+}

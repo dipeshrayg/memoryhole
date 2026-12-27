@@ -1,0 +1,172 @@
+{
+ "id": "39cfcfa9ce2dc7ea-54be6f5e-1037b083",
+ "url": "https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-27T13:00:34Z",
+ "date": "2026-12-27",
+ "old_title": "Police recover body after car drives over Darwin wharf",
+ "new_title": "Police recover body after car drives off Darwin wharf",
+ "old_text": "Northern Territory Police has recovered a body in Darwin Harbour after a car was driven off a popular wharf near the city centre.\nWitnesses said the car broke through a low metal barrier at Stokes Hill Wharf and plunged into the water just before 4pm.\nIn photos posted on social media soon after the incident, a white car can be seen semi-submerged.\nAn NT Police spokesperson confirmed just after 7pm that a search and rescue team had pulled the body of a man from the water.\nThe spokesperson said they had little information on how the car had gone over the wharf's edge.\nThe incident happened midway through a high rising tide and the car sank quickly below the surface.\nPolice, ambulance and search and rescue boats are still at the scene and the public is being asked to stay away from the area.\n\"Traffic control measures are in place and people are asked to obey all directions and avoid the area if possible,\" the police spokesperson said.\nThe wharf, which was Darwin's main wharf until 2000, is lined with car parks used to access nearby restaurants, and is a popular spot for recreational fishers.",
+ "new_text": "Northern Territory Police search and rescue divers have recovered a body in Darwin Harbour after a car was driven off a popular wharf near the city centre.\nWitnesses said the car broke through a low metal barrier at Stokes Hill Wharf and plunged into the water just around 3:30pm.\nIn a statement, police said people aboard a nearby boat attempted to assist but the car was submerged before the man inside could be rescued.\nIn photos posted on social media soon after the incident, a white car can be seen semi-submerged.\nAn NT Police spokesperson confirmed just after 7pm that a search and rescue team had pulled the body of a man from the car's driver's seat.\nThe spokesperson said they had little information on how the car had gone over the wharf's edge, though CCTV showed it travelling through a barricade before entering the water.\nThe incident happened midway through a high rising tide and the car quickly sank below the surface.\nPolice, ambulance and search and rescue boats were still at the scene and the public was being asked to stay away from the area.\n\"Traffic control measures are in place and people are asked to obey all directions and avoid the area if possible,\" the police spokesperson said.\n\"The vehicle was recovered overnight and investigations remain ongoing.\"\nThe wharf, which was Darwin's main wharf until 2000, is lined with car parks used to access nearby restaurants, and is a popular spot for recreational fishers.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Northern Territory Police"
+    ],
+    [
+     "del",
+     "has"
+    ],
+    [
+     "ins",
+     "search and rescue divers have"
+    ],
+    [
+     "eq",
+     "recovered a body in Darwin Harbour after a car was driven off"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "metal barrier at Stokes Hill Wharf and plunged into the water just"
+    ],
+    [
+     "ins",
+     "around 3:30pm. In a statement, police said people aboard a nearby boat attempted to assist but the car was submerged"
+    ],
+    [
+     "eq",
+     "before"
+    ],
+    [
+     "del",
+     "4pm."
+    ],
+    [
+     "ins",
+     "the man inside could be rescued."
+    ],
+    [
+     "eq",
+     "In photos posted on social media soon after the incident, a white"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "and rescue team had pulled the body of a man from the"
+    ],
+    [
+     "del",
+     "water."
+    ],
+    [
+     "ins",
+     "car's driver's seat."
+    ],
+    [
+     "eq",
+     "The spokesperson said they had little information on how the car had gone over the wharf's"
+    ],
+    [
+     "del",
+     "edge."
+    ],
+    [
+     "ins",
+     "edge, though CCTV showed it travelling through a barricade before entering the water."
+    ],
+    [
+     "eq",
+     "The incident happened midway through a high rising tide and the car"
+    ],
+    [
+     "ins",
+     "quickly"
+    ],
+    [
+     "eq",
+     "sank"
+    ],
+    [
+     "del",
+     "quickly"
+    ],
+    [
+     "eq",
+     "below the surface. Police, ambulance and search and rescue boats"
+    ],
+    [
+     "del",
+     "are"
+    ],
+    [
+     "ins",
+     "were"
+    ],
+    [
+     "eq",
+     "still at the scene and the public"
+    ],
+    [
+     "del",
+     "is"
+    ],
+    [
+     "ins",
+     "was"
+    ],
+    [
+     "eq",
+     "being asked to stay away from the area. \"Traffic control measures are"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "all directions and avoid the area if possible,\" the police spokesperson said."
+    ],
+    [
+     "ins",
+     "\"The vehicle was recovered overnight and investigations remain ongoing.\""
+    ],
+    [
+     "eq",
+     "The wharf, which was Darwin's main wharf until 2000, is lined with"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.3385,
+  "numbers_changed": [
+   "3",
+   "30",
+   "4"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.077,
+ "similarity": 0.9072,
+ "adjudicated_by": "rules"
+}

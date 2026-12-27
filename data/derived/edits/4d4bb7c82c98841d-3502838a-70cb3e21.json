@@ -1,0 +1,155 @@
+{
+ "id": "4d4bb7c82c98841d-3502838a-70cb3e21",
+ "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-27T12:55:25Z",
+ "date": "2026-12-27",
+ "old_title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+ "new_title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+ "old_text": "- Published\nBoko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.\nMore than 200 Boko Haram members were killed including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.\nChadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border.\nFrance - of which Chad was once a colony - has condemned the attack and pledged solidarity with its people.\n\"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously,\" Acheikha said.\nHe wished a \"speedy recovery to the wounded\", who included the area commander.\nAcheikha's statement on state television came the day after the attack, which he said occurred on Thursday.\nAn earlier statement reported the deadly attack without giving figures. It said the fighting lasted for five hours.\nFor more than a decade, the Lake Chad region has become an stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.\nIn May, Boko Haram fighters attacked a military base at Barka Tolorom. The Chadian army said 23 soldiers were killed and 26 others injured.\nBoko Haram and a breakaway faction, Islamic State West Africa Province (Iswap), have waged a long-running insurgency in Nigeria's north-east, with attacks also affecting other nations that border Lake Chad.\nThe Multinational Joint Task Force (MNJTF), which includes troops from Nigeria, Chad and Cameroon, was established in 2015 to fight the armed groups operating there.\nNiger announced in March 2025 that it was withdrawing from the force. Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.\nAfrican Union Commission chair Mahmoud Ali Youssouf condemned the latest attack and called for a stronger regional response and greater international support.\n\"Terrorism strikes Chad once again,\" French President Emmanuel Macron said on Friday, as he condemned the attack. \"[France] stands with the Chadian people.\"\nDiplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement.\nEarlier this month, French forces took part in miliary exercises in the West African nation.",
+ "new_text": "- Published\nBoko Haram has killed 56 Chadian soldiers and injured 145 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.\nMore than 200 Boko Haram members were killed, including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.\nChadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border.\nFrance, of which Chad was once a colony, has condemned the attack and pledged solidarity with its people.\n\"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously,\" Acheikha said.\nHe wished a \"speedy recovery to the wounded\", who included the area commander.\nAcheikha's statement on state television came the day after the attack, which he said occurred on Thursday.\nAn earlier statement reported the deadly attack without giving figures. It said the fighting lasted for five hours.\nChad's President Mahamat Idriss DÃ©by vowed to continue military operations against Boko Haram after the attack.\nSpeaking to journalists during a visit to wounded soldiers in hospital on Saturday, DÃ©by said the military was pursuing the fighters, who he said had fled towards neighbouring Niger.\nFor more than a decade, the Lake Chad region has been a stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.\nIn May, Boko Haram fighters attacked a military base at Barka Tolorom. The Chadian army said 23 soldiers were killed and 26 others injured.\nBoko Haram and a breakaway faction, Islamic State West Africa Province (Iswap), have waged a long-running insurgency in Nigeria's north-east, with attacks also affecting other nations that border Lake Chad.\nThe Multinational Joint Task Force (MNJTF), which includes troops from Nigeria, Chad and Cameroon, was established in 2015 to fight the armed groups operating there.\nNiger announced in March 2025 that it was withdrawing from the force. Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.\nAfrican Union Commission chair Mahmoud Ali Youssouf condemned the latest attack and called for a stronger regional response and greater international support.\n\"Terrorism strikes Chad once again,\" French President Emmanuel Macron said on Friday, as he condemned the attack. \"[France] stands with the Chadian people.\"\nDiplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement.\nEarlier this month, French forces took part in military exercises in the West African nation.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published Boko Haram has killed 56 Chadian soldiers and injured"
+    ],
+    [
+     "del",
+     "more than 100"
+    ],
+    [
+     "ins",
+     "145"
+    ],
+    [
+     "eq",
+     "others in the militant group's latest cross-border attacks in the Lake Chad"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "according to the country's army. More than 200 Boko Haram members were"
+    ],
+    [
+     "del",
+     "killed"
+    ],
+    [
+     "ins",
+     "killed,"
+    ],
+    [
+     "eq",
+     "including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said,"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border."
+    ],
+    [
+     "del",
+     "France -"
+    ],
+    [
+     "ins",
+     "France,"
+    ],
+    [
+     "eq",
+     "of which Chad was once a"
+    ],
+    [
+     "del",
+     "colony -"
+    ],
+    [
+     "ins",
+     "colony,"
+    ],
+    [
+     "eq",
+     "has condemned the attack and pledged solidarity with its people. \"We mourn"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "attack without giving figures. It said the fighting lasted for five hours."
+    ],
+    [
+     "ins",
+     "Chad's President Mahamat Idriss DÃ©by vowed to continue military operations against Boko Haram after the attack. Speaking to journalists during a visit to wounded soldiers in hospital on Saturday, DÃ©by said the military was pursuing the fighters, who he said had fled towards neighbouring Niger."
+    ],
+    [
+     "eq",
+     "For more than a decade, the Lake Chad region has"
+    ],
+    [
+     "del",
+     "become an"
+    ],
+    [
+     "ins",
+     "been a"
+    ],
+    [
+     "eq",
+     "stronghold for jihadist groups, including Boko Haram, and has played host to"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "they revised their agreement. Earlier this month, French forces took part in"
+    ],
+    [
+     "del",
+     "miliary"
+    ],
+    [
+     "ins",
+     "military"
+    ],
+    [
+     "eq",
+     "exercises in the West African nation."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1533,
+  "numbers_changed": [
+   "100",
+   "145"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9675,
+ "adjudicated_by": "rules"
+}

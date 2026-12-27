@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-26T12:42:13Z",
+ "last_run": "2026-12-27T12:54:27Z",
  "sources": [
   {
    "name": "BBC News",
@@ -11,8 +11,8 @@
   {
    "name": "The Guardian",
    "ok": true,
-   "checked": 8,
-   "changed": 0,
+   "checked": 6,
+   "changed": 1,
    "error": null
   },
   {
@@ -26,7 +26,7 @@
    "name": "Al Jazeera",
    "ok": true,
    "checked": 30,
-   "changed": 1,
+   "changed": 0,
    "error": null
   },
   {
@@ -40,21 +40,21 @@
    "name": "France 24",
    "ok": true,
    "checked": 30,
-   "changed": 1,
+   "changed": 0,
    "error": null
   },
   {
    "name": "ABC News (Australia)",
    "ok": true,
    "checked": 30,
-   "changed": 4,
+   "changed": 2,
    "error": null
   },
   {
    "name": "The Independent",
    "ok": true,
    "checked": 30,
-   "changed": 2,
+   "changed": 5,
    "error": null
   },
   {
@@ -68,20 +68,20 @@
    "name": "UN News",
    "ok": true,
    "checked": 9,
-   "changed": 0,
+   "changed": 1,
    "error": null
   },
   {
    "name": "ProPublica",
    "ok": true,
-   "checked": 12,
+   "checked": 10,
    "changed": 0,
    "error": null
   },
   {
    "name": "GOV.UK announcements",
    "ok": true,
-   "checked": 23,
+   "checked": 18,
    "changed": 0,
    "error": null
   },
@@ -102,15 +102,15 @@
   {
    "name": "BBC Business",
    "ok": true,
-   "checked": 18,
-   "changed": 1,
+   "checked": 15,
+   "changed": 0,
    "error": null
   },
   {
    "name": "Guardian Business",
    "ok": true,
    "checked": 30,
-   "changed": 0,
+   "changed": 1,
    "error": null
   },
   {
@@ -137,7 +137,7 @@
   {
    "name": "BBC Science",
    "ok": true,
-   "checked": 20,
+   "checked": 18,
    "changed": 1,
    "error": null
   },
@@ -145,7 +145,7 @@
    "name": "BBC Technology",
    "ok": true,
    "checked": 6,
-   "changed": 0,
+   "changed": 1,
    "error": null
   },
   {
@@ -158,22 +158,22 @@
   {
    "name": "Guardian Science",
    "ok": true,
-   "checked": 11,
+   "checked": 9,
    "changed": 0,
    "error": null
   },
   {
    "name": "Guardian Sport",
    "ok": true,
-   "checked": 26,
-   "changed": 1,
+   "checked": 27,
+   "changed": 7,
    "error": null
   },
   {
    "name": "Guardian Culture",
    "ok": true,
    "checked": 28,
-   "changed": 1,
+   "changed": 0,
    "error": null
   },
   {
@@ -186,34 +186,34 @@
   {
    "name": "NPR Health",
    "ok": true,
-   "checked": 8,
-   "changed": 1,
+   "checked": 7,
+   "changed": 0,
    "error": null
   },
   {
    "name": "ScienceDaily",
    "ok": true,
-   "checked": 13,
+   "checked": 8,
    "changed": 0,
    "error": null
   },
   {
    "name": "Ars Technica",
    "ok": true,
-   "checked": 20,
+   "checked": 18,
    "changed": 0,
    "error": null
   },
   {
    "name": "Variety",
    "ok": true,
-   "checked": 30,
-   "changed": 0,
+   "checked": 29,
+   "changed": 1,
    "error": null
   }
  ],
- "articles_checked": 541,
- "edits_found": 21,
- "duration_s": 1216.1,
- "total_edits": 5761
+ "articles_checked": 517,
+ "edits_found": 28,
+ "duration_s": 1170.2,
+ "total_edits": 5789
 }

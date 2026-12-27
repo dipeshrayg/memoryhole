@@ -1,0 +1,317 @@
+{
+ "id": "cb63469fb01d0b9f-fdfe8beb-a0e7901e",
+ "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-27T12:55:19Z",
+ "date": "2026-12-27",
+ "old_title": "UK weather: Met Office issues Boxing Day yellow warning as rain and wind forecast",
+ "new_title": "UK weather: Met Office warns of Boxing Day heavy rain and winds",
+ "old_text": "- Published\nHeavy rain spreading south-east across many parts of the United Kingdom could bring disruption to Boxing Day plans.\nThe Met Office has issued a yellow warning for heavy rain in central and south-west Scotland until 14:00 GMT where there could be travel disruption and localised flooding.\nThere will also be some strong winds, especially around coastal areas along with strong currents and high waves.\nAnd after the mildest Christmas Day in over a century, it will turn colder as air starts to move in from the north.\nMost parts of the UK will experience some persistent rain through the day.\nThere will also be a squall line - a narrow band of intense rain and stronger winds - which could bring some difficult conditions for some, especially on the roads.\nWith the most persistent rain likely around central and south-west Scotland, rainfall totals could be as high as 40mm leading to flooding in places.\nWhile persistent rain will clear from Scotland, Northern Ireland, north-west England and Wales with some brighter or sunnier spells, there will be some heavy showers and thunderstorms.\nAnd as colder air starts filtering south-east, temperatures will begin to fall as the day progresses.\nThis means some of the showers around Scotland could fall as snow over the higher ground.\nWith the combination of strong winds, high tides and strong currents, there may be hazardous conditions around coastal areas.\nThe Royal National Lifeboat Institution is urging swimmers to take care if they are planning to get into the water for traditional festive dips.\nSome Boxing Day events have been cancelled such as the the Walrus Dip at Cefn Sidan Beach near Pembrey Country Park, Camarthenshire.\nOther events in Cornwall and Cumbria have also been cancelled.\nCoastguards at Falmouth in Cornwall have warned against sea swimming during Christmas as the conditions are expected to be \"really dangerous\".\nIs snow forecast for the end of 2026?\nThe weather for the week ahead will be quite changeable as an area of low pressure affects the UK.\nThis will bring some areas of rain, particularly to northern and western parts of the UK with strong winds at times.\nAnd while temperatures will be around average to start the week, colder air will start to move in from mid-week.\nWidespread frosts are then likely, particularly in the north.\nThere is also the risk of some snow for the closing days of 2026.\nMuch of this will be typical for the time of year and focused over the higher ground of Scotland, Northern Ireland, northern England and north Wales.\nHowever, there is the possibility of sleet or wet snow down to lower levels at times.\nStay up to date with the latest forecast on the BBC Weather app.",
+ "new_text": "- Published\nHeavy rain and blustery conditions have spread across many parts of the United Kingdom on Boxing Day.\nThere have been gusts of up to 40mph (60km/h) in some coastal areas, along with strong currents and high waves.\nFlood warnings and alerts also remained in place across areas of England and Scotland on Saturday evening, with parts of Merseyside, Cumbria and Peebles in the Scottish Borders affected.\nAfter the mildest Christmas Day in more than a century, it is turning more unsettled as colder air starts to move in from the north.\nMost parts of the UK will have experienced some persistent rain spreading south-east throughout Boxing Day.\nA squall line - a narrow band of intense rain and stronger winds - moved across the south-east of the UK, bringing difficult conditions for some.\nWhile persistent rain cleared from Scotland, Northern Ireland, north-west England and Wales with some brighter or sunnier spells, there were some heavy showers and thunderstorms.\nAs of 17:45 GMT on Saturday, flooding was expected in three areas of England - New Brighton, Kewsick Campsite in Cumbria and the Mersey Estuary in Warrington.\nThere are also several flood alerts, external - meaning flooding is possible - in place across parts of England, including Norfolk, Chester, Bristol Avon and in Kent.\nIn Scotland, one flood warning, external is in force - in Peebles, for water potentially coming from the Eddleston - alongside half a dozen flood alerts. Earlier flood warnings covered Loch Ryan, Dumfries and Galloway, and Ayr to Troon, Ayrshire and Arran.\nA Met Office yellow warning for heavy rain in central and south-west Scotland expired at 14:00 GMT.\nAs colder air filters south-east, temperatures will fall as the night progresses. and the Met Office predicts some areas in Scotland could fall below 0C. This also means some of the showers around Scotland could fall as snow over the higher ground.\nWith the combination of strong winds, high tides and strong currents, there have been hazardous conditions around coastal areas.\nThe Royal National Lifeboat Institution has urged swimmers to take care if they are planning to get into the water for traditional festive dips.\nSome Boxing Day events have been cancelled such as the the Walrus Dip at Cefn Sidan Beach near Pembrey Country Park, Camarthenshire.\nOther events in Cornwall and Cumbria have also been cancelled.\nCoastguards at Falmouth in Cornwall have warned against sea swimming during Christmas as the conditions are expected to be \"really dangerous\".\nIs snow forecast for the end of 2026?\nThe weather for the week ahead will be quite changeable as an area of low pressure affects the UK.\nThis will bring some areas of rain, particularly to northern and western parts of the UK with strong winds at times.\nAnd while temperatures will be around average to start the week, colder air will start to move in from mid-week.\nWidespread frosts are then likely, particularly in the north.\nThere is also the risk of some snow for the closing days of 2026.\nMuch of this will be typical for the time of year and focused over the higher ground of Scotland, Northern Ireland, northern England and north Wales.\nHowever, there is the possibility of sleet or wet snow down to lower levels at times.\nStay up to date with the latest forecast on the BBC Weather app.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published Heavy rain"
+    ],
+    [
+     "del",
+     "spreading south-east"
+    ],
+    [
+     "ins",
+     "and blustery conditions have spread"
+    ],
+    [
+     "eq",
+     "across many parts of the United Kingdom"
+    ],
+    [
+     "del",
+     "could bring disruption"
+    ],
+    [
+     "ins",
+     "on Boxing Day. There have been gusts of up"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "Boxing Day plans. The Met Office has issued a yellow warning for heavy rain"
+    ],
+    [
+     "ins",
+     "40mph (60km/h)"
+    ],
+    [
+     "eq",
+     "in"
+    ],
+    [
+     "del",
+     "central and south-west Scotland until 14:00 GMT where there could be travel disruption and localised flooding. There will also be"
+    ],
+    [
+     "eq",
+     "some"
+    ],
+    [
+     "del",
+     "strong winds, especially around"
+    ],
+    [
+     "eq",
+     "coastal"
+    ],
+    [
+     "del",
+     "areas"
+    ],
+    [
+     "ins",
+     "areas,"
+    ],
+    [
+     "eq",
+     "along with strong currents and high waves."
+    ],
+    [
+     "del",
+     "And after"
+    ],
+    [
+     "ins",
+     "Flood warnings and alerts also remained in place across areas of England and Scotland on Saturday evening, with parts of Merseyside, Cumbria and Peebles in the Scottish Borders affected. After"
+    ],
+    [
+     "eq",
+     "the mildest Christmas Day in"
+    ],
+    [
+     "del",
+     "over"
+    ],
+    [
+     "ins",
+     "more than"
+    ],
+    [
+     "eq",
+     "a century, it"
+    ],
+    [
+     "del",
+     "will turn"
+    ],
+    [
+     "ins",
+     "is turning more unsettled as"
+    ],
+    [
+     "eq",
+     "colder"
+    ],
+    [
+     "del",
+     "as"
+    ],
+    [
+     "eq",
+     "air starts to move in from the north. Most parts of the UK will"
+    ],
+    [
+     "del",
+     "experience"
+    ],
+    [
+     "ins",
+     "have experienced"
+    ],
+    [
+     "eq",
+     "some persistent rain"
+    ],
+    [
+     "del",
+     "through the day. There will also be a"
+    ],
+    [
+     "ins",
+     "spreading south-east throughout Boxing Day. A"
+    ],
+    [
+     "eq",
+     "squall line - a narrow band of intense rain and stronger winds -"
+    ],
+    [
+     "del",
+     "which could bring some"
+    ],
+    [
+     "ins",
+     "moved across the south-east of the UK, bringing"
+    ],
+    [
+     "eq",
+     "difficult conditions for"
+    ],
+    [
+     "del",
+     "some, especially on the roads. With the most persistent rain likely around central and south-west Scotland, rainfall totals could be as high as 40mm leading to flooding in places."
+    ],
+    [
+     "ins",
+     "some."
+    ],
+    [
+     "eq",
+     "While persistent rain"
+    ],
+    [
+     "del",
+     "will clear"
+    ],
+    [
+     "ins",
+     "cleared"
+    ],
+    [
+     "eq",
+     "from Scotland, Northern Ireland, north-west England and Wales with some brighter or sunnier spells, there"
+    ],
+    [
+     "del",
+     "will be"
+    ],
+    [
+     "ins",
+     "were"
+    ],
+    [
+     "eq",
+     "some heavy showers and thunderstorms."
+    ],
+    [
+     "del",
+     "And as"
+    ],
+    [
+     "ins",
+     "As of 17:45 GMT on Saturday, flooding was expected in three areas of England - New Brighton, Kewsick Campsite in Cumbria and the Mersey Estuary in Warrington. There are also several flood alerts, external - meaning flooding is possible - in place across parts of England, including Norfolk, Chester, Bristol Avon and in Kent. In Scotland, one flood warning, external is in force - in Peebles, for water potentially coming from the Eddleston - alongside half a dozen flood alerts. Earlier flood warnings covered Loch Ryan, Dumfries and Galloway, and Ayr to Troon, Ayrshire and Arran. A Met Office yellow warning for heavy rain in central and south-west Scotland expired at 14:00 GMT. As"
+    ],
+    [
+     "eq",
+     "colder air"
+    ],
+    [
+     "del",
+     "starts filtering"
+    ],
+    [
+     "ins",
+     "filters"
+    ],
+    [
+     "eq",
+     "south-east, temperatures will"
+    ],
+    [
+     "del",
+     "begin to"
+    ],
+    [
+     "eq",
+     "fall as the"
+    ],
+    [
+     "del",
+     "day"
+    ],
+    [
+     "ins",
+     "night"
+    ],
+    [
+     "eq",
+     "progresses."
+    ],
+    [
+     "ins",
+     "and the Met Office predicts some areas in Scotland could fall below 0C."
+    ],
+    [
+     "eq",
+     "This"
+    ],
+    [
+     "ins",
+     "also"
+    ],
+    [
+     "eq",
+     "means some of the showers around Scotland could fall as snow over"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "With the combination of strong winds, high tides and strong currents, there"
+    ],
+    [
+     "del",
+     "may be"
+    ],
+    [
+     "ins",
+     "have been"
+    ],
+    [
+     "eq",
+     "hazardous conditions around coastal areas. The Royal National Lifeboat Institution"
+    ],
+    [
+     "del",
+     "is urging"
+    ],
+    [
+     "ins",
+     "has urged"
+    ],
+    [
+     "eq",
+     "swimmers to take care if they are planning to get into the"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.6871,
+  "numbers_changed": [
+   "0",
+   "17",
+   "45",
+   "60"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 2,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 2.254,
+ "similarity": 0.861,
+ "adjudicated_by": "rules"
+}

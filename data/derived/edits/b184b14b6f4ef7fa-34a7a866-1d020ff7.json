@@ -1,0 +1,52 @@
+{
+ "id": "b184b14b6f4ef7fa-34a7a866-1d020ff7",
+ "url": "https://www.independent.co.uk/news/uk/home-news/christmas-day-house-fire-deaths-lincolnshire-b3108586.html",
+ "domain": "www.independent.co.uk",
+ "source": "The Independent",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-27T13:01:29Z",
+ "date": "2026-12-27",
+ "old_title": "Two men die in Christmas Day house fire in Lincolnshire",
+ "new_title": "Tragedy as two men aged 40 and 52 die in Christmas Day house fire in Lincolnshire",
+ "old_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nTwo men have died after a house fire broke out in Lincolnshire on Christmas Day.\nLincolnshire Police said they were alerted to a fire at a property on King Street, Gainsborough, just after 7.10pm on Friday.\nTwo men who were inside the property, aged 40 and 52, were pronounced dead.\nThe cause of the fire is currently being treated as unexplained and police are working with the fire service to establish the exact circumstances involved.\nIt is likely residents will see police and fire officers in the area over the coming days, the force added.\nThis is a breaking news story. More to follow.",
+ "new_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nTwo men have died after a house fire broke out in Lincolnshire on Christmas Day.\nLincolnshire Police said they were alerted to a fire at a property on King Street, Gainsborough, just after 7.10pm on Friday.\nTwo men who were inside the property, aged 40 and 52, were pronounced dead.\nThe cause of the fire is currently being treated as unexplained and police are working with the fire service to establish the exact circumstances involved.\nPictures from the scene on Saturday afternoon showed the property taped off, with a number of police vehicles stationed outside.\nA single bouquet of flowers could be seen attached to a pipe on the outside of the house.\nNo further details have been released about the identity of the two victims.\nIt is likely residents will see police and fire officers in the area over the coming days, the force added.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "are working with the fire service to establish the exact circumstances involved."
+    ],
+    [
+     "ins",
+     "Pictures from the scene on Saturday afternoon showed the property taped off, with a number of police vehicles stationed outside. A single bouquet of flowers could be seen attached to a pipe on the outside of the house. No further details have been released about the identity of the two victims."
+    ],
+    [
+     "eq",
+     "It is likely residents will see police and fire officers in the area over the coming days, the force added."
+    ],
+    [
+     "del",
+     "This is a breaking news story. More to follow."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.438,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.435,
+ "similarity": 0.9225,
+ "adjudicated_by": "rules"
+}
