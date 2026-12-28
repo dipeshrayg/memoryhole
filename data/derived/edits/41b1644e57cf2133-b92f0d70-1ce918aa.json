@@ -1,0 +1,128 @@
+{
+ "id": "41b1644e57cf2133-b92f0d70-1ce918aa",
+ "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Business",
+ "country": "United Kingdom",
+ "category": "finance",
+ "lang": "en",
+ "detected_at": "2026-12-28T16:06:21Z",
+ "date": "2026-12-28",
+ "old_title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+ "new_title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+ "old_text": "Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant disruption to some routes.\nThe east coast mainline between Doncaster, York, Darlington, Newcastle and Edinburgh would be particularly affected, National Rail said, along with some routes across the north-west.\nA very limited number of TransPennine Express services will be operating, as members of the RMT union strike over pay and working conditions.\nCrossCountry and Northern services are also expected to face more problems with train crew availability. Both operators have eased ticket restrictions.\nCrossCountry said most services on its Bristol to Plymouth route would not run, and only some services would run on its routes between Edinburgh and Derby via Newcastle, Leeds and Sheffield; Manchester and Birmingham; Derby and Bristol; and Birmingham and Bristol.\nPassengers will also face disruption on routes from Nottingham to Coleshill Parkway and Cardiff, with rail replacement buses between Coleshill Parkway and Birmingham New Street.\nNational Rail posted on X: \"Where problems are expected, trains will be significantly disrupted and trains that do run are expected to be extremely busy, we strongly advise you to avoid travelling if you can.\"\nLondon North Eastern Railway (LNER) is planning to run a full timetable, but expects its services to be considerably busier than usual.\nSam Woolley, the director of operations at the industry body the Rail Delivery Group, apologised for any disruption and urged passengers to avoid travelling if possible on the affected routes on Sunday.\n\"If you do need to travel, please check your journey before setting off using nationalrail.co.uk or your train operator's website,\" he added.\nNetwork Rail's festive engineering work is also continuing, with services at Birmingham New Street station not resuming until 29 December.\nServices at London's Paddington station will be affected until Monday 4 January, with no Great Western Railway trains to or from the station before then.",
+ "new_text": "Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant disruption to some routes.\nThe east coast mainline between Doncaster, York, Darlington, Newcastle and Edinburgh would be particularly affected, National Rail said, along with some routes across the north-west.\nA very limited number of TransPennine Express services will be operating, as members of the RMT union strike over pay and working conditions.\nCrossCountry and Northern services are also expected to face more problems with train crew availability. Both operators have eased ticket restrictions.\nCrossCountry said most services on its Bristol to Plymouth route would not run, and only some services would run on its routes between Edinburgh and Derby via Newcastle, Leeds and Sheffield; Manchester and Birmingham; Derby and Bristol; and Birmingham and Bristol.\nPassengers will also face disruption on routes from Nottingham to Coleshill Parkway and Cardiff, with rail replacement buses between Coleshill Parkway and Birmingham New Street.\nNational Rail posted on X: \"Where problems are expected, trains will be significantly disrupted and trains that do run are expected to be extremely busy, we strongly advise you to avoid travelling if you can.\"\nLondon North Eastern Railway (LNER) is planning to run a full timetable, but expects its services to be \"exceptionally busy\" with \"significantly more customers on board than originally anticipated\". The operator has also advised customers to avoid travel if possible and said LNER tickets dated 27 December could be used until and including 30 December.\nSam Woolley, the director of operations at the Rail Delivery Group industry body, apologised for any disruption and urged passengers to avoid travelling if possible on the affected routes on Sunday. \"If you do need to travel, please check your journey before setting off using nationalrail.co.uk or your train operator's website,\" he said.\nNetwork Rail's festive engineering work is also continuing, with services at Birmingham New Street station not resuming until 29 December.\nServices at Paddington station in London will be affected until Monday 4 January, with no Great Western Railway trains to or from the station before then.\nNo tickets are available for Edinburgh to London services and vice versa, according to analysis by the BBC on Sunday morning. The earliest available rail ticket from Edinburgh to London shown was for Tuesday.\nA customer from an affected area of the north of England, Sam Dickinson, who is an HR consultant, told the BBC he had experienced \"disgraceful service\" after \"over 50 people on the platform [were] refused entry\" for a Newcastle-bound service.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "planning to run a full timetable, but expects its services to be"
+    ],
+    [
+     "del",
+     "considerably busier"
+    ],
+    [
+     "ins",
+     "\"exceptionally busy\" with \"significantly more customers on board"
+    ],
+    [
+     "eq",
+     "than"
+    ],
+    [
+     "del",
+     "usual."
+    ],
+    [
+     "ins",
+     "originally anticipated\". The operator has also advised customers to avoid travel if possible and said LNER tickets dated 27 December could be used until and including 30 December."
+    ],
+    [
+     "eq",
+     "Sam Woolley, the director of operations at the"
+    ],
+    [
+     "del",
+     "industry body the"
+    ],
+    [
+     "eq",
+     "Rail Delivery"
+    ],
+    [
+     "del",
+     "Group,"
+    ],
+    [
+     "ins",
+     "Group industry body,"
+    ],
+    [
+     "eq",
+     "apologised for any disruption and urged passengers to avoid travelling if possible"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "journey before setting off using nationalrail.co.uk or your train operator's website,\" he"
+    ],
+    [
+     "del",
+     "added."
+    ],
+    [
+     "ins",
+     "said."
+    ],
+    [
+     "eq",
+     "Network Rail's festive engineering work is also continuing, with services at Birmingham New Street station not resuming until 29 December. Services at"
+    ],
+    [
+     "del",
+     "London's"
+    ],
+    [
+     "eq",
+     "Paddington station"
+    ],
+    [
+     "ins",
+     "in London"
+    ],
+    [
+     "eq",
+     "will be affected until Monday 4 January, with no Great Western Railway trains to or from the station before then."
+    ],
+    [
+     "ins",
+     "No tickets are available for Edinburgh to London services and vice versa, according to analysis by the BBC on Sunday morning. The earliest available rail ticket from Edinburgh to London shown was for Tuesday. A customer from an affected area of the north of England, Sam Dickinson, who is an HR consultant, told the BBC he had experienced \"disgraceful service\" after \"over 50 people on the platform [were] refused entry\" for a Newcastle-bound service."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.3956,
+  "numbers_changed": [
+   "27",
+   "30",
+   "50"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

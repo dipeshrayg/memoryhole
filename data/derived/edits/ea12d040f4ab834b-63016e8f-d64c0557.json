@@ -1,0 +1,67 @@
+{
+ "id": "ea12d040f4ab834b-63016e8f-d64c0557",
+ "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+ "domain": "www.dw.com",
+ "source": "Deutsche Welle",
+ "country": "Germany",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-28T16:01:13Z",
+ "date": "2026-12-28",
+ "old_title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+ "new_title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+ "old_text": "Demonstrators opposed to the new Israeli government under Prime Minister Gadi Eisenkot have clashed with police, lit bonfires, and blocked a major highway in Tel Aviv in protests called by his predecessor, Benjamin Netanyahu.\nNetanyahu, who was removed from office this month after October elections, has denounced the governing coalition as illegitimate because it relies on Israel's Arab parties, which he has described as supporting terrorism.\nSaturday's protest was the latest in a series that began two weeks ago, with several rallies turning violent despite Netanyahu urging participants to remain peaceful - appeals described by Eisenkot as \"empty calls\" in view of the virulent rhetoric employed by the former premier in speaking of the new government.\nEisenkot has announced a special National Security Council meeting on Sunday to discuss \"violence and the incitement of hatred in Israeli society.\"\nWhat happened at the Tel Aviv protest?\nPolice said that the protesters broke through security barriers, clashed with officers, threw stones, and set a police vehicle on fire during the rally.\nThey also blocked one of the city's main thoroughfares.\nAccording to journalists from the AFP news agency at the scene, several protesters also threw firecrackers and set debris alight on the road, with the police responding with water cannon and stun grenades.\nPolice said at least 31 officers were injured from the some 2,000 deployed, while around 100 people were arrested.\n\"Israel Police views the severe violence against police officers, as well as the damage to property and disruption of public order, with utmost severity,\" they said.\nMost of the demonstrators dispersed in the early hours of Sunday morning, with a few hundred people remaining to demonstrate further.\nWhat has Netanyahu been saying to incite protests ?\nIn a video speech played at the Tel Aviv rally, Netanyahu claimed that the government was under the control of parties from Israel's Arab minority, whose leaders he calls \"supporters of terrorism who want to bring an end to the Jewish state.\"\nHowever, he called on protesters to refrain from violence.\n\"Do not raise a hand against a police officer. Do not raise a hand against anyone. Do not chant 'Death to Arabs' or call for anyone's death,\" he said, in apparent reference to recent protests during which demonstrators had chanted \"Death to Arabs\" and assaulted Arab Israelis and journalists.\nEisenkot has criticized Netanyahu's appeal for nonviolence as being at odds with the latter's verbal attacks on the new government.\n\"There is no value in an empty call to stop the violence if immediately afterward one spreads false and ugly hate ‌speech, or backs rioters,\" Eisenkot said on Friday.\n\"One cannot extinguish a fire with one hand while ‌fuelling it with the other,\" he said.\nNetanyahu has been prime minister of Israel three times, from 1996 to 1999, from 2009 to 2021 and from 2022 to 2026, making him the country's longest-serving premier. He now leads the opposition.",
+ "new_text": "Demonstrators opposed to the new Israeli government under Prime Minister Gadi Eisenkot have clashed with police, lit bonfires, and blocked a major highway in Tel Aviv in protests called by his predecessor, Benjamin Netanyahu.\nNetanyahu, who was removed from office this month after October elections, has denounced the governing coalition as illegitimate because it relies on Israel's Arab parties, which he has described as supporting terrorism.\nSaturday's protest was the latest in a series that began two weeks ago, with several rallies turning violent despite Netanyahu urging participants to remain peaceful - appeals described by Eisenkot as \"empty calls\" in view of the virulent rhetoric employed by the former premier in speaking of the new government.\nEisenkot has announced a special National Security Council meeting on Sunday to discuss \"violence and the incitement of hatred in Israeli society.\"\nWhat happened at the Tel Aviv protest?\nPolice said that the protesters broke through security barriers, clashed with officers, threw stones, and set a police vehicle on fire during the rally.\nThey also blocked one of the city's main thoroughfares.\nAccording to journalists from the AFP news agency at the scene, several protesters also threw firecrackers and set debris alight on the road, with the police responding with water cannon and stun grenades.\nResidents of the Tel Aviv area, where the protests took place, reported acts of vandalism, including having stones thrown at their windows. Many locals chose to leave their homes early after last week's protests resulted in similar scenes, including the removal of a pride flag from a balcony.\nPolice said at least 31 officers were injured from the some 2,000 deployed, while around 100 people were arrested.\n\"Israel Police views the severe violence against police officers, as well as the damage to property and disruption of public order, with utmost severity,\" they said.\nLater, local authorities reported that 123 people were injured, including 37 police officers.\nMost of the demonstrators dispersed in the early hours of Sunday morning, with a few hundred people remaining to demonstrate further.\nWhat has Netanyahu been saying to incite protests ?\nIn a video speech played at the Tel Aviv rally, Netanyahu claimed that the government was under the control of parties from Israel's Arab minority, whose leaders he calls \"supporters of terrorism who want to bring an end to the Jewish state.\"\nHowever, he called on protesters to refrain from violence.\n\"Do not raise a hand against a police officer. Do not raise a hand against anyone. Do not chant 'Death to Arabs' or call for anyone's death,\" he said, in apparent reference to recent protests during which demonstrators had chanted \"Death to Arabs\" and assaulted Arab Israelis and journalists.\nEisenkot has criticized Netanyahu's appeal for nonviolence as being at odds with the latter's verbal attacks on the new government.\n\"There is no value in an empty call to stop the violence if immediately afterward one spreads false and ugly hate ‌speech, or backs rioters,\" Eisenkot said on Friday.\n\"One cannot extinguish a fire with one hand while ‌fuelling it with the other,\" he said.\nNetanyahu has been prime minister of Israel three times, from 1996 to 1999, from 2009 to 2021 and from 2022 to 2026, making him the country's longest-serving premier. He now leads the opposition.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "the road, with the police responding with water cannon and stun grenades."
+    ],
+    [
+     "ins",
+     "Residents of the Tel Aviv area, where the protests took place, reported acts of vandalism, including having stones thrown at their windows. Many locals chose to leave their homes early after last week's protests resulted in similar scenes, including the removal of a pride flag from a balcony."
+    ],
+    [
+     "eq",
+     "Police said at least 31 officers were injured from the some 2,000"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "to property and disruption of public order, with utmost severity,\" they said."
+    ],
+    [
+     "ins",
+     "Later, local authorities reported that 123 people were injured, including 37 police officers."
+    ],
+    [
+     "eq",
+     "Most of the demonstrators dispersed in the early hours of Sunday morning,"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.126,
+  "numbers_changed": [
+   "123",
+   "37"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

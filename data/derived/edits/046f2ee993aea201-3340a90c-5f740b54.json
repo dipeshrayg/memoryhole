@@ -1,0 +1,48 @@
+{
+ "id": "046f2ee993aea201-3340a90c-5f740b54",
+ "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+ "domain": "www.dw.com",
+ "source": "Deutsche Welle",
+ "country": "Germany",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-28T16:01:16Z",
+ "date": "2026-12-28",
+ "old_title": "Israel kills Hezbollah chief of staff in strike south of Beirut, armed group confirms",
+ "new_title": "Israel kills Hezbollah chief of staff in strike south of Beirut, armed group confirms",
+ "old_text": "Hezbollah confirmed early on Sunday that an Israeli strike south of Lebanon's capital, Beirut, on Saturday killed the armed group's chief of staff, Bilal Abu Issa.\n\"Hezbollah announces to the people of the resistance and our Lebanese people the martyrdom of senior Jihadi commander Mohammad Ali Sharaf, known as 'Hajj Abu Issa',\" the group said, adding his death had occurred \"following a treacherous Israeli attack on the Doha al-Hoss area of Mount Lebanon.\"\nWhat do we know about the Israeli attack?\nLebanon's state-run National News Agency said an Israeli aircraft hit an apartment in a residential complex, just south of the capital. An AFP correspondent saw smoke pouring from the badly damaged facade.\nReuters witnesses said civil defense workers from the Hezbollah-affiliated Islamic Health Authority were searching for bodies at a low-rise building whose upper floors appeared to have been hit.\nWho is Bilal Abu Issa?\nThe Israeli army said Abu Issa took the post about a year ago. Israel killed his two predecessors, making him the third such leader to be targeted.\n\"Over the past several months, we have identified repeated attempts by Hezbollah to rebuild its military capabilities, and Bilal Abu Issa was, of course, the engine behind those efforts,\" an Israeli military official said at the press conference.\nHave things changed under Gadi Eisenkot?\nThe Saturday strike was the first on a senior Hezbollah figure under Israeli Prime Minister Gadi Eisenkot, a former military chief who formed a minority government on December 10, replacing Benjamin Netanyahu.\nIt was also the closest strike to Beirut since a US-brokered ceasefire between Israel and Lebanon in June. The Israeli military's safety instructions for civilians near the Lebanon border were unchanged.\nIsraeli operations in Lebanon have killed more than 4,300 people since March, according to the Lebanese government.\nIn recent weeks, Hezbollah supporters have blocked major roads, including the one to Beirut's airport, to protest moves to confiscate the group's weapons.The group's disarmament is a core demand of Israel in negotiations with Lebanese authorities.",
+ "new_text": "Hezbollah confirmed early on Sunday that an Israeli strike south of Lebanon's capital, Beirut, on Saturday killed the armed group's chief of staff, Bilal Abu Issa.\n\"Hezbollah announces to the people of the resistance and our Lebanese people the martyrdom of senior Jihadi commander Mohammad Ali Sharaf, known as 'Hajj Abu Issa',\" the group said, adding his death had occurred \"following a treacherous Israeli attack on the Doha al-Hoss area of Mount Lebanon.\"\nHezbollah chief Sheikh Ali Daamoush warned the killing will have \"dangerous consequences\" on the whole region, adding the Iran-backed militant group was keeping \"all options on the table\" as a reaction.\nWhat do we know about the Israeli attack?\nLebanon's state-run National News Agency said an Israeli aircraft hit an apartment in a residential complex, just south of the capital. An AFP correspondent saw smoke pouring from the badly damaged facade.\nReuters witnesses said civil defense workers from the Hezbollah-affiliated Islamic Health Authority were searching for bodies at a low-rise building whose upper floors appeared to have been hit.\nWho is Bilal Abu Issa?\nThe Israeli army said Abu Issa took the post about a year ago. Israel killed his two predecessors, making him the third such leader to be targeted.\n\"Over the past several months, we have identified repeated attempts by Hezbollah to rebuild its military capabilities, and Bilal Abu Issa was, of course, the engine behind those efforts,\" an Israeli military official said at the press conference.\nHave things changed under Gadi Eisenkot?\nThe Saturday strike was the first on a senior Hezbollah figure under Israeli Prime Minister Gadi Eisenkot, a former military chief who formed a minority government on December 10, replacing Benjamin Netanyahu.\nIt was also the closest strike to Beirut since a US-brokered ceasefire between Israel and Lebanon in June. The Israeli military's safety instructions for civilians near the Lebanon border were unchanged.\nIsraeli operations in Lebanon have killed more than 4,300 people since March, according to the Lebanese government.\nIn recent weeks, Hezbollah supporters have blocked major roads, including the one to Beirut's airport, to protest moves to confiscate the group's weapons.The group's disarmament is a core demand of Israel in negotiations with Lebanese authorities.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "a treacherous Israeli attack on the Doha al-Hoss area of Mount Lebanon.\""
+    ],
+    [
+     "ins",
+     "Hezbollah chief Sheikh Ali Daamoush warned the killing will have \"dangerous consequences\" on the whole region, adding the Iran-backed militant group was keeping \"all options on the table\" as a reaction."
+    ],
+    [
+     "eq",
+     "What do we know about the Israeli attack? Lebanon's state-run National News"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0931,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.503,
+ "similarity": 0.9612,
+ "adjudicated_by": "rules"
+}
