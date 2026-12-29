@@ -1,0 +1,156 @@
+{
+ "id": "2fd31ff810c48a1a-db9a7b03-0582fa8b",
+ "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-29T14:58:35Z",
+ "date": "2026-12-29",
+ "old_title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+ "new_title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+ "old_text": "Gianni Infantino has pledged to provide a detailed rundown of the costs incurred by his Fifa Forward Enterprise plans and the legal expenses of related court cases in the United States at the next Fifa council meeting.\nInfantino was criticised by European council members at its meeting in Doha a fortnight ago over the money Fifa has spent on advisers and legal fees in relation to the scrapped FFE project, and the president committed to share the costs at a virtual summit planned for February.\nUefa's president, Aleksander Ceferin, and the Football Association chair, Debbie Hewitt, are understood to have been particularly rigorous in grilling Infantino, who has attempted to avoid scrutiny of his proposal to sell 20% of Fifa's commercial rights to Thrive Capital, a company controlled by Joshua Kushner, the brother of Donald Trump's son-in-law Jared Kushner.\nInfantino rejected numerous calls for an emergency meeting of Fifa council last summer, and in October, at its first gathering since news of FFE emerged, he declined to answer any detailed questions from council members.\nFifa agreed to share some details of FFE to members willing to sign a non-disclosure agreement and attend a private viewing of documents in Zurich but, as the Guardian revealed this month, only Hewitt and the Concacaf president, Victor Montagliani, have done so, with many objecting to the conditions.\nIn addition to anger at FFE itself there are concerns about the costs of the project, which one source has suggested could run into tens of millions of dollars.\nFifa has engaged a litany of advisers and two law firms to work on FFE, and is fighting off four applications by Uefa for discovery in three US courts - two in New York and one each in Florida and Colorado.\nThe discovery process is aimed at uncovering whether there is any evidence of potentially criminal activity in the FFE process in undervaluing Fifa's assets, which Uefa could take to the Swiss courts, although there has been nothing yet to suggest it will do so. Fifa denies wrongdoing.\nThe 37-person Fifa council is next due to meet in person in Rabat, Morocco on 16 March, two days before the presidential election.",
+ "new_text": "Gianni Infantino has pledged to provide a detailed rundown of the costs incurred by his Fifa Forward Enterprise plans and the legal expenses of related court cases in the US at the next Fifa council meeting.\nInfantino was criticised by European council members at its meeting in Doha a fortnight ago over the money Fifa has spent on advisers and legal fees in relation to the scrapped FFE project, and the president committed to share the costs at a virtual summit planned for February.\nThe Uefa president, Aleksander Ceferin, and the Football Association chair, Debbie Hewitt, are understood to have been particularly rigorous in grilling Infantino, who has attempted to avoid scrutiny of his proposal to sell 20% of Fifa's commercial rights to Thrive Capital, a company controlled by Joshua Kushner, the brother of Donald Trump's son‐in‐law Jared Kushner.\nInfantino rejected numerous calls for an emergency meeting of the Fifa council last summer, and in October, at its first gathering since news of FFE emerged, he declined to answer any detailed questions from council members.\nFifa agreed to share some details of FFE to members willing to sign a non‐disclosure agreement and attend a private viewing of documents in Zurich but, as the Guardian revealed this month, only Hewitt and the Concacaf president, Victor Montagliani, have done so, with many objecting to the conditions.\nIn addition to anger at FFE there are concerns about the costs of the project, which one source has suggested could run into tens of millions of dollars.\nFifa has engaged a litany of advisers and two law firms to work on FFE, and is fighting off four applications by Uefa for discovery in three US courts - two in New York and one each in Florida and Colorado.\nThe discovery process is aimed at uncovering whether there is any evidence of potentially criminal activity in the FFE process in undervaluing Fifa's assets, which Uefa could take to the Swiss courts, although there has been nothing yet to suggest it will do so. Fifa denies wrongdoing.\nThe 37-person Fifa council is next due to meet in person in Rabat on 16 March, two days before the presidential election.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Enterprise plans and the legal expenses of related court cases in the"
+    ],
+    [
+     "del",
+     "United States"
+    ],
+    [
+     "ins",
+     "US"
+    ],
+    [
+     "eq",
+     "at the next Fifa council meeting. Infantino was criticised by European council"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "committed to share the costs at a virtual summit planned for February."
+    ],
+    [
+     "del",
+     "Uefa's"
+    ],
+    [
+     "ins",
+     "The Uefa"
+    ],
+    [
+     "eq",
+     "president, Aleksander Ceferin, and the Football Association chair, Debbie Hewitt, are understood"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "Capital, a company controlled by Joshua Kushner, the brother of Donald Trump's"
+    ],
+    [
+     "del",
+     "son-in-law"
+    ],
+    [
+     "ins",
+     "son‐in‐law"
+    ],
+    [
+     "eq",
+     "Jared Kushner. Infantino rejected numerous calls for an emergency meeting of"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "Fifa council last summer, and in October, at its first gathering since"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "to share some details of FFE to members willing to sign a"
+    ],
+    [
+     "del",
+     "non-disclosure"
+    ],
+    [
+     "ins",
+     "non‐disclosure"
+    ],
+    [
+     "eq",
+     "agreement and attend a private viewing of documents in Zurich but, as"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "with many objecting to the conditions. In addition to anger at FFE"
+    ],
+    [
+     "del",
+     "itself"
+    ],
+    [
+     "eq",
+     "there are concerns about the costs of the project, which one source"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "The 37-person Fifa council is next due to meet in person in"
+    ],
+    [
+     "del",
+     "Rabat, Morocco"
+    ],
+    [
+     "ins",
+     "Rabat"
+    ],
+    [
+     "eq",
+     "on 16 March, two days before the presidential election."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0413,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.5,
+ "similarity": 0.9964,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "05f31c0d7392743f-973742ef-b8272d0f",
+ "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+ "domain": "www.theguardian.com",
+ "source": "Guardian Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2026-12-29T14:58:39Z",
+ "date": "2026-12-29",
+ "old_title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+ "new_title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+ "old_text": "Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival.\nThe former Valencia and West Brom manager has emerged as the favourite to replace Gary O'Neil, who was fired on 20 December, after negotiations with Anthony Barry collapsed before last Saturday's home game against Brentford.\nBarry was Ipswich's favoured choice but is to remain as Thomas Tuchel's No 2 with England. Ipswich, who are bottom after 11 league games without a win, have turned to other targets and are pressing ahead with a move for Corberán. Vítor Pereira, the former Wolves and Nottingham Forest head coach, has also been under consideration.\nIpswich had Sone Aluko in interim charge for their 0-0 draw with Brentford and Corberán moved to the front of the queue over the weekend. The 43-year-old is available after his dismissal by Valencia in September, although negotiations still have some way to go. Aluko may still be in charge for Wednesday's home game against Chelsea.\nCorberán worked under Marcelo Bielsa at Leeds before becoming the No 1 at Huddersfield, Olympiakos, West Brom and Valencia, the latter his boyhood club.\nIpswich won promotion last season but Kieran McKenna stepped down in the summer and was replaced by O'Neil, who was unable to build on a positive start. The club spent heavily on signings but have underwhelmed in both boxes.",
+ "new_text": "Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival.\nThe former Valencia and West Brom manager has emerged as the favourite to replace Gary O'Neil, who was fired on 20 December, after negotiations with Anthony Barry collapsed before last Saturday's home game against Brentford.\nBarry was Ipswich's favoured choice but is to remain as Thomas Tuchel's No 2 with England. Ipswich, who are bottom after 11 league games without a win, have turned to other targets and are pressing ahead with a move for Corberán. Vítor Pereira, the former Wolves and Nottingham Forest head coach, has also been under consideration.\nIpswich had Sone Aluko in interim charge for their 0-0 draw with Brentford and Corberán moved to the front of the queue over the weekend. The 43-year-old is available after his dismissal by Valencia in September, although negotiations still have some way to go. Aluko may still be in charge for Wednesday's home game against Chelsea.\nCorberán worked under Marcelo Bielsa at Leeds before becoming the No 1 at Huddersfield, Olympiakos, West Brom and Valencia, the latter his boyhood club.\nCorberán is hopeful of being reunited with his former West Brom and Valencia assistant Martin Drury, the head coach at Huddersfield. Drury has also worked for Brentford in the Premier League, as part of Keith Andrews' coaching staff, and in Manchester United's academy. Huddersfield visit Stockport in a top-of-the-table League One clash on Tuesday and will take top spot if they win.\nIpswich secured promotion last season but Kieran McKenna stepped down in the summer and was replaced by O'Neil, who was unable to build on a positive start. The club spent heavily on signings but have underwhelmed in both boxes.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "at Huddersfield, Olympiakos, West Brom and Valencia, the latter his boyhood club."
+    ],
+    [
+     "ins",
+     "Corberán is hopeful of being reunited with his former West Brom and Valencia assistant Martin Drury, the head coach at Huddersfield. Drury has also worked for Brentford in the Premier League, as part of Keith Andrews' coaching staff, and in Manchester United's academy. Huddersfield visit Stockport in a top-of-the-table League One clash on Tuesday and will take top spot if they win."
+    ],
+    [
+     "eq",
+     "Ipswich"
+    ],
+    [
+     "del",
+     "won"
+    ],
+    [
+     "ins",
+     "secured"
+    ],
+    [
+     "eq",
+     "promotion last season but Kieran McKenna stepped down in the summer and"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2747,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 0.45,
+ "similarity": 0.9952,
+ "adjudicated_by": "rules"
+}
