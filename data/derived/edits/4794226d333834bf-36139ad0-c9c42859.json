@@ -1,0 +1,128 @@
+{
+ "id": "4794226d333834bf-36139ad0-c9c42859",
+ "url": "https://www.abc.net.au/news/2026-12-30/pope-leo-welcomes-new-puppy-to-the-vatican/107544158",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-30T13:59:35Z",
+ "date": "2026-12-30",
+ "old_title": "Pope Leo welcomes Chow Chow puppy Max to Vatican",
+ "new_title": "Pope Leo welcomes Chow Chow puppy Max to Vatican",
+ "old_text": "In short:\nA new puppy called Max has been anonymously gifted to Pope Leo.\nThe Vatican released photos of the white fluffy dog on its media Instagram page.\nIt has stressed the dog is not the pope's personal pet and members of his household will share for his care.\nA six-month-old Chow Chow puppy will now call the Vatican City home after he was anonymously gifted to the pope.\nThe Vatican said the dog, called Max, was not the pontiff's personal pet but he had agreed to let members of his staff keep him and share responsibility for his care.\nThe puppy has attracted considerable attention after Italian television news programme TG5 reported at the weekend that the pope had a pet. Photographs subsequently emerged showing a dog travelling in a papal vehicle, appearing to back up the story.\n\"Max is not the Pope's personal pet, nor does the Holy Father consider him as such,\" Vatican Media said in a post on Instagram, alongside photos of the fluffy white dog.\nSeeking to dispel further speculation, the Vatican said Max was being cared for by Leo's two personal secretaries, Monsignor Edgard Ivan Rimaycuna Inga and Monsignor Marco Billeri, along with five nuns who work alongside them.\nThe dog comes with a series of symbolic connections to the first American pope.\nMax was born on June 19, the anniversary of Leo's ordination as a priest, while his name was inspired by the Latin title Pontifex Maximus, traditionally associated with the papacy.\nHis light-coloured fur and distinctive, lion-like mane were intended to evoke the name Leo, which the pope chose after his election in May 2025.\nThe American Kennel Club said on its website that \"well-socialised Chows are never fierce or intractable, but always refined and dignified. They are aloof with strangers and eternally loyal to loved ones\".\nThe Vatican also dismissed media reports linking the dog to Leo's recent visit to Peru, saying the puppy had arrived in Rome before the trip.\nMax is the second animal Leo has welcomed into his household. In October 2025, the pope was given a white Arabian stallion, which is stabled at his papal residence in Castel Gandolfo, outside Rome.\nPapal attitudes towards animals have varied widely.\nLeo's predecessor Francis, who died in April 2025, criticised people who got too close to their pets, arguing that treating dogs as substitutes for children reflected a troubling decline in parenthood and family life.\nBenedict XVI made no secret of his love for cats, and was known to feed strays in Rome before becoming pope in 2005. Pope Paul VI, who reigned from 1963 to 1978, is widely quoted as telling a boy mourning his dog that \"paradise is open to all creatures\".",
+ "new_text": "In short:\nA new puppy called Max has been anonymously gifted to Pope Leo.\nThe Vatican released photos of the white fluffy dog on its Instagram page.\nIt has stressed the dog is not the pope's personal pet and members of the household will share his care.\nA six-month-old Chow Chow puppy will now call the Vatican City home after he was anonymously gifted to the pope.\nThe Vatican said the dog, called Max, was not the pontiff's personal pet but he had agreed to let members of his staff keep him and share responsibility for his care.\nThe puppy has attracted considerable attention after Italian television news programme TG5 reported on the weekend that the pope had a pet. Photographs subsequently emerged showing a dog travelling in a papal vehicle.\n\"Max is not the Pope's personal pet, nor does the Holy Father consider him as such,\" Vatican Media said in a post on Instagram, alongside photos of the fluffy white dog.\nSeeking to dispel further speculation, the Vatican said Max was being cared for by Leo's two personal secretaries, Monsignor Edgard Ivan Rimaycuna Inga and Monsignor Marco Billeri, along with five nuns who work alongside them.\nThe dog comes with a series of symbolic connections to the first American pope.\nMax was born on June 19, the anniversary of Leo's ordination as a priest, while his name was inspired by the Latin title Pontifex Maximus, traditionally associated with the papacy.\nHis light-coloured fur and distinctive, lion-like mane were intended to evoke the name Leo, which the pope chose after his election in May 2025.\nThe American Kennel Club said on its website that \"well-socialised Chows are never fierce or intractable, but always refined and dignified. They are aloof with strangers and eternally loyal to loved ones\".\nThe Vatican also dismissed media reports linking the dog to Leo's recent visit to Peru, saying the puppy had arrived in Rome before the trip.\nMax is the second animal Leo has welcomed into his household. In October 2025, the pope was given a horse, a white Arabian stallion, which is stabled at his papal residence in Castel Gandolfo, outside Rome.\nPapal attitudes towards animals have varied widely in recent history.\nLeo's predecessor Francis, who died in April 2025, criticised people who got too close to their pets, arguing that treating dogs as substitutes for children reflected a troubling decline in parenthood and family life.\nBenedict XVI made no secret of his love for cats, and was known to feed strays in Rome before becoming pope in 2005. Pope Paul VI, who reigned from 1963 to 1978, is widely quoted as telling a boy mourning his dog that \"paradise is open to all creatures\".",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Leo. The Vatican released photos of the white fluffy dog on its"
+    ],
+    [
+     "del",
+     "media"
+    ],
+    [
+     "eq",
+     "Instagram page. It has stressed the dog is not the pope's personal pet and members of"
+    ],
+    [
+     "del",
+     "his"
+    ],
+    [
+     "ins",
+     "the"
+    ],
+    [
+     "eq",
+     "household will share"
+    ],
+    [
+     "del",
+     "for"
+    ],
+    [
+     "eq",
+     "his care. A six-month-old Chow Chow puppy will now call the Vatican"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "puppy has attracted considerable attention after Italian television news programme TG5 reported"
+    ],
+    [
+     "del",
+     "at"
+    ],
+    [
+     "ins",
+     "on"
+    ],
+    [
+     "eq",
+     "the weekend that the pope had a pet. Photographs subsequently emerged showing a dog travelling in a papal"
+    ],
+    [
+     "del",
+     "vehicle, appearing to back up the story."
+    ],
+    [
+     "ins",
+     "vehicle."
+    ],
+    [
+     "eq",
+     "\"Max is not the Pope's personal pet, nor does the Holy Father"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "welcomed into his household. In October 2025, the pope was given a"
+    ],
+    [
+     "ins",
+     "horse, a"
+    ],
+    [
+     "eq",
+     "white Arabian stallion, which is stabled at his papal residence in Castel Gandolfo, outside Rome. Papal attitudes towards animals have varied"
+    ],
+    [
+     "del",
+     "widely."
+    ],
+    [
+     "ins",
+     "widely in recent history."
+    ],
+    [
+     "eq",
+     "Leo's predecessor Francis, who died in April 2025, criticised people who got"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0463,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 0.9928,
+ "adjudicated_by": "rules"
+}

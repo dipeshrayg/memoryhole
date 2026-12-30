@@ -1,0 +1,52 @@
+{
+ "id": "080c477ac40ba032-d128ac08-1fbe9fef",
+ "url": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
+ "domain": "variety.com",
+ "source": "Variety",
+ "country": "United States",
+ "category": "culture",
+ "lang": "en",
+ "detected_at": "2026-12-30T14:08:51Z",
+ "date": "2026-12-30",
+ "old_title": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi 'Song of the Birds' (EXCLUSIVE)",
+ "new_title": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi 'Song of the Birds' (EXCLUSIVE)",
+ "old_text": "Hiam Abbass (\"Succession\") and Sofia Asir (\"Moonknight\") have teamed for \"Song of the Birds\" from BAFTA-nominated British-Lebanese filmmaker Naaman Azhari.\nThe sci-fi short - set in Gaza in 2048 - reunites the pair following their appearance together in Annemarie Jacir's 2025 feature \"Palestine 36.\" George Kreitem, who recently performed in \"Majaneen - A Palestinian Love Story\" at the Edinburgh Festival Fringe, also joins the cast.\nDirected and animated by Azhari, \"Song of the Birds\" is adapted for the screen by British-Palestinian novelist and filmmaker Saleem Haddad from his short story of the same name, originally published in the anthology \"Palestine +100,\" which invited Palestinian writers to imagine speculative futures about Palestine 100 years after the mass expulsion of Palestinians from their homes in 1948, often referred to as the Nakba (meaning \"catastrophe\").\nCombining live-action performances with animation, \"Song of the Birds\" follows Aya, a 13-year-old girl haunted by visions of her dead brother, who begins to suspect that the seemingly peaceful world around her is not what it appears. Through Aya's journey, the film explores the relationship between memory and grief, asking \"whether the stories that preserve a people's identity can also become a means of confinement,\" according to the description. The film also brings \"speculative science fiction into conversation with Palestinian history\" to consider what \"liberation might mean beyond the political, and what it takes to imagine a future outside the narratives inherited from the past.\"\n\"What drew me to Saleem's story was the chance to explore how grief can survive even in a world that\nappears to have healed,\" said Azhari. \"At its heart, the film is about what we inherit, and what continues to live beneath the surface. Using live action and animation felt like the most natural way to express that. The live-action performances bring intimacy and humanity to Aya's experience, while the animation allows the world around her to expose the tensions hidden within it.\"\nAzhari received a BAFTA nomination in 2020 for his hybrid animation short \"The Magic Boat,\" recognized in the British Short Animation category. His other work includes \"Threaded,\" \"Breathless Puppets\" and \"The Sunshine Boy.\"\nHaddad is the author of the novels \"Guapa,\" which received a Stonewall Honour and the Polari Prize, and\n\"Floodlines,\" published in 2026.\n\"Song of the Birds\" is produced by Anna McNutt for Jetblack Productions, with Mohammed D. Fakhro serving as co-producer. The film is currently in post-production, with further release and festival plans to be announced.",
+ "new_text": "Hiam Abbass (\"Succession\") and Sofia Asir (\"Moonknight\") have teamed for \"Song of the Birds\" from BAFTA-nominated British-Lebanese filmmaker Naaman Azhari.\nThe sci-fi short - set in Gaza in 2048 - reunites the pair following their appearance together in Annemarie Jacir's 2025 feature \"Palestine 36.\" George Kreitem (\"War Cares Little\") also joins the cast.\nDirected and animated by Azhari, \"Song of the Birds\" is adapted for the screen by British-Palestinian novelist and filmmaker Saleem Haddad from his short story of the same name, originally published in the anthology \"Palestine +100,\" which invited Palestinian writers to imagine speculative futures about Palestine 100 years after the mass expulsion of Palestinians from their homes in 1948, often referred to as the Nakba (meaning \"catastrophe\").\nCombining live-action performances with animation, \"Song of the Birds\" follows Aya, a 13-year-old girl haunted by visions of her dead brother, who begins to suspect that the seemingly peaceful world around her is not what it appears. Through Aya's journey, the film explores the relationship between memory and grief, asking \"whether the stories that preserve a people's identity can also become a means of confinement,\" according to the description. The film also brings \"speculative science fiction into conversation with Palestinian history\" to consider what \"liberation might mean beyond the political, and what it takes to imagine a future outside the narratives inherited from the past.\"\n\"What drew me to Saleem's story was the chance to explore how grief can survive even in a world that\nappears to have healed,\" said Azhari. \"At its heart, the film is about what we inherit, and what continues to live beneath the surface. Using live action and animation felt like the most natural way to express that. The live-action performances bring intimacy and humanity to Aya's experience, while the animation allows the world around her to expose the tensions hidden within it.\"\nAzhari received a BAFTA nomination in 2020 for his hybrid animation short \"The Magic Boat,\" recognized in the British Short Animation category. His other work includes \"Threaded,\" \"Breathless Puppets\" and \"The Sunshine Boy.\"\nHaddad is the author of the novels \"Guapa,\" which received a Stonewall Honour and the Polari Prize, and\n\"Floodlines,\" published in 2026.\n\"Song of the Birds\" is produced by Anna McNutt for Jetblack Productions, with Mohammed D. Fakhro serving as co-producer. The film is currently in post-production, with further release and festival plans to be announced.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "following their appearance together in Annemarie Jacir's 2025 feature \"Palestine 36.\" George"
+    ],
+    [
+     "del",
+     "Kreitem, who recently performed in \"Majaneen - A Palestinian Love Story\" at the Edinburgh Festival Fringe,"
+    ],
+    [
+     "ins",
+     "Kreitem (\"War Cares Little\")"
+    ],
+    [
+     "eq",
+     "also joins the cast. Directed and animated by Azhari, \"Song of the"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0489,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 1,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.5,
+ "similarity": 0.976,
+ "adjudicated_by": "rules"
+}

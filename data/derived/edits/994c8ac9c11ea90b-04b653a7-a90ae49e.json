@@ -1,0 +1,138 @@
+{
+ "id": "994c8ac9c11ea90b-04b653a7-a90ae49e",
+ "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-30T13:58:48Z",
+ "date": "2026-12-30",
+ "old_title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+ "new_title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+ "old_text": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire\nRussian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed three people and wounded eight, police said on Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for several weeks.\nRussian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine's police said.\nResidents of the city - with a pre-war population of around 700,000 - have experienced near-continuous bombardment in recent weeks as Russia has intensified its aerial attacks.\nRussia's pummelling has killed dozens of people and targeted bridges between Zaporizhzhia's east and west, according to Ukrainian officials.\nOn Tuesday, Moscow attacked the city \"with drones and multiple rocket launchers\", the Ukrainian police said on Telegram.\n\"Three people were killed and eight were wounded,\" the police said, posting images of damaged buildings.\nThe victims were a 63-year-old woman whose body was pulled from the rubble of a residential building and two men, aged 25 and 29, killed in a separate strike \"on an enterprise\".\nZaporizhzhia straddles the Dnipro river in Ukraine, and is about 30 kilometres (20 miles) from the front line with Russian forces.\nRead moreRussia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says\nA 48-hour Christmas truce between Russia and Ukraine ended last week, ahead of two other ceasefire periods Moscow and Kyiv have agreed to within the next fortnight.\nThe second and third ones are scheduled for New Year's Eve and Orthodox Christmas in January.\n(FRANCE 24 with AFP)",
+ "new_text": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire\nRussian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed at least five people, ‌regional Governor Mykhailo Semikin said Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for several weeks.\nRussian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed at least five people, ‌regional Governor Mykhailo Semikin said on Telegram.\nThree people were killed in a morning strike on a city district. ‌Later in the day, a Russian strike on a ‌dormitory in a second district killed two and injured nine.\nResidents of the city - with a pre-war population of around 700,000 - have experienced near-continuous bombardment in recent weeks as Russia has intensified its aerial attacks.\nRussia's pummelling has killed dozens of people and targeted bridges between Zaporizhzhia's east and west, according to Ukrainian officials.\nOn Tuesday, Moscow attacked the city \"with drones and multiple rocket launchers\", the Ukrainian police said on Telegram.\n\"Three people were killed and eight were wounded,\" the police said earlier in the day, posting images of damaged buildings.\nThe victims were a 63-year-old woman whose body was pulled from the rubble of a residential building and two men, aged 25 and 29, killed in a separate strike \"on an enterprise\".\nZaporizhzhia straddles the Dnipro river in Ukraine, and is about 30 kilometres (20 miles) from the front line with Russian forces.\nRead moreRussia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says\nA 48-hour Christmas truce between Russia and Ukraine ended last week, ahead of two other ceasefire periods Moscow and Kyiv have agreed to within the next fortnight.\nThe second and third ones are scheduled for New Year's Eve and Orthodox Christmas in January.\n(FRANCE 24 with AFP and Reuters)",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Russian strikes on Ukraine's Zaporizhzhia kill"
+    ],
+    [
+     "del",
+     "at least 3"
+    ],
+    [
+     "ins",
+     "several"
+    ],
+    [
+     "eq",
+     "ahead of second holiday ceasefire Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed"
+    ],
+    [
+     "del",
+     "three people and wounded eight, police"
+    ],
+    [
+     "ins",
+     "at least five people, ‌regional Governor Mykhailo Semikin"
+    ],
+    [
+     "eq",
+     "said"
+    ],
+    [
+     "del",
+     "on"
+    ],
+    [
+     "eq",
+     "Tuesday, ahead of the second of three planned holiday truces. The city,"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "weeks. Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed"
+    ],
+    [
+     "del",
+     "three people and left"
+    ],
+    [
+     "eq",
+     "at least"
+    ],
+    [
+     "del",
+     "eight wounded, Ukraine's police said."
+    ],
+    [
+     "ins",
+     "five people, ‌regional Governor Mykhailo Semikin said on Telegram. Three people were killed in a morning strike on a city district. ‌Later in the day, a Russian strike on a ‌dormitory in a second district killed two and injured nine."
+    ],
+    [
+     "eq",
+     "Residents of the city - with a pre-war population of around 700,000"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "on Telegram. \"Three people were killed and eight were wounded,\" the police"
+    ],
+    [
+     "del",
+     "said,"
+    ],
+    [
+     "ins",
+     "said earlier in the day,"
+    ],
+    [
+     "eq",
+     "posting images of damaged buildings. The victims were a 63-year-old woman whose"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "for New Year's Eve and Orthodox Christmas in January. (FRANCE 24 with"
+    ],
+    [
+     "del",
+     "AFP)"
+    ],
+    [
+     "ins",
+     "AFP and Reuters)"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.2796,
+  "numbers_changed": [
+   "3"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 1.379,
+ "similarity": 0.9319,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "18976dcff16ea6e3-6eb96a70-7cf53bde",
+ "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+ "domain": "www.npr.org",
+ "source": "NPR",
+ "country": "United States",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-30T13:56:10Z",
+ "date": "2026-12-30",
+ "old_title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+ "new_title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+ "old_text": "Quiz: Can you ace our exam on 2026 global health good news? It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+ "new_text": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!\nLoading...\nFor stories about life in our changing world, subscribe to NPR's Global Health newsletter.\nEditor's note: This story has been updated to include a response from Gilead Sciences. Dec. 29, 2026",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Quiz:"
+    ],
+    [
+     "del",
+     "Can you ace"
+    ],
+    [
+     "ins",
+     "It's"
+    ],
+    [
+     "eq",
+     "our"
+    ],
+    [
+     "del",
+     "exam on 2026"
+    ],
+    [
+     "ins",
+     "good news in"
+    ],
+    [
+     "eq",
+     "global health"
+    ],
+    [
+     "del",
+     "good news? It was"
+    ],
+    [
+     "ins",
+     "exam! Please, no peeking at your phone! Loading... For stories about life in our changing world, subscribe to NPR's Global Health newsletter. Editor's note: This story has been updated to include"
+    ],
+    [
+     "eq",
+     "a"
+    ],
+    [
+     "del",
+     "tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism. NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
+    ],
+    [
+     "ins",
+     "response from Gilead Sciences. Dec. 29, 2026"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 1.4805,
+  "numbers_changed": [
+   "29"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 1,
+  "title_changed": false
+ },
+ "severity": "NARRATIVE",
+ "score": 1.9,
+ "similarity": 0.7041,
+ "adjudicated_by": "rules"
+}
