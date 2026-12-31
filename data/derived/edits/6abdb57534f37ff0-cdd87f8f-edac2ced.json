@@ -1,0 +1,52 @@
+{
+ "id": "6abdb57534f37ff0-cdd87f8f-edac2ced",
+ "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC News",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-31T14:09:00Z",
+ "date": "2026-12-31",
+ "old_title": "New UK-funded French task force to target small boat crossings from remote spots",
+ "new_title": "New UK-funded French task force to target small boat crossings from remote spots",
+ "old_text": "- Published\nA French task force has been set up to stop small boat crossings from remote spots along the coast following fears people-smuggling gangs could move operations further west amid a crackdown.\nThe police unit will be based in Normandy in north-western France and will use \"specialist techniques\" to intercept \"taxi boats\", which operate by collecting migrants from along the coast, the Home Office said.\nThe majority of small boat crossing have been launched across the English Channel from around Calais and Dunkirk, where the stretch between France and the UK is shorter.\nThis comes after the number of migrants arriving on British shores dropped by nearly 40% in 2026 - its lowest in five years.\nAs authorities crack down on small boats, smuggling gangs could move operations further west to continue crossings.\nEarlier this year, boats from Normandy arrived in Portsmouth and Gosport in Hampshire, triggering protests.\nThe new unit will apply the same specialist techniques that French authorities have successfully been using for months, the Home Office said, to \"neutralise vessels before they become dangerously overcrowded\".\nBoats are commonly overloaded and at least 24 people died trying to cross in 2026.\nThe \"taxi boats\" - which are designed to avoid police detection - are typically dinghies travelling along the coast to pre-designated beaches where migrants wade into the water to climb on board.\nThe Home Office did not say how many officers would be part of this new unit, nor how the boats would be stopped.\nThe task force will be funded through the UK-France payment-by-results agreement, and will increase the number of French officers sent to western shores durimg the peak crossing period from spring to summer, it added.\nThe UK is paying its neighbour more than Â£660m over the next three years to help facilitate better enforcement of the country's laws against migrant crossings.\nAround 25,636 people arrived in the UK this year, compared with 41,472 in 2025, according to Home Office data.\nWhile small boats account for less than 4% of overall migration to the UK, 218,000 people have arrived this way since 2018.",
+ "new_text": "- Published\nA French task force has been set up to stop small boat crossings from remote spots along the coast following fears people-smuggling gangs could move operations further west amid a crackdown.\nThe police unit will be based in Normandy in north-western France and will use \"specialist techniques\" to intercept \"taxi boats\", which operate by collecting migrants from along the coast, the Home Office said.\nThe majority of small boat crossing have been launched across the English Channel from around Calais and Dunkirk, where the stretch between France and the UK is shorter.\nThis comes after the number of migrants arriving on British shores dropped by nearly 40% in 2026 - its lowest in five years.\nAs authorities crack down on small boats, smuggling gangs could move operations further west to continue crossings.\nEarlier this year, boats from Normandy arrived in Portsmouth and Gosport in Hampshire, triggering protests.\nThe new unit will apply the same specialist techniques that French authorities have successfully been using for months, the Home Office said, to \"neutralise vessels before they become dangerously overcrowded\".\nBoats are commonly overloaded and at least 24 people died trying to cross in 2026.\nThe \"taxi boats\" - which are designed to avoid police detection - are typically dinghies travelling along the coast to pre-designated beaches where migrants wade into the water to climb on board.\nThe Home Office did not say how many officers would be part of this new unit, nor how the boats would be stopped.\nThe task force will be funded through the UK-France payment-by-results agreement, and will increase the number of French officers sent to western shores during the peak crossing period from spring to summer, it added.\nThe UK is paying its neighbour more than Â£660m over the next three years to help facilitate better enforcement of the country's laws against migrant crossings.\nAround 25,636 people arrived in the UK this year, compared with 41,472 in 2025, according to Home Office data.\nWhile small boats account for less than 4% of overall migration to the UK, 218,000 people have arrived this way since 2018.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "and will increase the number of French officers sent to western shores"
+    ],
+    [
+     "del",
+     "durimg"
+    ],
+    [
+     "ins",
+     "during"
+    ],
+    [
+     "eq",
+     "the peak crossing period from spring to summer, it added. The UK"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0057,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

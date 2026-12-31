@@ -1,0 +1,263 @@
+{
+ "id": "d05e1ab8c1652097-7ea802e6-6654dfd5",
+ "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Business",
+ "country": "United Kingdom",
+ "category": "finance",
+ "lang": "en",
+ "detected_at": "2026-12-31T14:17:57Z",
+ "date": "2026-12-31",
+ "old_title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+ "new_title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+ "old_text": "- Published\nThe shares of Gucci's owner have fallen after its boss said its high-spending clients are \"crazy\" and can be milked \"like cows\".\nFootage shared on social media shows Luca de Meo, the boss of Kering which also owns fashion houses Balenciaga and YSL, making the comments at a company meeting.\nThe FT said it had verified the remarks with people who attended the event, which took place earlier in December.\nKering shares fell by 4% on Tuesday morning, before recovering slightly.\nThe BBC has contacted Gucci and Kering for comment. In a statement reported by the FT and other outlets, Kering said the comments in isolation \"do not reflect the substance or spirit of the discussion\".\nA spokesperson for the firm's main shareholding Pinault family said it still has confidence in de Meo.\nThe footage, translated by the BBC from Italian, shows de Meo discussing \"VICs [Very Important Clients] ... crazy people who are able to spend 20, 30, 50, 100,000 euros per year\".\n\"I mean you must have some sort of pathology to do such a thing, but we like them a lot. They are the ones we know, the ones we go out with, to dinner, the Venice festival - they become almost friends.\n\"So it's always those same 20 or 30 people whom you know, whom you milk like cows. Right?\"\nFashion buyer and blogger Priya Raj told the BBC clients may \"feel embarrassed as much as angry\".\n\"Top clients know they're being sold to,\" she said, \"but they expect the relationship to be somewhat sincere. Calling them 'crazy' and comparing them to cows tells them dinners, gifts and private appointments were only ever about extraction\".\n\"These are also the easiest customers to lose, because every rival house would love to have them, woo them, schmooze them,\" she added.\nThe reports come after de Meo, at the same meeting, was said to have blamed Gucci's downturn on its \"depressed\" staff.\nKering has been trying to turn around the fortunes of some of its luxury brands after flagging sales, alongside a general downturn in Europe's biggest luxury fashion houses.\nLower demand from buyers in China and a general squeeze on consumer spending has been hitting the sector for a number of years.",
+ "new_text": "- Published\nThe boss of Gucci's owner has apologised after he said its high-spending clients are \"crazy\" and can be milked \"like cows\".\nFootage shared on social media this week shows Luca de Meo, the boss of Kering which also owns fashion houses Balenciaga and YSL, making the comments at an internal Gucci meeting on 4 December.\nIn a statement on Wednesday, de Meo said he was \"truly sorry\" for some of his words, adding: \"we were having a tough conversation, at a tough time for Gucci, yet that day I went too far\". He said the firm had \"often taken our most loyal clients for granted and given too little back\".\nKering shares fell by 4% earlier in the day, before recovering slightly.\nDe Meo wrote: \"Some of my words, in particular about our clients and about our teams, were wrong. I apologize. I am truly sorry for that\", adding: \"What I intended to say about our clients was a criticism of ourselves.\"\nA spokesperson for the firm's main shareholding Pinault family had said, before the apology, that it still has confidence in de Meo.\nThe footage, translated by the BBC from Italian, shows de Meo discussing \"VICs [Very Important Clients] ... crazy people who are able to spend 20, 30, 50, 100,000 euros per year\".\n\"I mean you must have some sort of pathology to do such a thing, but we like them a lot. They are the ones we know, the ones we go out with, to dinner, the Venice festival - they become almost friends.\n\"So it's always those same 20 or 30 people whom you know, whom you milk like cows. Right?\"\nFashion buyer and blogger Priya Raj told the BBC: \"An apology won't do much at this point, but rather proper, sincere service and care over time is the way to secure a luxury client\".\nShe said despite de Meo saying sorry, a \"seed of doubt\" had now been planted in clients' minds, and many would have taken \"great offence\".\nShe added that clients would \"feel embarrassed as much as angry\".\n\"Top clients know they're being sold to,\" she said, \"but they expect the relationship to be somewhat sincere. Calling them 'crazy' and comparing them to cows tells them dinners, gifts and private appointments were only ever about extraction\".\n\"These are also the easiest customers to lose, because every rival house would love to have them, woo them, schmooze them,\" she added.\nThe reports come after de Meo, at the same meeting, was said to have blamed Gucci's downturn on its \"depressed\" staff.\nKering has been trying to turn around the fortunes of some of its luxury brands after flagging sales, alongside a general downturn in Europe's biggest luxury fashion houses.\nLower demand from buyers in China and a general squeeze on consumer spending has been hitting the sector for a number of years.\nIt is not the first time a Kering firm executive has made such remarks.\nEarlier in December, Gucci chief executive Francesca Bellettini said they had managed to \"rip off the consumer\" by hiking the price of their GG Marmont handbag despite the fact that the price to make the bag was falling. She later said she regretted making the remarks and said she used an expression that \"was not fair\" to clients.\nThe price of a GG Marmont bag ranges from around Â£1,000 to more than Â£2,000.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "- Published The"
+    ],
+    [
+     "del",
+     "shares"
+    ],
+    [
+     "ins",
+     "boss"
+    ],
+    [
+     "eq",
+     "of Gucci's owner"
+    ],
+    [
+     "del",
+     "have fallen"
+    ],
+    [
+     "ins",
+     "has apologised"
+    ],
+    [
+     "eq",
+     "after"
+    ],
+    [
+     "del",
+     "its boss"
+    ],
+    [
+     "ins",
+     "he"
+    ],
+    [
+     "eq",
+     "said its high-spending clients are \"crazy\" and can be milked \"like cows\". Footage shared on social media"
+    ],
+    [
+     "ins",
+     "this week"
+    ],
+    [
+     "eq",
+     "shows Luca de Meo, the boss of Kering which also owns fashion houses Balenciaga and YSL, making the comments at"
+    ],
+    [
+     "ins",
+     "an internal Gucci meeting on 4 December. In"
+    ],
+    [
+     "eq",
+     "a"
+    ],
+    [
+     "del",
+     "company meeting. The FT"
+    ],
+    [
+     "ins",
+     "statement on Wednesday, de Meo"
+    ],
+    [
+     "eq",
+     "said"
+    ],
+    [
+     "del",
+     "it"
+    ],
+    [
+     "ins",
+     "he was \"truly sorry\" for some of his words, adding: \"we were having a tough conversation, at a tough time for Gucci, yet that day I went too far\". He said the firm"
+    ],
+    [
+     "eq",
+     "had"
+    ],
+    [
+     "del",
+     "verified the remarks with people who attended the event, which took place earlier in December."
+    ],
+    [
+     "ins",
+     "\"often taken our most loyal clients for granted and given too little back\"."
+    ],
+    [
+     "eq",
+     "Kering shares fell by 4%"
+    ],
+    [
+     "del",
+     "on Tuesday morning,"
+    ],
+    [
+     "ins",
+     "earlier in the day,"
+    ],
+    [
+     "eq",
+     "before recovering slightly."
+    ],
+    [
+     "del",
+     "The BBC has contacted Gucci"
+    ],
+    [
+     "ins",
+     "De Meo wrote: \"Some of my words, in particular about our clients"
+    ],
+    [
+     "eq",
+     "and"
+    ],
+    [
+     "del",
+     "Kering"
+    ],
+    [
+     "ins",
+     "about our teams, were wrong. I apologize. I am truly sorry"
+    ],
+    [
+     "eq",
+     "for"
+    ],
+    [
+     "del",
+     "comment. In"
+    ],
+    [
+     "ins",
+     "that\", adding: \"What I intended to say about our clients was"
+    ],
+    [
+     "eq",
+     "a"
+    ],
+    [
+     "del",
+     "statement reported by the FT and other outlets, Kering said the comments in isolation \"do not reflect the substance or spirit"
+    ],
+    [
+     "ins",
+     "criticism"
+    ],
+    [
+     "eq",
+     "of"
+    ],
+    [
+     "del",
+     "the discussion\"."
+    ],
+    [
+     "ins",
+     "ourselves.\""
+    ],
+    [
+     "eq",
+     "A spokesperson for the firm's main shareholding Pinault family"
+    ],
+    [
+     "del",
+     "said"
+    ],
+    [
+     "ins",
+     "had said, before the apology, that"
+    ],
+    [
+     "eq",
+     "it still has confidence in de Meo. The footage, translated by the"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "milk like cows. Right?\" Fashion buyer and blogger Priya Raj told the"
+    ],
+    [
+     "del",
+     "BBC"
+    ],
+    [
+     "ins",
+     "BBC: \"An apology won't do much at this point, but rather proper, sincere service and care over time is the way to secure a luxury client\". She said despite de Meo saying sorry, a \"seed of doubt\" had now been planted in clients' minds, and many would have taken \"great offence\". She added that"
+    ],
+    [
+     "eq",
+     "clients"
+    ],
+    [
+     "del",
+     "may"
+    ],
+    [
+     "ins",
+     "would"
+    ],
+    [
+     "eq",
+     "\"feel embarrassed as much as angry\". \"Top clients know they're being sold"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "consumer spending has been hitting the sector for a number of years."
+    ],
+    [
+     "ins",
+     "It is not the first time a Kering firm executive has made such remarks. Earlier in December, Gucci chief executive Francesca Bellettini said they had managed to \"rip off the consumer\" by hiking the price of their GG Marmont handbag despite the fact that the price to make the bag was falling. She later said she regretted making the remarks and said she used an expression that \"was not fair\" to clients. The price of a GG Marmont bag ranges from around Â£1,000 to more than Â£2,000."
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.8378,
+  "numbers_changed": [
+   "1,000",
+   "2,000",
+   "4"
+  ],
+  "market_figures_changed": [
+   "£1,000",
+   "£2,000."
+  ],
+  "entities_swapped": true,
+  "quotes_deleted": 1,
+  "blocks_added": 3,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 2.918,
+ "similarity": 0.8337,
+ "adjudicated_by": "rules"
+}

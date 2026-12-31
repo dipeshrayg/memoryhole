@@ -1,0 +1,247 @@
+{
+ "id": "1e9a585147953c09-cb662fe9-4bcc966d",
+ "url": "https://www.independent.co.uk/news/uk/home-news/maida-vale-fire-london-b3110155.html",
+ "domain": "www.independent.co.uk",
+ "source": "The Independent",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-31T14:13:51Z",
+ "date": "2026-12-31",
+ "old_title": "More than 100 firefighters tackle blaze at London tower block",
+ "new_title": "Fifteen people in hospital after major fire breaks out in Maida Vale block of flats",
+ "old_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nMore than 100 firefighters are currently tackling a fire at a 16-storey block of flats in north west London.\nAt least 15 fire engines from three different crews are on the scene after the blaze broke out on Maida Vale in Maida Vale just after midday on Wednesday.\nThe London Fire Brigade (LFB) said fire is affecting the eighth floor of the tower block and urged people to avoid the area as crews work.\nIt said the cause of the blaze is currently under investigation, adding the flames had been brought under control shortly after 1:30pm.\n\"Fifteen fire engines and around 100 firefighters tackled a fire on Maida Vale, Maida Vale,\" the LFB said in a statement. \"The fire affected the eighth floor of a sixteen storey block of flats.\n\"Control Officers took the first of three calls at 1206 and mobilised crews from Paddington, West Hampstead, North Kensington and surrounding fire stations to the scene. The fire was under control by 1336.\n\"The cause of the fire is under investigation.\"\nThis is a breaking story. More to follow",
+ "new_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nFifteen people were taken to hospital after a fire broke out in a tower block in west London.\nParamedics treated 17 people for burns and smoke inhalation after a blaze tore through a flat in Maida Vale on Wednesday afternoon. Two patients were discharged at the scene the London Ambulance Service said.\nAround 100 firefighters and 15 fire engines tackled the blaze which broke out on the eighth floor of the 16-storey tower block and damaged half the flat, according to the London Fire Brigade (LFB).\n\"The fire damaged half of a flat on the eighth floor. Firefighters wearing breathing apparatus led 40 people to safety using fire escape hoods. Seventeen people were treated on scene by London Ambulance Service, 15 of whom were taken to hospital. A further 100 people left the building before the Brigade arrived,\" Assistant Commissioner Jamie Jenkins said.\nCrews from Paddington, West Hampstead, North Kensington and surrounding fire stations attended the blaze on Wednesday.\nAbout 140 people were evacuated from the building, with 38 people led to safety wearing fire escape hoods.\nThe flames were brought under control shortly after 1:30pm, LFB said.\nFire escape hoods were introduced in 2018 as part of improvements following the Grenfell Tower fire. They are designed to filter toxic smoke for up to 15 minutes to protect people from carbon monoxide, hydrogen cyanide, hydrogen chloride and acrolein. They do not provide oxygen but temporarily filter toxic smoke to make breathing easier.\nResidents have said they experienced a similar incident in May earlier this year which subsequently led to residents spending eight to 10 days in temporary accommodation before they could return home.\nMarwa Berrah, 30, lives on the 14th floor of the building and fears she inhaled smoke for about five to 10 minutes.\nShe recalls being alerted to the fire when she heard \"screaming\" and the sound of the fire brigade.\nMs Berrah said she called her mother and told her \"I'm going to die\" before contacting her neighbour who helped calm her down.\nShe said it took her around 20 to 30 minutes to get out of the building, adding: \"It was my second time experiencing something like this. It's a bit disappointing that it has happened twice.\"\nResidents said they used a WhatsApp group to check on one another and share information about the incident.\nSarah Kayouche, 39, lives next door to Ms Berrah but was out when the fire broke out.\nShe said: \"It's the second time - the previous one was in May. The last one was on the sixth floor and now it's on the eighth floor.\n\"I don't know what happened but they had to get everyone out.\"\nWestminster Council said on its website that the \"cause of the fire is under investigation\", adding: \"The council is supporting emergency services and those affected.\"\nChris Reed, Gold Commander for London Ambulance Service, said: \"We were called at 12.16pm today (30 December) to reports of a fire on Maida Vale, W9.\n\"We sent a number of resources to the scene including ambulance crews, paramedics in fast response cars, paramedics from our hazardous area response team (HART) as well as an operational command team. We also dispatched London's Air Ambulance.\n\"We treated 17 people in total for burns and smoke inhalation. We took 15 patients to hospital by road and discharged two patients at the scene.\"",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Start your Independent Membership today. Join today Already a member? Log in"
+    ],
+    [
+     "del",
+     "More than"
+    ],
+    [
+     "ins",
+     "Fifteen people were taken to hospital after a fire broke out in a tower block in west London. Paramedics treated 17 people for burns and smoke inhalation after a blaze tore through a flat in Maida Vale on Wednesday afternoon. Two patients were discharged at the scene the London Ambulance Service said. Around"
+    ],
+    [
+     "eq",
+     "100 firefighters"
+    ],
+    [
+     "del",
+     "are currently tackling a fire at a 16-storey block of flats in north west London. At least"
+    ],
+    [
+     "ins",
+     "and"
+    ],
+    [
+     "eq",
+     "15 fire engines"
+    ],
+    [
+     "del",
+     "from three different crews are on the scene after"
+    ],
+    [
+     "ins",
+     "tackled"
+    ],
+    [
+     "eq",
+     "the blaze"
+    ],
+    [
+     "ins",
+     "which"
+    ],
+    [
+     "eq",
+     "broke out on"
+    ],
+    [
+     "del",
+     "Maida Vale in Maida Vale just after midday on Wednesday. The London Fire Brigade (LFB) said fire is affecting"
+    ],
+    [
+     "eq",
+     "the eighth floor of the"
+    ],
+    [
+     "ins",
+     "16-storey"
+    ],
+    [
+     "eq",
+     "tower block and"
+    ],
+    [
+     "del",
+     "urged"
+    ],
+    [
+     "ins",
+     "damaged half the flat, according to the London Fire Brigade (LFB). \"The fire damaged half of a flat on the eighth floor. Firefighters wearing breathing apparatus led 40"
+    ],
+    [
+     "eq",
+     "people to"
+    ],
+    [
+     "del",
+     "avoid"
+    ],
+    [
+     "ins",
+     "safety using fire escape hoods. Seventeen people were treated on scene by London Ambulance Service, 15 of whom were taken to hospital. A further 100 people left"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "area as crews work. It said"
+    ],
+    [
+     "ins",
+     "building before"
+    ],
+    [
+     "eq",
+     "the"
+    ],
+    [
+     "del",
+     "cause of the blaze is currently under investigation, adding the flames had been brought under control shortly after 1:30pm. \"Fifteen fire engines and around 100 firefighters tackled a fire on Maida Vale, Maida Vale,\" the LFB said in a statement. \"The fire affected the eighth floor of a sixteen storey block of flats. \"Control Officers took the first of three calls at 1206 and mobilised crews"
+    ],
+    [
+     "ins",
+     "Brigade arrived,\" Assistant Commissioner Jamie Jenkins said. Crews"
+    ],
+    [
+     "eq",
+     "from Paddington, West Hampstead, North Kensington and surrounding fire stations"
+    ],
+    [
+     "ins",
+     "attended the blaze on Wednesday. About 140 people were evacuated from the building, with 38 people led to safety wearing fire escape hoods. The flames were brought under control shortly after 1:30pm, LFB said. Fire escape hoods were introduced in 2018 as part of improvements following the Grenfell Tower fire. They are designed to filter toxic smoke for up to 15 minutes to protect people from carbon monoxide, hydrogen cyanide, hydrogen chloride and acrolein. They do not provide oxygen but temporarily filter toxic smoke to make breathing easier. Residents have said they experienced a similar incident in May earlier this year which subsequently led to residents spending eight to 10 days in temporary accommodation before they could return home. Marwa Berrah, 30, lives on the 14th floor of the building and fears she inhaled smoke for about five to 10 minutes. She recalls being alerted"
+    ],
+    [
+     "eq",
+     "to the"
+    ],
+    [
+     "del",
+     "scene."
+    ],
+    [
+     "ins",
+     "fire when she heard \"screaming\" and the sound of the fire brigade. Ms Berrah said she called her mother and told her \"I'm going to die\" before contacting her neighbour who helped calm her down. She said it took her around 20 to 30 minutes to get out of the building, adding: \"It was my second time experiencing something like this. It's a bit disappointing that it has happened twice.\" Residents said they used a WhatsApp group to check on one another and share information about the incident. Sarah Kayouche, 39, lives next door to Ms Berrah but was out when the fire broke out. She said: \"It's the second time - the previous one was in May."
+    ],
+    [
+     "eq",
+     "The"
+    ],
+    [
+     "del",
+     "fire"
+    ],
+    [
+     "ins",
+     "last one"
+    ],
+    [
+     "eq",
+     "was"
+    ],
+    [
+     "del",
+     "under control by 1336. \"The cause"
+    ],
+    [
+     "ins",
+     "on the sixth floor and now it's on the eighth floor. \"I don't know what happened but they had to get everyone out.\" Westminster Council said on its website that the \"cause"
+    ],
+    [
+     "eq",
+     "of the fire is under"
+    ],
+    [
+     "del",
+     "investigation.\" This"
+    ],
+    [
+     "ins",
+     "investigation\", adding: \"The council"
+    ],
+    [
+     "eq",
+     "is"
+    ],
+    [
+     "ins",
+     "supporting emergency services and those affected.\" Chris Reed, Gold Commander for London Ambulance Service, said: \"We were called at 12.16pm today (30 December) to reports of"
+    ],
+    [
+     "eq",
+     "a"
+    ],
+    [
+     "del",
+     "breaking story. More"
+    ],
+    [
+     "ins",
+     "fire on Maida Vale, W9. \"We sent a number of resources"
+    ],
+    [
+     "eq",
+     "to"
+    ],
+    [
+     "del",
+     "follow"
+    ],
+    [
+     "ins",
+     "the scene including ambulance crews, paramedics in fast response cars, paramedics from our hazardous area response team (HART) as well as an operational command team. We also dispatched London's Air Ambulance. \"We treated 17 people in total for burns and smoke inhalation. We took 15 patients to hospital by road and discharged two patients at the scene.\""
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 3.0755,
+  "numbers_changed": [
+   "10",
+   "12.16",
+   "1206",
+   "1336",
+   "14",
+   "140",
+   "15",
+   "17",
+   "20",
+   "2018",
+   "38",
+   "39",
+   "40",
+   "9"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": true,
+  "quotes_deleted": 3,
+  "blocks_added": 5,
+  "blocks_removed": 1,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 3.527,
+ "similarity": 0.8155,
+ "adjudicated_by": "rules"
+}

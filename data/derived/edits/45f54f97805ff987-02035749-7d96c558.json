@@ -1,0 +1,102 @@
+{
+ "id": "45f54f97805ff987-02035749-7d96c558",
+ "url": "https://www.independent.co.uk/bulletin/sport/diogenes-vinicius-da-silva-death-brazil-b3110156.html",
+ "domain": "www.independent.co.uk",
+ "source": "The Independent",
+ "country": "United Kingdom",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2026-12-31T14:13:55Z",
+ "date": "2026-12-31",
+ "old_title": "Brazilian footballer, 25, dead after boating accident",
+ "new_title": "Brazilian footballer dies in boating accident alongside mother and son",
+ "old_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nBrazilian footballer, 25, dead after boating accident\n- Santos goalkeeper Diogenes Vinicius da Silva has died at the age of 25 following a fatal speedboat accident near the coastal town of Buzios, Rio de Janeiro.\n- The tragedy also claimed the lives of three other people travelling with him, identified as his 11-month-old son Miguel Vinicius, his mother Vilma Maria Silva, and the child's nanny Katia Regina Nunes.\n- Preliminary investigations suggest that strong winds and heavy waves caused the speedboat to capsize, with police confirming there was no collision between the two vessels involved in the incident.\n- Following an extensive search by emergency services after he was initially reported missing, Santos confirmed the player's death on Wednesday and declared three days of official mourning while offering their facilities for the wake.\n- Having joined Santos in 2020 after converting from a centre-back to a goalkeeper, Diogenes went on to make 20 professional appearances for the first team and ended the previous season as the club's starting goalkeeper.\nMore bulletins",
+ "new_text": "Become an Independent member to bookmark this article\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nJoin today\nAlready a member? Log in\nBrazilian footballer Diogenes Vinicius da Silva dies in boating accident alongside mother and infant son\n- Santos goalkeeper Diogenes Vinicius da Silva has died at the age of 25 following a fatal speedboat accident near the coastal town of Buzios, Rio de Janeiro.\n- Three other people also travelling with him died in the incident, identified as his 11-month-old son Miguel Vinicius, his mother Vilma Maria Silva, and the child's nanny Katia Regina Nunes.\n- Preliminary investigations suggest that strong winds and heavy waves caused the speedboat to capsize, with police confirming there was no collision between the two vessels involved in the incident.\n- Following an extensive search by emergency services after he was initially reported missing, Santos confirmed the player's death on Wednesday and declared three days of official mourning while offering their facilities for the wake.\n- Having joined Santos in 2020 after converting from a centre-back to a goalkeeper, Diogenes went on to make 20 professional appearances for the first team and ended the previous season as the club's starting goalkeeper.\nMore bulletins",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "your Independent Membership today. Join today Already a member? Log in Brazilian"
+    ],
+    [
+     "del",
+     "footballer, 25, dead after"
+    ],
+    [
+     "ins",
+     "footballer Diogenes Vinicius da Silva dies in"
+    ],
+    [
+     "eq",
+     "boating accident"
+    ],
+    [
+     "ins",
+     "alongside mother and infant son"
+    ],
+    [
+     "eq",
+     "- Santos goalkeeper Diogenes Vinicius da Silva has died at the age"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "speedboat accident near the coastal town of Buzios, Rio de Janeiro. -"
+    ],
+    [
+     "del",
+     "The tragedy also claimed the lives of three"
+    ],
+    [
+     "ins",
+     "Three"
+    ],
+    [
+     "eq",
+     "other people"
+    ],
+    [
+     "ins",
+     "also"
+    ],
+    [
+     "eq",
+     "travelling with"
+    ],
+    [
+     "del",
+     "him,"
+    ],
+    [
+     "ins",
+     "him died in the incident,"
+    ],
+    [
+     "eq",
+     "identified as his 11-month-old son Miguel Vinicius, his mother Vilma Maria Silva,"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.1569,
+  "numbers_changed": [
+   "25"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": true
+ },
+ "severity": "NARRATIVE",
+ "score": 0.7,
+ "similarity": 0.9843,
+ "adjudicated_by": "rules"
+}
