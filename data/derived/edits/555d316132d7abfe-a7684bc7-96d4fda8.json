@@ -1,0 +1,127 @@
+{
+ "id": "555d316132d7abfe-a7684bc7-96d4fda8",
+ "url": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
+ "domain": "www.france24.com",
+ "source": "France 24",
+ "country": "France",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2027-01-01T14:49:25Z",
+ "date": "2027-01-01",
+ "old_title": "The world ushers in 2027 with fireworks and festivities",
+ "new_title": "The world ushers in 2027 with fireworks and festivities",
+ "old_text": "The world ushers in 2027 with fireworks and festivities\nFrom the first countdowns in the Pacific to the last parties in the Americas, crowds around the world are bringing in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in the new year.\n- New Zealand\nAuckland in New Zealand became the first major city in the world to welcome 2027, setting the stage for New Year celebrations across the globe.\nThe city, home to about 1.7 million people, welcomed the new year with a spectacular fireworks display over its downtown area, illuminating the night sky around the iconic Sky Tower, the country's tallest structure.\nAn hour earlier, Kiritimati, also known as Christmas Island, became one of the first places in the world to usher in the new year, well ahead of most countries.\n- Australia\nSydney revelers have been promised their biggest-ever New Year's Eve fireworks display over their famous city harbour - though heavily armed police are a reminder that Australia's worst mass shooting in decades remains fresh in the national memory.\nMore than 9 metric tons (9.9 US tons) of fireworks will be launched into the night sky from the Sydney Harbour Bridge, Sydney Opera House and other city landmarks and barges, organisers said.\n(FRANCE 24 with AFP, AP and Reuters)",
+ "new_text": "The world ushers in 2027 with fireworks and festivities\nFrom the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027.\n- New Zealand\nAuckland in New Zealand became the first major city in the world to welcome 2027, setting the stage for New Year celebrations across the globe.\nThe city, home to about 1.7 million people, welcomed the new year with a spectacular fireworks display over its downtown area, illuminating the night sky around the iconic Sky Tower, the country's tallest structure.\nAn hour earlier, Kiritimati, also known as Christmas Island, became one of the first places in the world to usher in the new year, well ahead of most countries.\n- Australia\nSydney revelers were promised their biggest-ever New Year's Eve fireworks display over their famous city harbour - though heavily armed police were a reminder that Australia's worst mass shooting in decades remains fresh in the national memory.\nMore than 9 metric tons (9.9 US tons) of fireworks were launched into the night sky from the Sydney Harbour Bridge, Sydney Opera House and other city landmarks and barges, organisers said.\n- Indonesia\nOn the Indonesian island of Bali, where the majority of the population is Hindu, children performed a traditional ceremony to \"release\" the last sunset of 2026 and welcome the first of the New Year.\nIn the capital, Jakarta, tens of thousands of people strolled along the main road running through the heart of the city, which is usually congested with cars but was closed to traffic for New Year's Eve.\n- Japan, South Korea\nTokyo canceled a planned countdown ceremony featuring a drone show because of rain and strong winds, although other celebrations went ahead across Japan.\nIn Funabashi, in Japan's Chiba province, drones formed a glowing goat in the night sky during Redcliff's countdown show to usher in the New Year at the local racecourse.\nIn South Korea, thousands gathered for a traditional midnight bell-ringing ceremony, before fireworks lit up the midnight sky over Seoul's Lotte World Tower, the tallest building in the country.\nIt marked the climax of an hours-long countdown featuring K-pop, traditional music and freezing temperatures.\n- Malaysia, Singapore\n- Vietnam, Thailand\n- China, Taiwan\n- India, Dubai\n- France, UK\n- USA, Brazil\n(FRANCE 24 with AFP, AP and Reuters)",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Pacific to the last parties in the Americas, crowds around the world"
+    ],
+    [
+     "del",
+     "are bringing"
+    ],
+    [
+     "ins",
+     "brought"
+    ],
+    [
+     "eq",
+     "in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in"
+    ],
+    [
+     "del",
+     "the new year."
+    ],
+    [
+     "ins",
+     "2027."
+    ],
+    [
+     "eq",
+     "- New Zealand Auckland in New Zealand became the first major city"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "the new year, well ahead of most countries. - Australia Sydney revelers"
+    ],
+    [
+     "del",
+     "have been"
+    ],
+    [
+     "ins",
+     "were"
+    ],
+    [
+     "eq",
+     "promised their biggest-ever New Year's Eve fireworks display over their famous city harbour - though heavily armed police"
+    ],
+    [
+     "del",
+     "are"
+    ],
+    [
+     "ins",
+     "were"
+    ],
+    [
+     "eq",
+     "a reminder that Australia's worst mass shooting in decades remains fresh in"
+    ]
+   ]
+  },
+  {
+   "ops": [
+    [
+     "eq",
+     "national memory. More than 9 metric tons (9.9 US tons) of fireworks"
+    ],
+    [
+     "del",
+     "will be"
+    ],
+    [
+     "ins",
+     "were"
+    ],
+    [
+     "eq",
+     "launched into the night sky from the Sydney Harbour Bridge, Sydney Opera House and other city landmarks and barges, organisers said."
+    ],
+    [
+     "ins",
+     "- Indonesia On the Indonesian island of Bali, where the majority of the population is Hindu, children performed a traditional ceremony to \"release\" the last sunset of 2026 and welcome the first of the New Year. In the capital, Jakarta, tens of thousands of people strolled along the main road running through the heart of the city, which is usually congested with cars but was closed to traffic for New Year's Eve. - Japan, South Korea Tokyo canceled a planned countdown ceremony featuring a drone show because of rain and strong winds, although other celebrations went ahead across Japan. In Funabashi, in Japan's Chiba province, drones formed a glowing goat in the night sky during Redcliff's countdown show to usher in the New Year at the local racecourse. In South Korea, thousands gathered for a traditional midnight bell-ringing ceremony, before fireworks lit up the midnight sky over Seoul's Lotte World Tower, the tallest building in the country. It marked the climax of an hours-long countdown featuring K-pop, traditional music and freezing temperatures. - Malaysia, Singapore - Vietnam, Thailand - China, Taiwan - India, Dubai - France, UK - USA, Brazil"
+    ],
+    [
+     "eq",
+     "(FRANCE 24 with AFP, AP and Reuters)"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.9152,
+  "numbers_changed": [
+   "2026",
+   "2027"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 1,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9929,
+ "adjudicated_by": "rules"
+}

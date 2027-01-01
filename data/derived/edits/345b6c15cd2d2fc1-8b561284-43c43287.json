@@ -1,0 +1,76 @@
+{
+ "id": "345b6c15cd2d2fc1-8b561284-43c43287",
+ "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+ "domain": "www.bbc.co.uk",
+ "source": "BBC Sport",
+ "country": "United Kingdom",
+ "category": "sport",
+ "lang": "en",
+ "detected_at": "2027-01-01T14:56:53Z",
+ "date": "2027-01-01",
+ "old_title": "Leeds United: Daniel Farke signs new contract until 2029",
+ "new_title": "Leeds United: Daniel Farke signs new contract until 2029",
+ "old_text": "- Published\nLeeds United manager Daniel Farke has signed a new deal with the club to extend his stay until 2029.\nFarke was in the final year of his current deal but Leeds have rewarded the 50-year-old German with a new contract after an impressive start to the season.\nThe club are fifth in the Premier League, three points off Liverpool in fourth and thrashed Yorkshire rivals Hull City 5-0 on Tuesday.\nLast season, Farke guided Leeds to a 14th-placed finish in the Premier League and an FA Cup semi-final after winning promotion in 2024-25.\n\"I'm delighted, very happy and very grateful that I'm allowed to help and work for such a big and amazing club like Leeds United,\" he said.\n\"I'm grateful for the trust of our key people, our owners 49ers Enterprises, our chairman Paraag Marathe and our managing director Robbie Evans. We have achieved a lot and we want to keep going, but it's a great honour and in such a moment I really feel humble.\"\nFormer Norwich boss Farke joined Leeds in 2023 following a spell with Borussia Monchengladbach, where he was sacked after finishing 10th in the Bundesliga.\nAfter winning the Championship with a club-record 100 points in 2025, Farke's side struggled at the start of the following campaign.\nLeeds lost eight of their first 13 league games last season, before a tactical shift to a back three from a back four helped turn the club's fortunes around.\nAfter rallying to a 14th-placed finish in the Premier League, Farke strengthened his defence further in the summer, signing Bosnia-Herzegovina's Tarik Muharemovic and Switzerland's Nico Elvedi.\nBoth have contributed to Leeds having the second-best defence in the Premier League this season, with the club's 14 goals conceded second only to Brighton's 12.\nFarke has also got the best out of England striker Dominic Calvert-Lewin, with the 29-year-old adding 11 goals to the 14 Premier League goals he scored last season.\nIn November, Farke won November's Manager of the Month award following wins against Tottenham, Chelsea and Coventry.\n\"On behalf of everyone at Leeds United Football Club, we are delighted that Daniel Farke has signed a new multi-year contract,\" Marathe said.\n\"Daniel has done a magnificent job in his three-and-a-half years at the club.\"\nAssistants Edmund Riemer, Chris Domogalla and Christopher John have also signed similar extensions.\nLeeds' next Premier League match is at home against Everton on 1 January.",
+ "new_text": "- Published\nLeeds United manager Daniel Farke has signed a new deal with the club to extend his stay until 2029.\nFarke was in the final year of his current deal but Leeds have rewarded the 50-year-old German with a new contract after an impressive start to the season.\nThe club are fifth in the Premier League, three points off Liverpool in fourth and thrashed Yorkshire rivals Hull City 5-0 on Tuesday.\nLast season, Farke guided Leeds to a 14th-placed finish in the Premier League and an FA Cup semi-final after winning promotion in 2024-25.\n\"I'm delighted, very happy and very grateful that I'm allowed to help and work for such a big and amazing club like Leeds United,\" he said.\n\"I'm grateful for the trust of our key people, our owners 49ers Enterprises, our chairman Paraag Marathe and our managing director Robbie Evans. We have achieved a lot and we want to keep going, but it's a great honour and in such a moment I really feel humble.\"\nFormer Norwich boss Farke joined Leeds in 2023 following a spell with Borussia Monchengladbach, where he was sacked after finishing 10th in the Bundesliga.\nAfter winning the Championship with a club-record 100 points in 2025, Farke's side struggled at the start of the following campaign.\nLeeds lost eight of their first 13 league games last season, before a tactical shift to a back three from a back four helped turn the club's fortunes around.\nAfter rallying to a 14th-placed finish in the Premier League, Farke strengthened his defence further in the summer, including signing goalkeeper James Trafford from Manchester City as well as Bosnia-Herzegovina's Tarik Muharemovic and Switzerland's Nico Elvedi.\nThey have all contributed to Leeds having the second-best defence in the Premier League this season, with the club's 14 goals conceded second only to Brighton's 12.\nFarke has also got the best out of England striker Dominic Calvert-Lewin, with the 29-year-old adding 11 goals to the 14 Premier League goals he scored last season.\nIn November, Farke won November's Manager of the Month award following wins against Tottenham, Chelsea and Coventry.\n\"On behalf of everyone at Leeds United Football Club, we are delighted that Daniel Farke has signed a new multi-year contract,\" Marathe said.\n\"Daniel has done a magnificent job in his three-and-a-half years at the club.\"\nAssistants Edmund Riemer, Chris Domogalla and Christopher John have also signed similar extensions.\nLeeds' next Premier League match is at home against Everton on 1 January.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "in the Premier League, Farke strengthened his defence further in the summer,"
+    ],
+    [
+     "ins",
+     "including"
+    ],
+    [
+     "eq",
+     "signing"
+    ],
+    [
+     "ins",
+     "goalkeeper James Trafford from Manchester City as well as"
+    ],
+    [
+     "eq",
+     "Bosnia-Herzegovina's Tarik Muharemovic and Switzerland's Nico Elvedi."
+    ],
+    [
+     "del",
+     "Both"
+    ],
+    [
+     "ins",
+     "They"
+    ],
+    [
+     "eq",
+     "have"
+    ],
+    [
+     "ins",
+     "all"
+    ],
+    [
+     "eq",
+     "contributed to Leeds having the second-best defence in the Premier League this"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0323,
+  "numbers_changed": [],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "MINOR",
+ "score": 0.0,
+ "similarity": 1.0,
+ "adjudicated_by": "rules"
+}

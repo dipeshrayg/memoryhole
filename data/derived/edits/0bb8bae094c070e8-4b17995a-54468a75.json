@@ -1,0 +1,54 @@
+{
+ "id": "0bb8bae094c070e8-4b17995a-54468a75",
+ "url": "https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836",
+ "domain": "www.abc.net.au",
+ "source": "ABC News (Australia)",
+ "country": "Australia",
+ "category": "world",
+ "lang": "en",
+ "detected_at": "2027-01-01T14:50:22Z",
+ "date": "2027-01-01",
+ "old_title": "Aussie coach addresses Smith's retirement speculation",
+ "new_title": "Aussie coach addresses Smith's retirement speculation",
+ "old_text": "Sun, 18 Oct, 7:15 pm, Live score, AUW -, BAW -\nAustralia coach addresses Steve Smith's retirement speculation\nIn short:\nAustralia cricket coach Andrew McDonald says he hopes Steve Smith does not retire following the Sydney Test.\nSmith said in Melbourne he was unsure if he would play another Test at the MCG, where Australia play in March.\nWhat's next?\nAustralia and New Zealand meet in the New Year's Test from January 4-8.",
+ "new_text": "Sun, 18 Oct 2026, 7:15 pm, Live score, AUW -, BAW -\nAustralia coach addresses Steve Smith's retirement speculation\nIn short:\nAustralia cricket coach Andrew McDonald says he hopes Steve Smith does not retire following the Sydney Test.\nSmith said in Melbourne he was unsure if he would play another Test at the MCG, where Australia play in March.\nWhat's next?\nAustralia and New Zealand meet in the New Year's Test from January 4-8.",
+ "hunks": [
+  {
+   "ops": [
+    [
+     "eq",
+     "Sun, 18"
+    ],
+    [
+     "del",
+     "Oct,"
+    ],
+    [
+     "ins",
+     "Oct 2026,"
+    ],
+    [
+     "eq",
+     "7:15 pm, Live score, AUW -, BAW - Australia coach addresses Steve"
+    ]
+   ]
+  }
+ ],
+ "signals": {
+  "cosmetic_only": false,
+  "change_ratio": 0.0411,
+  "numbers_changed": [
+   "2026"
+  ],
+  "market_figures_changed": [],
+  "entities_swapped": false,
+  "quotes_deleted": 0,
+  "blocks_added": 0,
+  "blocks_removed": 0,
+  "title_changed": false
+ },
+ "severity": "FACTUAL",
+ "score": 0.6,
+ "similarity": 0.9965,
+ "adjudicated_by": "rules"
+}

@@ -1,0 +1,39 @@
+Just how dangerous is the theft of Google's most advanced AI models?
+Google on Tuesday revealed that "copies of code" belonging to two of its most advanced Gemini AI models had been stolen by hackers. It's a first for the booming artificial intelligence sector, and one that raises thorny questions over the scale of the theft and its potential security consequences.
+They came, they stole, they scarpered. Alphabet, the parent company of Google, revealed on December 29 that hackers had "exploited a vulnerability involving an employee credential" to make off with "copies of code" belonging to two of its most advanced artificial intelligence models.
+The cyberattack took place over Christmas Eve and Christmas Day. In a terse declaration to the US Security and Exchange Commission, Alphabet said the hackers were able to take advantage of the vulnerability to infiltrate a virtual AI testing environment; a digital space where designers observe their AI models to better understand just what they're capable of.
+An unprecedented theft
+While Google claims it managed to block the cyber intrusion, it admitted that the hackers had made off with copies of code belonging to Gemini 4 Hydrogen and Gemini 4 Carbon.
+"These are two of the most advanced models currently available," explained Jérémie Schram, the France technical director of WatchGuard Technologies, a US cybersecurity company.
+The incident is not just another cyberattack to round out a year marked by widespread hacks. It's the first time that one of the world's AI titans - alongside OpenAI, Anthropic and Meta - has had elements of its AI models pirated in such a brazen manner. And it hasn't gone unnoticed.
+"Lord have mercy," said Signüll, an influential tech account on X. "If true - implications of this are insane," added Bison Head, a self-proclaimed "Techno Optimist".
+The marked lack of details in Google's statement announcing the theft has only added to the mounting worry.
+"The press release is very short and contains very little information," said Anouck Teiller, assistant director of French cybersecurity company HarfangLab. "As a result, it is unclear exactly what was stolen."
+As it stands, there are two main theories - each with radically different consequences.
+In one, the hackers were only able to get their hands on the two models' code - or, as Schram described it, "the equivalent of the DNA or innate characteristics of these generative AI models".
+To put it another way, the code "helps you understand the overall structure of AI and how it manages and performs tasks", Teiller explained. But she stressed that this would not grant the hackers administrator access over Gemini 4 Hydrogen and Carbon.
+And then there's the other alternative. According to Lukasz Olejnik, an independent researcher in cybersecurity and visiting senior research fellow at King's College, London, explained, this hypothesis "would be far more dangerous for everyone".
+"The press release is, in fact, worded in such a way that it is unclear whether the assailants might also have stolen the models' 'weights'," he said.
+Getting rid of the guardrails
+Roughly speaking, weights are "the equivalent to what a human being picks up over the course of their life", Schram said. They are what allow AI models to reach maturity by training them on Google's vast databases and applying ever more precise adjustments to optimise their performance.
+If this is what the attackers stole, it would mean they entered well and truly into the belly of the beast. Depending on which scenario proves true, what exactly the hackers are able to do next will vary widely - especially when it comes to cybersecurity.
+If they were "just" able to pilfer the code, they can act like any other user with access to the high-performance models - without having to pay for the privilege. If they wanted to, Schram said, they could "use them for finding vulnerabilities on the internet". But Olejnik stressed that the code in itself shouldn't be able to let them turn Gemini into an offensive weapon.
+Google, OpenAI and other players have all built guardrails into their AI to keep them from being used in harmful ways - like, for example, attacking a country's critical infrastructure.
+If they were able to steal the AI model weights, though, it would be another story. Such a theft would give the hackers a relatively cheap and easy way to get rid of the models' guardrails altogether, Olejnik said.
+These highly advanced models, "unrestricted and with access to Google's immense database, would in theory give a malicious actor a currently unparalleled level of power", Schram warned.
+Internet users' private lives, state secrets, the integrity of critical infrastructure - all of it could be compromised.
+"If we are sure they did not steal the model weights, I would love a statement saying they definitely did not steal the model weights," wrote AI specialist Zvi Mowshowitz on X.
+AI unleashed
+That's not to say that we should all be preparing for the worst-case scenario. Even with the model weights, Schram said, independently remodelling Google's AI would demand "a significant amount of processing power" - hence the unrestrained construction of data centres that has underwritten the AI boom.
+Simply put, it would take more than a handful of hackers to unleash the full potential of a Gemini without limits.
+Getting rid of the guardrails could also make AI less effective. Teiller said that these barriers have equally been put in place "to prevent the models from 'hallucinating'" - that is to say, inventing nonsensical information in response to users' prompts.
+"A great deal of engineering work has gone into reducing this very strong tendency that was still present just a few years ago," she said.
+To put it another way, an AI stripped of these restrictions would have no problem telling a user how to build a weapon of mass destruction - but the answer it gives could end up being utter nonsense.
+Read moreECB warns people to keep emergency cash at home as cyberattacks surge
+Nor would stealing these models' weights be the only way to have access to high-performing AI unfettered by safeguards.
+"There are already models that make it possible to do away with safeguards - open-source AI," said Sven Herpig, a cybersecurity specialist at German NGO Interface. "While offerings from companies like Google are certainly more advanced, their capabilities aren't that much more sophisticated than those of their open-source competitors."
+He added that people should be careful not to overestimate the impact of this theft on an environment where bad actors can already get up to plenty of mischief with existing open-source models - particularly Chinese ones.
+"What's more concerning is that this could have happened to Google, which has one of the most effective cybersecurity teams in the world," Herpig said, adding that this incident should be setting off alarm bells across the industry.
+AI's leading figures can't stop telling people how powerful and potentially dangerous their models are, he said.
+"If they really think that, their security should be up to the task," he added.
+This article has been adapted from the original in French.
